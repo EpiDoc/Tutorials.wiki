@@ -3,7 +3,8 @@ Welcome to the training syllabus outline. Each topic below links to a page with 
 ## Session 1: Introductions
 
 * History of EpiDoc
-* Introduction to electronic editing and publishing
+* Electronic publishing
+* Electronic editing
 * Replacing print with semantic markup
 * Rules of XML
 * EpiDoc Guidelines and Quick-references
