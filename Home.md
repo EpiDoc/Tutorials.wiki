@@ -4,7 +4,7 @@ Welcome to the training syllabus outline. Each topic below links to a page with 
 
 * History of EpiDoc
 * Introduction to electronic editing and publishing
-* What is semantic markup?
+* Replacing print with semantic markup
 * Rules of XML
 * EpiDoc Guidelines and Quick-references
 * Editing your XML file
