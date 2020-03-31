@@ -4,12 +4,12 @@ This is a draft page, and all the topics below are placeholders for sessions to 
 
 ## Topic 1: Introductions
 * History of EpiDoc (Gabby)
-* Electronic publishing (advantages of structural markup)
-* Electronic editing (history of structural markup - SGML, XML, TEI)
+* Electronic publishing (advantages, issues, etc.)
+* Structural markup - SGML, XML, TEI
 * Replacing print with semantic markup (Bibliography example)
 * Rules of XML (Elli)
 * EpiDoc Guidelines and Quick-references 
-* Editing your XML file (demos in Atom, Oxygen)
+* Editing your XML file
 
 ## Topic 2: Text transcription
 * Document structure
