@@ -1,4 +1,6 @@
-Welcome to the tutorials syllabus. Each topic below links to a page with slides, video and instructions.
+Welcome to the tutorials syllabus.
+
+This is a draft page, and all the topics below are placeholders for sessions to come soon. Each topic will link to a page with slides, video and instructions.
 
 ## Topic 1: Introductions
 * History of EpiDoc (Gabby)
