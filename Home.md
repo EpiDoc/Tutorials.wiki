@@ -2,6 +2,18 @@ Welcome to the tutorials syllabus.
 
 This is a draft page, and all the topics below are placeholders for sessions to come soon. Each topic will link to a page with slides, video and instructions.
 
+## Preamble: introductions to EpiDoc
+
+While we re populating the syllabus below, you may find some of these introductions to text encoding and EpiDoc (from the Sunoikisis Digital Classics programmes over the last few years) a useful start.
+
+* EpiDoc (Bodard/Tupman), February 2020: [YouTube video](https://youtu.be/GXwAlECHAc4); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-3-EpiDoc-1)
+* EFES (Bodard/Filosa/Stoyanova), February 2020: [YouTube video](https://youtu.be/w95M9k4PomU); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-5-EpiDoc-2)
+* Epigraphic Markup: Leiden to EpiDoc (Bodard/Mylonas), January 2019: [YouTube video](https://youtu.be/pkYiM-mHKHo); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-1.-Epigraphic-Markup)
+* Markup 1: EpiDoc (Bodard/Berti/Filosa), February 2018: [YouTube video](https://youtu.be/NuwHT_jw50k); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Markup-1:-HTML,-XML,-EpiDoc)
+* Markup 2: EpiDoc & Papyri.info (Bodard/Stoyanova/Vannini), February 2018: [YouTube video](https://youtu.be/EzVYg7q_HM8); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Markup-2:-publication-and-Papyri.info)
+* Encoding Ancient Texts (Bodard/Stoyanova), February 2017: [YouTube video](https://www.youtube.com/watch?v=jtXXtzPVAt4); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Encoding-of-ancient-texts)
+* Encoding Ancient Texts (Aurora/Bodard/Stoyanova), March 2016: [YouTube video](http://www.youtube.com/watch?v=-Du8gkFxcX8); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Encoding-of-Ancient-Texts-(Leiden,-EpiDoc,-EAGLE,-SoSOL)-(March-2))
+
 ## Topic 1: Introductions
 * History of EpiDoc (Gabby)
 * Electronic publishing (advantages, issues, etc.)
