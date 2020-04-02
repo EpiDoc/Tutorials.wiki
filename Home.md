@@ -17,8 +17,8 @@ While we re populating the syllabus below, you may find some of these introducti
 ## Topic 1: Introductions
 * History of EpiDoc (Gabby)
 * Electronic publishing (advantages, issues, etc.)
-* Structural markup - SGML, XML, TEI
 * Replacing print with semantic markup (Bibliography example)
+* Structural markup - SGML, XML, TEI
 * Rules of XML (Elli)
 * EpiDoc Guidelines and Quick-references 
 * Editing your XML file
