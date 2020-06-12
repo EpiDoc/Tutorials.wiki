@@ -9,6 +9,7 @@ While we re populating the syllabus below, you may find some of these introducti
 * EpiDoc (Bodard/Tupman), February 2020: [YouTube video](https://youtu.be/GXwAlECHAc4); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-3-EpiDoc-1)
 * EFES (Bodard/Filosa/Stoyanova), February 2020: [YouTube video](https://youtu.be/w95M9k4PomU); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-5-EpiDoc-2)
 * Epigraphic Markup: Leiden to EpiDoc (Bodard/Mylonas), January 2019: [YouTube video](https://youtu.be/pkYiM-mHKHo); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-1.-Epigraphic-Markup)
+* Digital Papyrology (Reggiani/Vierros), June 2018: [Youtube video](https://youtu.be/XVcXuj-S72A); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Digital-Papyrology)
 * Markup 1: EpiDoc (Bodard/Berti/Filosa), February 2018: [YouTube video](https://youtu.be/NuwHT_jw50k); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Markup-1:-HTML,-XML,-EpiDoc)
 * Markup 2: EpiDoc & Papyri.info (Bodard/Stoyanova/Vannini), February 2018: [YouTube video](https://youtu.be/EzVYg7q_HM8); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2017-2018/wiki/Markup-2:-publication-and-Papyri.info)
 * Encoding Ancient Texts (Bodard/Stoyanova), February 2017: [YouTube video](https://www.youtube.com/watch?v=jtXXtzPVAt4); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Encoding-of-ancient-texts)
