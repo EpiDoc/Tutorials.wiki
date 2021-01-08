@@ -6,6 +6,7 @@ This is a draft page, and all the topics below are placeholders for sessions to 
 
 While we re populating the syllabus below, you may find some of these introductions to text encoding and EpiDoc (from the Sunoikisis Digital Classics programmes over the last few years) a useful start.
 
+* EpiDoc XML (Bodard/Sopracasa/Vagionakis), October 2020: [YouTube video](https://youtu.be/AUBUzReTMSI); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/3-EpiDoc)
 * EpiDoc (Bodard/Tupman), February 2020: [YouTube video](https://youtu.be/GXwAlECHAc4); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-3-EpiDoc-1)
 * EFES (Bodard/Filosa/Stoyanova), February 2020: [YouTube video](https://youtu.be/w95M9k4PomU); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-5-EpiDoc-2)
 * Epigraphic Markup: Leiden to EpiDoc (Bodard/Mylonas), January 2019: [YouTube video](https://youtu.be/pkYiM-mHKHo); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-1.-Epigraphic-Markup)
