@@ -17,11 +17,11 @@ While we re populating the syllabus below, you may find some of these introducti
 * Encoding Ancient Texts (Aurora/Bodard/Stoyanova), March 2016: [YouTube video](http://www.youtube.com/watch?v=-Du8gkFxcX8); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Encoding-of-Ancient-Texts-(Leiden,-EpiDoc,-EAGLE,-SoSOL)-(March-2))
 
 ## Topic 1: Introductions
-* History of EpiDoc (Gabby)
-* Electronic publishing (advantages, issues, etc.)
+* History of EpiDoc
+* Electronic publishing 
 * Replacing print with semantic markup (Bibliography example)
-* Structural markup - SGML, XML, TEI
-* Rules of XML (Elli)
+* Structural markup, XML, TEI
+* Rules of XML
 * EpiDoc Guidelines and Quick-references 
 * Editing your XML file
 
@@ -34,7 +34,7 @@ While we re populating the syllabus below, you may find some of these introducti
 * Certainty and precision
 * Metre in EpiDoc
 * Corrections, variants, and editorial history
-* Apparatus Criticus (intro)
+* Apparatus Criticus
 
 ## Topic 3: History and description
 * Full epidoc document structure (including teiHeader, msDesc)
