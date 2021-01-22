@@ -1,4 +1,4 @@
-Welcome to the tutorials syllabus.
+Welcome to the EpiDoc Tutorials and Syllabus site.
 
 This is a draft page, and all the topics below are placeholders for sessions to come soon. Each topic will link to a page with slides, video and instructions.
 
