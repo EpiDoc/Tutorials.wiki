@@ -5,7 +5,7 @@ Department of History and Cultures, Alma Mater Studiorum Università di Bologna
 
 Organisers: Gabriel Bodard & Irene Vagionakis
 
-### Programme tba
+### Programme tba
 
 [Call for participation](https://ics.sas.ac.uk/events/event/23877) (closing date Feb 21, 2021)
 
