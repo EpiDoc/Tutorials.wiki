@@ -2,6 +2,12 @@
 
 This site collects video tutorials and other training resources that can be used to support teaching and learning of [EpiDoc](https://epidoc.stoa.org/) – the use of TEI XML for ancient documentary texts such as those on papyri, inscriptions, seals, and other supports. The resource is in progress; in the meantime you may find the following sections useful.
 
+### All EpiDoc short tutorials
+
+Currently a short list, this page will contain links to all EpiDoc training tutorials and videos as they are produced.
+
+* [All EpiDoc video tutorials](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials)
+
 ### EpiDoc tutorials at Sunoikisis Digital Classics
 
 While we are populating the full EpiDoc syllabus, you may find some of these introductions to text encoding and EpiDoc (from the [Sunoikisis Digital Classics](https://github.com/SunoikisisDC) programmes over the last few years) a useful start.
