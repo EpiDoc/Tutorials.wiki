@@ -1,10 +1,10 @@
-Welcome to the EpiDoc Tutorials and Syllabus site.
+## Welcome to the EpiDoc Tutorials and Syllabus site.
 
-This is a draft page, and all the topics below are placeholders for sessions to come soon. Each topic will link to a page with slides, video and instructions.
+This site collects video tutorials and other training resources that can be used to support teaching and learning of [EpiDoc](https://epidoc.stoa.org/) – the use of TEI XML for ancient documentary texts such as those on papyri, inscriptions, seals, and other supports. The resource is in progress; in the meantime you may find the following sections useful.
 
-## Preamble: introductions to EpiDoc
+### EpiDoc at SunoikisisDC
 
-While we re populating the syllabus below, you may find some of these introductions to text encoding and EpiDoc (from the Sunoikisis Digital Classics programmes over the last few years) a useful start.
+While we are populating the full EpiDoc syllabus, you may find some of these introductions to text encoding and EpiDoc (from the [Sunoikisis Digital Classics](https://github.com/SunoikisisDC) programmes over the last few years) a useful start.
 
 * EpiDoc XML (Bodard/Sopracasa/Vagionakis), October 2020: [YouTube video](https://youtu.be/AUBUzReTMSI); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/3-EpiDoc)
 * EpiDoc (Bodard/Tupman), February 2020: [YouTube video](https://youtu.be/GXwAlECHAc4); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-3-EpiDoc-1)
