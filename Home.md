@@ -20,3 +20,8 @@ The full list of planned or requested EpiDoc tutorial and video topics. Links to
 
 * [Planned EpiDoc Syllabus](https://github.com/EpiDoc/Tutorials/wiki/Planned-syllabus)
 
+### Workshop syllabi
+
+Curated syllabi and workshop programmes, including lists of tutorials and slideshows.
+
+* [Workshop and other syllabi](https://github.com/EpiDoc/Tutorials/wiki/Syllabi)
