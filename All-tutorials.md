@@ -1,7 +1,7 @@
 This currently short page lists all the dedicated EpiDoc tutorial videos that have been produced as teaching and learning aids by the EpiDoc community. This is an unfiltered list; you may find individual curated [syllabi](https://github.com/EpiDoc/Tutorials/wiki/Syllabi) a useful place to start for a self-learning programme.
 
 * [Semantic Markup example](https://youtu.be/1YHfRuqF6q8) ([slides](https://docs.google.com/presentation/d/1di8UJ0b8Iy1GFKI7vqKGLD6wgI9JwR3P0Irnfq1DEjc/present)) (Irene Vagionakis)
-* [Rules of XML](https://youtu.be/PbhSAua8M7I) (Elli Mylonas)
+* [Rules of XML](https://youtu.be/PbhSAua8M7I) ([slides](https://docs.google.com/presentation/d/1xWffXT_9gAUdVTsoqjOpkAB2YENUMaHLSptV1xinN7s/present)) (Elli Mylonas)
 * [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova)
 * [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1rUewlEIDRFdfgdO78zVXFGxc4LzTA3eGVNWO5V07XfA/present)) (Irene Vagionakis)
 * [Fragments and sections of text](https://youtu.be/UEKy6fENHGU) ([slides](http://bit.ly/2mkSXGZ)) (Gabriel Bodard)
