@@ -1,6 +1,7 @@
 # London and Bologna Online EpiDoc Workshop, April 2021
 
 Institute of Classical Studies, University of London
+
 Department of History and Cultures, Alma Mater Studiorum Università di Bologna
 
 Organisers: Gabriel Bodard & Irene Vagionakis
