@@ -1,5 +1,7 @@
 This currently short page lists all the dedicated EpiDoc tutorial videos that have been produced as teaching and learning aids by the EpiDoc community. This is an unfiltered list; you may find individual curated [syllabi](https://github.com/EpiDoc/Tutorials/wiki/Syllabi) a useful place to start for a self-learning programme.
 
+All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.com/channel/UCHo7GnS0M1y7HG4NxnVFb2w).
+
 * [Semantic Markup example](https://youtu.be/1YHfRuqF6q8) ([slides](https://docs.google.com/presentation/d/1di8UJ0b8Iy1GFKI7vqKGLD6wgI9JwR3P0Irnfq1DEjc/present)) (Irene Vagionakis)
 * [Rules of XML](https://youtu.be/PbhSAua8M7I) ([slides](https://docs.google.com/presentation/d/1xWffXT_9gAUdVTsoqjOpkAB2YENUMaHLSptV1xinN7s/present)) (Elli Mylonas)
 * [Latin inscription example in Oxygen](https://youtu.be/JuR70GTBouc) (Irene Vagonakis)
