@@ -4,8 +4,10 @@ All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.c
 
 * [Semantic Markup example](https://youtu.be/1YHfRuqF6q8) ([slides](https://docs.google.com/presentation/d/1di8UJ0b8Iy1GFKI7vqKGLD6wgI9JwR3P0Irnfq1DEjc/present)) (Irene Vagionakis)
 * [Rules of XML](https://youtu.be/PbhSAua8M7I) ([slides](https://docs.google.com/presentation/d/1xWffXT_9gAUdVTsoqjOpkAB2YENUMaHLSptV1xinN7s/present)) (Elli Mylonas)
+* [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis)
 * [Latin inscription example in Oxygen](https://youtu.be/JuR70GTBouc) (Irene Vagionakis)
 * [Greek inscription example in Oxygen](https://youtu.be/X99YYZoZSl0) (Gabriel Bodard)
 * [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova)
 * [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1rUewlEIDRFdfgdO78zVXFGxc4LzTA3eGVNWO5V07XfA/present)) (Irene Vagionakis)
+* [Certainty and precision](https://youtu.be/XEXMlNGxx9M) (Gabriel Bodard)
 * [Fragments and sections of text](https://youtu.be/UEKy6fENHGU) ([slides](http://bit.ly/2mkSXGZ)) (Gabriel Bodard)
