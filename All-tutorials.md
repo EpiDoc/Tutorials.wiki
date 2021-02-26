@@ -9,5 +9,5 @@ All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.c
 * [Greek inscription example in Oxygen](https://youtu.be/X99YYZoZSl0) (Gabriel Bodard)
 * [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova)
 * [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1rUewlEIDRFdfgdO78zVXFGxc4LzTA3eGVNWO5V07XfA/present)) (Irene Vagionakis)
-* [Certainty and precision](https://youtu.be/XEXMlNGxx9M) (Gabriel Bodard)
+* [Certainty and precision](https://youtu.be/XEXMlNGxx9M) ([slides](https://docs.google.com/presentation/d/1RUct4ecZd5aUPusHM6HKB-x9akZSJlZs0zG8-BWPS0c/present)) (Gabriel Bodard)
 * [Fragments and sections of text](https://youtu.be/UEKy6fENHGU) ([slides](http://bit.ly/2mkSXGZ)) (Gabriel Bodard)
