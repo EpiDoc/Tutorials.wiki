@@ -2,7 +2,7 @@ This currently short page lists all the dedicated EpiDoc tutorial videos that ha
 
 All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.com/channel/UCHo7GnS0M1y7HG4NxnVFb2w).
 
-* [Why Publish inscriptions with XML?](https://youtu.be/oaTJW2y0yU8) ([slides]()) (Charlotte Tupman) (15 min)
+* [Why Publish inscriptions with XML?](https://youtu.be/oaTJW2y0yU8) ([slides](https://docs.google.com/presentation/d/1GXEEqR089tbOFMdi0l3J4JmSfI2klrFJX1rea7nPU_0/present)) (Charlotte Tupman) (15 min)
 * [Semantic Markup example](https://youtu.be/1YHfRuqF6q8) ([slides](https://docs.google.com/presentation/d/1di8UJ0b8Iy1GFKI7vqKGLD6wgI9JwR3P0Irnfq1DEjc/present)) (Irene Vagionakis) (9 min)
 * [Rules of XML](https://youtu.be/PbhSAua8M7I) ([slides](https://docs.google.com/presentation/d/1xWffXT_9gAUdVTsoqjOpkAB2YENUMaHLSptV1xinN7s/present)) (Elli Mylonas) (27 min)
 * [EpiDoc Transcription Quick-Reference](https://youtu.be/TdugL3P_6VI) ([QuickRef](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)) (Gabriel Bodard) (10 min)
