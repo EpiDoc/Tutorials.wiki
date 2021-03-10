@@ -12,6 +12,7 @@ All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.c
 * [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova) (18 min)
 * [Structure of an EpiDoc Edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit)) (Irene Vagionakis) (18 min)
 * [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1rUewlEIDRFdfgdO78zVXFGxc4LzTA3eGVNWO5V07XfA/present)) (Irene Vagionakis) (8 min)
+* [Symbols](https://youtu.be/dJFQ5deKquM) ([slides](https://docs.google.com/presentation/d/1vco4xkRb91YD705UmGxikIOMDuSRW61k0qLL21ubzPw/present)) (Irene Vagionakis) (10 min)
 * [Complex lacunae](https://youtu.be/5IldEHfFCeg) ([slides](http://tinyurl.com/gaplacuna)) (Gabriel Bodard) (14 min)
 * [Certainty and precision](https://youtu.be/XEXMlNGxx9M) ([slides](https://docs.google.com/presentation/d/1RUct4ecZd5aUPusHM6HKB-x9akZSJlZs0zG8-BWPS0c/present)) (Gabriel Bodard) (17 min)
 * [Fragments and sections of text](https://youtu.be/UEKy6fENHGU) ([slides](http://bit.ly/2mkSXGZ)) (Gabriel Bodard) (19 min)
