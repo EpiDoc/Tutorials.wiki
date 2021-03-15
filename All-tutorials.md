@@ -27,4 +27,5 @@ All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.c
 
 ### Description and History
 
-tba
+* [Description of Object]() ([slides](https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/edit)) (Irene Vagionakis) (NN min)
+* [Origin date](https://youtu.be/1617chQsYc8) ([slides](https://docs.google.com/presentation/d/1v2vS2t5b2zbDhjA9YQ9SPOGA6iEkDysTE-cv0_vjrhA/present)) (Gabriel Bodard) (18 min)
