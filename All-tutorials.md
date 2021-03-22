@@ -40,3 +40,7 @@ All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.c
 
 * [Places mentioned in text](https://youtu.be/B3deTFww3ig) ([slides](https://docs.google.com/presentation/d/1QjYA5bEE_hkb-A2Cs8STDs65tEBpH8g0d7ys1CQrNKQ/present)) (Irene Vagionakis) (5 min)
 * [Arbitrarily indexable features](https://youtu.be/e0aRiXe9cZg) ([slides](https://docs.google.com/presentation/d/1K3vbT_yCiLO7pAKdlm6Ss3WkomssZHOsmDa3879b-X0/present)) (Irene Vagionakis) (6 min)
+
+### Other
+
+* (Including images](https://youtu.be/gfISKmoehYc) ([slides](https://docs.google.com/presentation/d/13_Ml2e1X_hS45MuaLJcVxfM_cj-ufIe9T0doj2fOBBg/present)) (Irene Vagionakis) (5 min)
