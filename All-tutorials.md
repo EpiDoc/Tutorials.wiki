@@ -25,7 +25,7 @@ All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.c
 * [Certainty and precision](https://youtu.be/XEXMlNGxx9M) ([slides](https://docs.google.com/presentation/d/1RUct4ecZd5aUPusHM6HKB-x9akZSJlZs0zG8-BWPS0c/present)) (Gabriel Bodard) (17 min)
 * [Fragments and sections of text](https://youtu.be/UEKy6fENHGU) ([slides](http://bit.ly/2mkSXGZ)) (Gabriel Bodard) (19 min)
 * [Verse Inscriptions](https://youtu.be/PGOCJBOMi6Q) ([slides](http://tinyurl.com/verseepidoc)) (Gabriel Bodard) (13 min)
-* [Apparatus Criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (12 min)
+* [Apparatus Criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)
 
 ### Description and History
 
