@@ -10,7 +10,7 @@ Curated syllabi and workshop programmes, including lists of tutorials and slides
 
 ### All EpiDoc short tutorials
 
-Currently a short list, this page will contain links to all EpiDoc training tutorials and videos as they are produced.
+An unsorted list, this page will contain links to all EpiDoc training tutorials and videos as they are produced.
 
 * [All EpiDoc video tutorials](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials)
 
