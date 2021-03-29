@@ -1,6 +1,6 @@
 ## Welcome to the EpiDoc Tutorials and Syllabus site.
 
-This site collects video tutorials and other training resources that can be used to support teaching and learning of [EpiDoc](https://epidoc.stoa.org/) – the use of TEI XML for ancient documentary texts such as those on papyri, inscriptions, seals, and other supports. The resource is in progress; in the meantime you may find the following sections useful.
+This site collects video tutorials and other training resources that can be used to support teaching and learning of [EpiDoc](https://epidoc.stoa.org/) – the use of TEI XML for ancient documentary texts such as those on papyri, inscriptions, seals, and other supports.
 
 ### Workshop syllabi
 
