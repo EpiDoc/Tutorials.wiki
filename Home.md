@@ -16,7 +16,7 @@ An unsorted list, this page will contain links to all EpiDoc training tutorials 
 
 ### EpiDoc tutorials at other sites
 
-While we are populating the full EpiDoc syllabus, you may find some of these introductions to text encoding and EpiDoc a useful start.
+You may still find some of these older introductions to text encoding and EpiDoc useful.
 
 * [EpiDoc at Sunoikisis Digital Classics](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-at-SunoikisisDC)
 * [EpiDoc training materials](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Training_Materials) from Digital Classicist
