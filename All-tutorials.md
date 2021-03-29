@@ -42,7 +42,7 @@ All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.c
 ### Indexing
 
 * [Authority lists](https://youtu.be/zYJvxuy9J7M) ([slides](https://docs.google.com/presentation/d/1uub14Rw_EHv9sDxf_feFgGzRmlAVn-k_pTuBzYlRMxg/edit)) (Martina Filosa) (16 min)
-* [Words and lemmatisation](https://youtu.be/QF2L_hWqzJA) ([slides](https://docs.google.com/presentation/d/1mp1wyDAY4Tb_tEMbxwWKiVMxdg7N-O7D6TeJ1WhKJcQ/present)) (Gabriel Bodard) (10 min)
+* [Words and lemmatisation](https://youtu.be/QF2L_hWqzJA) ([slides](https://docs.google.com/presentation/d/1mp1wyDAY4Tb_tEMbxwWKiVMxdg7N-O7D6TeJ1WhKJcQ/present)) (Gabriel Bodard) (18 min)
 * [Places mentioned in text](https://youtu.be/B3deTFww3ig) ([slides](https://docs.google.com/presentation/d/1QjYA5bEE_hkb-A2Cs8STDs65tEBpH8g0d7ys1CQrNKQ/present)) (Irene Vagionakis) (5 min)
 * [Names and persons](https://youtu.be/UfVZcc1oFJ8) ([slides](https://docs.google.com/presentation/d/1jzL62tv_Xmjx-H8Bdd3ejB_woJQJcgd8xTEAXTohQlM/present)) (Gabriel Bodard) (8 min)
 * [Arbitrarily indexable features](https://youtu.be/e0aRiXe9cZg) ([slides](https://docs.google.com/presentation/d/1K3vbT_yCiLO7pAKdlm6Ss3WkomssZHOsmDa3879b-X0/present)) (Irene Vagionakis) (6 min)
