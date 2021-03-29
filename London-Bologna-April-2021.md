@@ -6,12 +6,9 @@ In collaboration with the [ENCODE Project](https://site.unibo.it/encode/).
 
 Organisers: Gabriel Bodard & Irene Vagionakis
 
-[Call for participation](https://ics.sas.ac.uk/events/event/23877) (closing date Feb 21, 2021)
-
-Fee: £100 / £50 unwaged and unfunded
 
 
-### Programme:
+### Detailed programme tba
 
 ### Introductions
 
