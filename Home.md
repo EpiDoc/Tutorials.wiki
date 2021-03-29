@@ -8,11 +8,12 @@ Currently a short list, this page will contain links to all EpiDoc training tuto
 
 * [All EpiDoc video tutorials](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials)
 
-### EpiDoc tutorials at Sunoikisis Digital Classics
+### EpiDoc tutorials at other sites
 
-While we are populating the full EpiDoc syllabus, you may find some of these introductions to text encoding and EpiDoc (from the [Sunoikisis Digital Classics](https://github.com/SunoikisisDC) programmes over the last few years) a useful start.
+While we are populating the full EpiDoc syllabus, you may find some of these introductions to text encoding and EpiDoc a useful start.
 
-* [EpiDoc at SunoikisisDC](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-at-SunoikisisDC)
+* [EpiDoc at Sunoikisis Digital Classics](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-at-SunoikisisDC)
+* [EpiDoc training materials](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Training_Materials) from Digital Classicist
 
 ### Aspirational list of EpiDoc video tutorials
 
