@@ -18,6 +18,7 @@ Organisers: Gabriel Bodard & Irene Vagionakis
 * [Introduction to Oxygen XML Editor](https://youtu.be/JqnhTCpeIOg) (Gabriel Bodard) (19 min)
 * [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova) (18 min)
 * [Structure of an EpiDoc Edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit)) (Irene Vagionakis) (18 min)
+* [Including images](https://youtu.be/gfISKmoehYc) ([slides](https://docs.google.com/presentation/d/13_Ml2e1X_hS45MuaLJcVxfM_cj-ufIe9T0doj2fOBBg/present)) (Irene Vagionakis) (6 min)
 
 ### Text encoding
 
@@ -53,8 +54,4 @@ Organisers: Gabriel Bodard & Irene Vagionakis
 * [Names and persons](https://youtu.be/UfVZcc1oFJ8) ([slides](https://docs.google.com/presentation/d/1jzL62tv_Xmjx-H8Bdd3ejB_woJQJcgd8xTEAXTohQlM/present)) (Gabriel Bodard) (15 min)
 * [Arbitrarily indexable features](https://youtu.be/e0aRiXe9cZg) ([slides](https://docs.google.com/presentation/d/1K3vbT_yCiLO7pAKdlm6Ss3WkomssZHOsmDa3879b-X0/present)) (Irene Vagionakis) (6 min)
 * [Indexing transcription features](https://youtu.be/srIle-gQiLw) ([slides](https://docs.google.com/presentation/d/194gabbxy5O4vwwpbnh1UlG2ZSJ9ZEsdU3nD0xWp_2U8/present)) (Irene Vagionakis) (5 min)
-
-### Other
-
 * [Bibliography](https://youtu.be/XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present)) (Gabriel Bodard) (16 min)
-* [Including images](https://youtu.be/gfISKmoehYc) ([slides](https://docs.google.com/presentation/d/13_Ml2e1X_hS45MuaLJcVxfM_cj-ufIe9T0doj2fOBBg/present)) (Irene Vagionakis) (6 min)
