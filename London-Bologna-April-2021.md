@@ -6,6 +6,35 @@ In collaboration with the [ENCODE Project](https://site.unibo.it/encode/).
 
 Organisers: Gabriel Bodard & Irene Vagionakis
 
+### Programme
+All times UK (UTC+1)
+
+**Monday April 12**
+14:00–15:00 Live session 1: welcome; introduction to workshop and exercises
+Exercise: Encode transcription features and display in EFES
+
+**Tuesday April 13**
+Various times: live Q&A sessions
+Exercise: Advanced transcription features
+
+**Wednesday April 14**
+14:00–15:00 Live session 3: feedback on exercises and discussion; introduction to further exercises
+Exercise: Encode history and description of object
+
+**Thursday April 15**
+Various times: live Q&A sessions
+Exercise: Indexing features
+
+**Friday April 16**
+14:00–15:00 Live session 5: feedback on workshop; EpiDoc community and resources; what next?
+17:00 seminar: [Machines Reading and Deciphering Maya Hieroglyphs: Towards a Digital Epigraphy of Maya Hieroglyphic Writing](https://youtu.be/VuAAY5gnMyE), by Christian Prager (University of Bonn) & Cristina Vertan (University of Hamburg)
+
+**Throughout**
+* Online video tutorials (see below)
+* Exercises
+* Forum discussion
+* Markup list for advanced questions
+
 ## Video tutorials
 
 ### Introductions
