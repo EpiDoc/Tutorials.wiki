@@ -107,7 +107,7 @@ For all exercises, you are encouraged to use your own texts from your project, o
 * [US Epigraphy project]() (mostly Latin)
 
 Details of the daily exercises follows:
-1. **Encode transcription features and display in EFES** : 
+1. **Encode transcription features and display in EFES** : take at least 5 inscriptions or papyri (more if they are all very short), create a copy of the [EpiDoc Template] file, and encode the basic Leiden-like transcription features in EpiDoc. Copy your files into the `content/xml/epidoc/` folder of your EFES install, and check that you can see the text in your browser.
 1. **Advanced transcription features** : 
 1. **Encode history and description of object** : 
 1. **Tag indexing features** : 
