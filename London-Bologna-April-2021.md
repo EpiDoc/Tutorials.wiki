@@ -107,4 +107,6 @@ For all exercises, you are encouraged to use your own texts from your project, o
 * [US Epigraphy project]() (mostly Latin)
 
 Details of the daily exercises follows:
-1. 
+1. **Encode transcription features and display in EFES** : 
+1. **Advanced transcription features** : 
+1. **** : 
