@@ -94,3 +94,17 @@ Exercise: Indexing features
 * [Arbitrarily indexable features](https://youtu.be/e0aRiXe9cZg) ([slides](https://docs.google.com/presentation/d/1K3vbT_yCiLO7pAKdlm6Ss3WkomssZHOsmDa3879b-X0/present)) (Irene Vagionakis) (6 min)
 * [Indexing transcription features](https://youtu.be/srIle-gQiLw) ([slides](https://docs.google.com/presentation/d/194gabbxy5O4vwwpbnh1UlG2ZSJ9ZEsdU3nD0xWp_2U8/present)) (Irene Vagionakis) (5 min)
 * [Bibliography](https://youtu.be/XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present)) (Gabriel Bodard) (16 min)
+
+### Exercises
+
+For all exercises, you are encouraged to use your own texts from your project, or texts that you are interested in and know well. If you want suggestions, you may copy texts and/or descriptive data from some of the following projects:
+* [Epigraphic Database Heidelberg]() (Latin inscriptions)
+* [PHI Epigraphy]() (Greek inscriptions)
+* [Papyri.info](http://papyri.info/) (Greek Papyri)
+* [Inscriptions of the Northern Black Sea]() (mostly Greek inscriptions)
+* [Roman Inscriptions of Britain]() (Latin inscriptions)
+* [Collection of Greek Ritual Norms](http://cgrn.ulg.ac.be/) (Greek inscriptions)
+* [US Epigraphy project]() (mostly Latin)
+
+Details of the daily exercises follows:
+1. 
