@@ -98,13 +98,13 @@ Exercise: Indexing features
 ### Exercises
 
 For all exercises, you are encouraged to use your own texts from your project, or texts that you are interested in and know well. If you want suggestions, you may copy texts and/or descriptive data from some of the following projects:
-* [Epigraphic Database Heidelberg]() (Latin inscriptions)
-* [PHI Epigraphy]() (Greek inscriptions)
+* [Epigraphic Database Heidelberg](https://edh-www.adw.uni-heidelberg.de/) (Latin inscriptions)
+* [PHI Epigraphy](https://inscriptions.packhum.org/) (Greek inscriptions)
 * [Papyri.info](http://papyri.info/) (Greek Papyri)
-* [Inscriptions of the Northern Black Sea]() (mostly Greek inscriptions)
-* [Roman Inscriptions of Britain]() (Latin inscriptions)
+* [Inscriptions of the Northern Black Sea](https://iospe.kcl.ac.uk/) (mostly Greek inscriptions)
+* [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (Latin inscriptions)
 * [Collection of Greek Ritual Norms](http://cgrn.ulg.ac.be/) (Greek inscriptions)
-* [US Epigraphy project]() (mostly Latin)
+* [US Epigraphy project](https://usepigraphy.brown.edu/) (mostly Latin inscriptions)
 
 Details of the daily exercises follows:
 1. **Encode transcription features and display in EFES** : take at least 5 inscriptions or papyri (more if they are all very short), create a copy of the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) file, and encode the basic Leiden-like transcription features in EpiDoc. Copy your files into the `content/xml/epidoc/` folder of your EFES install, and check that you can see the text in your browser.
