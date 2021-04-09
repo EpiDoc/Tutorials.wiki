@@ -109,4 +109,5 @@ For all exercises, you are encouraged to use your own texts from your project, o
 Details of the daily exercises follows:
 1. **Encode transcription features and display in EFES** : 
 1. **Advanced transcription features** : 
-1. **** : 
+1. **Encode history and description of object** : 
+1. **Tag indexing features** : 
