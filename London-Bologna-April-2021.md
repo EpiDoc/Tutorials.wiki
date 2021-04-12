@@ -44,6 +44,7 @@ Exercise: Indexing features
 * Exercises
 * Forum discussion
 * Markup list for advanced questions
+* Social space in Wonderme room
 
 ## Video tutorials
 
