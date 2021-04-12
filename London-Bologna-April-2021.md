@@ -51,18 +51,18 @@ Exercise: Indexing features
 ### Introductions
 
 * [Origins, goals and contributions to EpiDoc](https://youtu.be/TwGS47RqGWs) ([slides](https://docs.google.com/presentation/d/1XFiIBgoFiyvcfQm6dDDqK5XS5S5IfSmMDgA3AI6IBbQ/present)) (Gabriel Bodard) (27 min)
-* [Why Publish inscriptions with XML?](https://youtu.be/oaTJW2y0yU8) ([slides](https://docs.google.com/presentation/d/1GXEEqR089tbOFMdi0l3J4JmSfI2klrFJX1rea7nPU_0/present)) (Charlotte Tupman) (18 min)
-* [Semantic Markup example](https://youtu.be/1YHfRuqF6q8) ([slides](https://docs.google.com/presentation/d/1di8UJ0b8Iy1GFKI7vqKGLD6wgI9JwR3P0Irnfq1DEjc/present)) (Irene Vagionakis) (9 min)
+* [Why publish inscriptions with XML?](https://youtu.be/oaTJW2y0yU8) ([slides](https://docs.google.com/presentation/d/1GXEEqR089tbOFMdi0l3J4JmSfI2klrFJX1rea7nPU_0/present)) (Charlotte Tupman) (18 min)
+* [Semantic markup example](https://youtu.be/1YHfRuqF6q8) ([slides](https://docs.google.com/presentation/d/1di8UJ0b8Iy1GFKI7vqKGLD6wgI9JwR3P0Irnfq1DEjc/present)) (Irene Vagionakis) (9 min)
 * [Rules of XML](https://youtu.be/PbhSAua8M7I) ([slides](https://docs.google.com/presentation/d/1xWffXT_9gAUdVTsoqjOpkAB2YENUMaHLSptV1xinN7s/present)) (Elli Mylonas) (27 min)
 * [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) (13 min)
 * [Introduction to Oxygen XML Editor](https://youtu.be/JqnhTCpeIOg) (Gabriel Bodard) (19 min)
 * [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova) (18 min)
-* [Structure of an EpiDoc Edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit)) (Irene Vagionakis) (18 min)
+* [Structure of an EpiDoc edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit)) (Irene Vagionakis) (18 min)
 * [Including images](https://youtu.be/gfISKmoehYc) ([slides](https://docs.google.com/presentation/d/13_Ml2e1X_hS45MuaLJcVxfM_cj-ufIe9T0doj2fOBBg/present)) (Irene Vagionakis) (6 min)
 
 ### Session 1: Basic text encoding
 
-* [EpiDoc Transcription Quick-Reference](https://youtu.be/TdugL3P_6VI) ([QuickRef](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)) (Gabriel Bodard) (10 min)
+* [EpiDoc transcription QuickReference](https://youtu.be/TdugL3P_6VI) ([QuickRef](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)) (Gabriel Bodard) (10 min)
 * [Latin inscription example in Oxygen](https://youtu.be/JuR70GTBouc) (Irene Vagionakis) (17 min)
 * [Greek inscription example in Oxygen](https://youtu.be/X99YYZoZSl0) (Gabriel Bodard) (34 min)
 * [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1Pg_llzQT1heMs98EgMUT7w1uGY0RgwBgTbpKrVy4cJ8/present)) (Irene Vagionakis) (8 min)
@@ -74,8 +74,8 @@ Exercise: Indexing features
 * [Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)
 * [Certainty and precision](https://youtu.be/XEXMlNGxx9M) ([slides](https://docs.google.com/presentation/d/1RUct4ecZd5aUPusHM6HKB-x9akZSJlZs0zG8-BWPS0c/present)) (Gabriel Bodard) (17 min)
 * [Fragments and sections of text](https://youtu.be/UEKy6fENHGU) ([slides](http://bit.ly/2mkSXGZ)) (Gabriel Bodard) (19 min)
-* [Verse Inscriptions](https://youtu.be/PGOCJBOMi6Q) ([slides](http://tinyurl.com/verseepidoc)) (Gabriel Bodard) (13 min)
-* [Apparatus Criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)
+* [Verse inscriptions](https://youtu.be/PGOCJBOMi6Q) ([slides](http://tinyurl.com/verseepidoc)) (Gabriel Bodard) (13 min)
+* [Apparatus criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)
 
 ### Session 3: Description and History
 
@@ -83,9 +83,9 @@ Exercise: Indexing features
 * [Edition metadata](https://youtu.be/mlk1buDWfgU) ([slides](https://docs.google.com/presentation/d/1oC6It_EUlITKul7v9prKn9NMhM5hrd8l__ZQbBwA4eA/present)) (Gabriel Bodard) (16 min)
 * [Recording responsibility and revisions](https://youtu.be/aDLH-UN__o0) ([slides](https://docs.google.com/presentation/d/14BgslCamAGFuumySRIR05CGUBlBKg6x9nrFsS9yReTI/present)) (Polina Yordanova) (5 min)
 * [Repository and identifier](https://youtu.be/P2p5aiPnYA0) ([slides](https://docs.google.com/presentation/d/1MjUT2e9-s4FQYKjoo8zOswmMq_B94_tf4FwK8VPrgIE/present)) (Irene Vagionakis) (6 min)
-* [Description of Object](https://youtu.be/wbbRpSKa-ZY) ([slides](https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present)) (Irene Vagionakis) (9 min)
+* [Description of object](https://youtu.be/wbbRpSKa-ZY) ([slides](https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present)) (Irene Vagionakis) (9 min)
 * [Description of campus or layout](https://youtu.be/qUQwSLxC0jE) ([slides](https://docs.google.com/presentation/d/1HM5n2BTJSiEro_eilXlDxiW725FKtQTEc_Gp8LRBwtY/present)) (Gabriel Bodard) (5 min)
-* [Description of Hands, Lettering and Script](https://youtu.be/DEL4K0COJvM) ([slides](https://docs.google.com/presentation/d/1bR37tfFsS791rJ9T_FhtWMxsaeJLxCZi1xwOIs6Pa2s/present)) (Gabriel Bodard) (10 min)
+* [Description of hands, lettering and script](https://youtu.be/DEL4K0COJvM) ([slides](https://docs.google.com/presentation/d/1bR37tfFsS791rJ9T_FhtWMxsaeJLxCZi1xwOIs6Pa2s/present)) (Gabriel Bodard) (10 min)
 * [Origin date](https://youtu.be/1617chQsYc8) ([slides](https://docs.google.com/presentation/d/1v2vS2t5b2zbDhjA9YQ9SPOGA6iEkDysTE-cv0_vjrhA/present)) (Gabriel Bodard) (18 min)
 * [Origin and locations of object](https://youtu.be/biQl8iqTtII) ([slides](https://docs.google.com/presentation/d/1yVye7sNb2lhoYbxvLcUlwxbCIPajg_MovR6ugPUCos0/present)) (Irene Vagionakis) (12 min)
 
