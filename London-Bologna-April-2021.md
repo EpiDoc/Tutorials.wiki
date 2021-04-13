@@ -121,4 +121,5 @@ Files to download and copy (right-click and "save link as…"):
 * [EpiDoc Schema](https://epidoc.stoa.org/schema/latest/tei-epidoc.rng)
 
 *NB*1: make a copy of the template under a new name before editing it, so you can have a new copy for each EpiDoc text you edit.
+
 *NB*2: do not copy the schema file (`tei-epidoc.rng`) into the EpiDoc folder in EFES, or the programme will not be able to harvest and index properly.
