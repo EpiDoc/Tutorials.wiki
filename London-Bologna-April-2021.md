@@ -115,3 +115,10 @@ Details of the daily exercises follows:
 1. **Advanced transcription features** : Continue practicing as above, but also find some papyri or inscriptions with more advanced features (editorial corrections, ancient scribal substitution, etc.) to encode.
 1. **Encode history and description of object** : Keep practicing all of the above, but also encode the history and description of the objects in your EpiDoc files.
 1. **Tag indexing features** : Add to your EpiDoc files encoding for features of the text or edition that it would be useful to index in your project. If these are features that are already catered for by EFES, you may (after harvesting and indexing) see whether they appear in the EFES indexes when you upload them.
+
+Files to download and copy (right-click and "save link as…"):
+* [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) 
+* [EpiDoc Schema](https://epidoc.stoa.org/schema/latest/tei-epidoc.rng)
+
+*NB*1: make a copy of the template under a new name before editing it, so you can have a new copy for each EpiDoc text you edit.
+*NB*2: do not copy the schema file (`tei-epidoc.rng`) into the EpiDoc folder in EFES, or the programme will not be able to harvest and index properly.
