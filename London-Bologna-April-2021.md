@@ -50,24 +50,34 @@ Exercise: Indexing features
 
 ### Introductions
 
-* [Origins, goals and contributions to EpiDoc](https://youtu.be/TwGS47RqGWs) ([slides](https://docs.google.com/presentation/d/1XFiIBgoFiyvcfQm6dDDqK5XS5S5IfSmMDgA3AI6IBbQ/present)) (Gabriel Bodard) (27 min)
-* [Why publish inscriptions with XML?](https://youtu.be/oaTJW2y0yU8) ([slides](https://docs.google.com/presentation/d/1GXEEqR089tbOFMdi0l3J4JmSfI2klrFJX1rea7nPU_0/present)) (Charlotte Tupman) (18 min)
+#### start with:
+
 * [Semantic markup example](https://youtu.be/1YHfRuqF6q8) ([slides](https://docs.google.com/presentation/d/1di8UJ0b8Iy1GFKI7vqKGLD6wgI9JwR3P0Irnfq1DEjc/present)) (Irene Vagionakis) (9 min)
 * [Rules of XML](https://youtu.be/PbhSAua8M7I) ([slides](https://docs.google.com/presentation/d/1xWffXT_9gAUdVTsoqjOpkAB2YENUMaHLSptV1xinN7s/present)) (Elli Mylonas) (27 min)
-* [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) (13 min)
 * [Introduction to Oxygen XML Editor](https://youtu.be/JqnhTCpeIOg) (Gabriel Bodard) (19 min)
 * [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova) (18 min)
+
+#### and then as needed:
+
+* [Origins, goals and contributions to EpiDoc](https://youtu.be/TwGS47RqGWs) ([slides](https://docs.google.com/presentation/d/1XFiIBgoFiyvcfQm6dDDqK5XS5S5IfSmMDgA3AI6IBbQ/present)) (Gabriel Bodard) (27 min)
+* [Why publish inscriptions with XML?](https://youtu.be/oaTJW2y0yU8) ([slides](https://docs.google.com/presentation/d/1GXEEqR089tbOFMdi0l3J4JmSfI2klrFJX1rea7nPU_0/present)) (Charlotte Tupman) (18 min)
+* [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) (13 min)
 * [Structure of an EpiDoc edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit)) (Irene Vagionakis) (18 min)
 * [Including images](https://youtu.be/gfISKmoehYc) ([slides](https://docs.google.com/presentation/d/13_Ml2e1X_hS45MuaLJcVxfM_cj-ufIe9T0doj2fOBBg/present)) (Irene Vagionakis) (6 min)
 
 ### Session 1: Basic text encoding
 
+#### start with:
+
 * [EpiDoc transcription QuickReference](https://youtu.be/TdugL3P_6VI) ([QuickRef](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)) (Gabriel Bodard) (10 min)
+
+#### and then as needed:
+
 * [Latin inscription example in Oxygen](https://youtu.be/JuR70GTBouc) (Irene Vagionakis) (17 min)
 * [Greek inscription example in Oxygen](https://youtu.be/X99YYZoZSl0) (Gabriel Bodard) (34 min)
 * [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1Pg_llzQT1heMs98EgMUT7w1uGY0RgwBgTbpKrVy4cJ8/present)) (Irene Vagionakis) (8 min)
-* [Symbols](https://youtu.be/dJFQ5deKquM) ([slides](https://docs.google.com/presentation/d/1vco4xkRb91YD705UmGxikIOMDuSRW61k0qLL21ubzPw/present)) (Irene Vagionakis) (10 min)
 * [Complex lacunae](https://youtu.be/5IldEHfFCeg) ([slides](http://tinyurl.com/gaplacuna)) (Gabriel Bodard) (14 min)
+* [Symbols](https://youtu.be/dJFQ5deKquM) ([slides](https://docs.google.com/presentation/d/1vco4xkRb91YD705UmGxikIOMDuSRW61k0qLL21ubzPw/present)) (Irene Vagionakis) (10 min)
 
 ### Session 2: Advanced text encoding
 
@@ -78,6 +88,7 @@ Exercise: Indexing features
 * [Apparatus criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)
 
 ### Session 3: Description and History
+
 
 * **[Structure QuickReference](https://youtu.be/hk8RyH7tBY4)** ([PDF](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/structure-cheatsheet.pdf?format=raw)) (Irene Vagionakis) (5 min)
    * watch this one and then start the exercises. Others will help to fill in gaps later.
