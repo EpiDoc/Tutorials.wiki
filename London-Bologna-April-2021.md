@@ -62,7 +62,7 @@ Exercise: Indexing features
 * [Origins, goals and contributions to EpiDoc](https://youtu.be/TwGS47RqGWs) ([slides](https://docs.google.com/presentation/d/1XFiIBgoFiyvcfQm6dDDqK5XS5S5IfSmMDgA3AI6IBbQ/present)) (Gabriel Bodard) (27 min)
 * [Why publish inscriptions with XML?](https://youtu.be/oaTJW2y0yU8) ([slides](https://docs.google.com/presentation/d/1GXEEqR089tbOFMdi0l3J4JmSfI2klrFJX1rea7nPU_0/present)) (Charlotte Tupman) (18 min)
 * [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) (Irene Vagionakis) (13 min)
-* [Structure of an EpiDoc edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit)) (Irene Vagionakis) (18 min)
+* [Structure of an EpiDoc edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/present)) (Irene Vagionakis) (18 min)
 * [Including images](https://youtu.be/gfISKmoehYc) ([slides](https://docs.google.com/presentation/d/13_Ml2e1X_hS45MuaLJcVxfM_cj-ufIe9T0doj2fOBBg/present)) (Irene Vagionakis) (6 min)
 
 ### Session 1: Basic text encoding
@@ -103,7 +103,7 @@ Exercise: Indexing features
 
 ### Session 4: Indexing
 
-* **[Authority lists](https://youtu.be/zYJvxuy9J7M)** ([slides](https://docs.google.com/presentation/d/1uub14Rw_EHv9sDxf_feFgGzRmlAVn-k_pTuBzYlRMxg/edit)) (Martina Filosa) (16 min)
+* **[Authority lists](https://youtu.be/zYJvxuy9J7M)** ([slides](https://docs.google.com/presentation/d/1uub14Rw_EHv9sDxf_feFgGzRmlAVn-k_pTuBzYlRMxg/present)) (Martina Filosa) (16 min)
 * **[Places mentioned in text](https://youtu.be/B3deTFww3ig)** ([slides](https://docs.google.com/presentation/d/1QjYA5bEE_hkb-A2Cs8STDs65tEBpH8g0d7ys1CQrNKQ/present)) (Irene Vagionakis) (5 min)
    * watch the first two above, and then start the exercises. Others will help to fill in gaps later.
 * [Words and lemmatisation](https://youtu.be/QF2L_hWqzJA) ([slides](https://docs.google.com/presentation/d/1mp1wyDAY4Tb_tEMbxwWKiVMxdg7N-O7D6TeJ1WhKJcQ/present)) (Gabriel Bodard) (18 min)
