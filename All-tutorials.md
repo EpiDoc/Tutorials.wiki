@@ -1,4 +1,4 @@
-This currently short page lists all the dedicated EpiDoc tutorial videos that have been produced as teaching and learning aids by the EpiDoc community. This is an unfiltered list; you may find individual curated [syllabi](https://github.com/EpiDoc/Tutorials/wiki/Syllabi) a useful place to start for a self-learning programme.
+This page lists all the dedicated EpiDoc tutorial videos that have been produced as teaching and learning aids by the EpiDoc community. This is an unfiltered list; you may find individual curated [syllabi](https://github.com/EpiDoc/Tutorials/wiki/Syllabi) a useful place to start for a self-learning programme.
 
 All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.com/channel/UCHo7GnS0M1y7HG4NxnVFb2w).
 
