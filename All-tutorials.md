@@ -53,5 +53,8 @@ All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.c
 
 * [Bibliography](https://youtu.be/XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present)) (Gabriel Bodard) (16 min)
 * [Including images](https://youtu.be/gfISKmoehYc) ([slides](https://docs.google.com/presentation/d/13_Ml2e1X_hS45MuaLJcVxfM_cj-ufIe9T0doj2fOBBg/present)) (Irene Vagionakis) (6 min)
+
+### EFES customisation
+
 * [Customising indices in EFES](https://www.youtube.com/watch?v=msd68lht4iw&list=PLznGyfW6iGH2am60cHMNVnzVDZuVaYp_O) ([slides](https://docs.google.com/presentation/d/1aXUfVZKSxMVHc5tFjZDthkIBw-2auzxdb_sivZ6QxeY/present)) (Martina Filosa) (1 h 45 min)
 * [Customising facets in EFES, preceded by a recap on indices](https://www.youtube.com/watch?v=FwtSEFmQo4o&list=PLznGyfW6iGH2am60cHMNVnzVDZuVaYp_O) ([slides](https://docs.google.com/presentation/d/1Mh-v9hlsjPqxzudQxCXVEwT9flc-QhhJ_orQ2nrTnD4/present)) (Martina Filosa, Irene Vagionakis) (1 h 12 min)
