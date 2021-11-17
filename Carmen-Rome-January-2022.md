@@ -46,3 +46,8 @@ Watch section 1. Introduction before the workshop starts. Sections 2.–4. conta
 * [Names and persons](https://youtu.be/UfVZcc1oFJ8) ([slides](https://docs.google.com/presentation/d/1jzL62tv_Xmjx-H8Bdd3ejB_woJQJcgd8xTEAXTohQlM/present)) (Gabriel Bodard) (15 min)
 * (advanced) [Arbitrarily indexable features](https://youtu.be/e0aRiXe9cZg) ([slides](https://docs.google.com/presentation/d/1K3vbT_yCiLO7pAKdlm6Ss3WkomssZHOsmDa3879b-X0/present)) (Irene Vagionakis) (6 min)
 * (advanced) [Indexing transcription features](https://youtu.be/srIle-gQiLw) ([slides](https://docs.google.com/presentation/d/194gabbxy5O4vwwpbnh1UlG2ZSJ9ZEsdU3nD0xWp_2U8/present)) (Irene Vagionakis) (5 min)
+
+#### 5. Bibliography and images
+
+* [Bibliography](https://youtu.be/XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present)) (Gabriel Bodard) (16 min)
+* [Including images](https://youtu.be/gfISKmoehYc) ([slides](https://docs.google.com/presentation/d/13_Ml2e1X_hS45MuaLJcVxfM_cj-ufIe9T0doj2fOBBg/present)) (Irene Vagionakis) (6 min)
