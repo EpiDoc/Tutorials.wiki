@@ -6,8 +6,9 @@ Irene Vagionakis (Bologna) & Gabriel Bodard (University of London)
 
 ### Tutorial videos:
 
+Watch section 1. Introduction before the workshop starts. Sections 2.–4. contain videos that you can choose to watch as and when they are useful, in the workshop or between sessions.
+
 #### 1. Introduction
-(Watch before the workshop starts)
 
 * Intro: why publish inscriptions with XML, what is EpiDoc (10 min)
 * [The Rules of XML](https://youtu.be/qS5ZdfwMfIA) ([slides](https://tinyurl.com/xmlrules)) (Gabriel Bodard) (19 min)
