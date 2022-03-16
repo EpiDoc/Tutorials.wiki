@@ -2,6 +2,11 @@ This page lists all the dedicated EpiDoc tutorial videos that have been produced
 
 All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.com/channel/UCHo7GnS0M1y7HG4NxnVFb2w).
 
+### Epigraphic background
+
+* [What is epigrpahy?](https://youtu.be/1SQY5gAfg1M) ([slides](https://docs.google.com/presentation/d/1GSkC_PlGNwQGJEyhn0H_WJrgYKjCqOil3cqNL0slqTk/present)) (Gabriel Bodard & Katherine McDonald) (33 min)
+* [The Leiden System](https://youtu.be/ISigJoXhisc) ([slides](https://docs.google.com/presentation/d/1WZ9esp9S1rKVfWQyZ-HuQTadN_NxMiW2XYi6yYTihtw/present)) (Irene Vagionakis) (20 min)
+
 ### Introductions
 
 * [Origins, goals and contributions to EpiDoc](https://youtu.be/TwGS47RqGWs) ([slides](https://docs.google.com/presentation/d/1XFiIBgoFiyvcfQm6dDDqK5XS5S5IfSmMDgA3AI6IBbQ/present)) (Gabriel Bodard) (27 min)
