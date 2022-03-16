@@ -4,7 +4,7 @@ All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.c
 
 ### Epigraphic background
 
-* [What is epigrpahy?](https://youtu.be/1SQY5gAfg1M) ([slides](https://docs.google.com/presentation/d/1GSkC_PlGNwQGJEyhn0H_WJrgYKjCqOil3cqNL0slqTk/present)) (Gabriel Bodard & Katherine McDonald) (33 min)
+* [What is epigraphy?](https://youtu.be/1SQY5gAfg1M) ([slides](https://docs.google.com/presentation/d/1GSkC_PlGNwQGJEyhn0H_WJrgYKjCqOil3cqNL0slqTk/present)) (Gabriel Bodard & Katherine McDonald) (33 min)
 * [The Leiden System](https://youtu.be/ISigJoXhisc) ([slides](https://docs.google.com/presentation/d/1WZ9esp9S1rKVfWQyZ-HuQTadN_NxMiW2XYi6yYTihtw/present)) (Irene Vagionakis) (20 min)
 
 ### Introductions
