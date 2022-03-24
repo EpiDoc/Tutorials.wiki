@@ -4,12 +4,10 @@
 
 **Organisers: Katherine McDonald, Gabriel Bodard & Irene Vagionakis**
 
-**Programme**
-**All times UK (UTC+1)**
+***
 
 **Monday 4th April**
-Morning (online):
-Self-paced videos, practical epigraphy skills and overview
+Morning (online): Self-paced videos, practical epigraphy skills and overview
 * [What is epigraphy?](https://youtu.be/1SQY5gAfg1M) (30 min) (Gabriel Bodard, Irene Vagionakis, Katherine McDonald)
 * [Introduction to Leiden conventions](https://youtu.be/ISigJoXhisc) (20 min) (slides) (Gabriel Bodard, Irene Vagionakis)
 * [Skills needed by an epigraphist](https://youtu.be/xjOD-vmmevQ) (30 min) (Gabriel Bodard, Katherine McDonald)
