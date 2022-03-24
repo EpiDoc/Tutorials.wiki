@@ -32,5 +32,42 @@
 * Youtube tutorial by Samantha Porter on stitching together two halves of a model (EXTERNAL: 20 min)
 * Editing your model in Meshmixer (11 min) (Alicia Walsh)
 * (conference paper) Making Monsters in Meshmixer (20 mins) (Valeria Vitale 2017) 
+* 2.30pm: Guest lecture Aykan Akcay, “An introduction to the Photogrammetry and RTI capturing of worn inscriptions” (live online)
+* 3.30pm: Q&A and troubleshooting (live online and in-person)
 
+**Wednesday 6th April: XML and Epidoc**
+* Origins, goals and contributions to EpiDoc (slides) (Gabriel Bodard) (27 min)
+* Semantic markup example (slides) (Irene Vagionakis) (9 min)
+* Rules of XML (slides) (Elli Mylonas) (27 min)
+* Oxygen editing demo (XML template, Quickref, schema)
+* Link for getting a 30-day trial of Oxygen XML Editor
+* Introduction to Oxygen XML Editor (Gabriel Bodard) (19 min)
+* Latin inscription example in Oxygen (Irene Vagionakis) (17 min)
+* Greek inscription example in Oxygen (Gabriel Bodard) (34 min)
+* 2pm: Hands-on practice in Oxygen (live in-person and online)
+You can use the following videos, as suit your interests.
+* Abbreviations (slides) (Irene Vagionakis) (8 min)
+* Complex lacunae (slides) (Gabriel Bodard) (14 min)
+* Symbols (slides) (Irene Vagionakis) (10 min)
+* Editorial corrections (slides) (Gabriel Bodard) (13 min)
+* Fragments and sections of text (slides) (Gabriel Bodard) (19 min)
+* Verse inscriptions (slides) (Gabriel Bodard) (13 min)
+* 3.30pm: Guest lecture: Caroline Barron on forgeries (live, in person; can be watched online)
+
+**Thursday 7th April: More XML and Photogrammetry Practice**
+* MSDesc Quickref
+* Description of object (slides) (Irene Vagionakis) (9 min)
+* Description of hands, lettering and script (slides) (Gabriel Bodard) (10 min)
+* Origin date (slides) (Gabriel Bodard) (18 min)
+* Origin and locations of object (slides) (Irene Vagionakis) (12 min)
+* 2pm: Trip to Old St Pancras Gardens for photogrammetry practice (or local equivalent, for remote participants)
+
+**Friday 8th April: Epidoc and EFES**
+* Displaying EpiDoc files using EFES (Gabriel Bodard, Irene Vagionakis & Polina Yordanova) (18 min)
+* Authority lists (slides) (Martina Filosa) (16 min)
+* Words and lemmatisation (slides) (Gabriel Bodard) (18 min)
+* Names and persons (slides) (Gabriel Bodard) (15 min)
+* 2pm: Photogrammetry feedback
+* 3pm: Live Q&A and trouble-shooting
+* 4pm: Feedback for us and end
 
