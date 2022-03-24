@@ -1,13 +1,13 @@
-Institute of Classical Studies, University of London, Department of Classics and Ancient History, Durham University & Department of History and Cultures, Alma Mater Studiorum Università di Bologna.
+# Institute of Classical Studies, University of London, Department of Classics and Ancient History, Durham University & Department of History and Cultures, Alma Mater Studiorum Università di Bologna.
 
-Funded by '[Connectivity and Competition](https://katherinemcdonald.net/research/connectivity-and-competition-multilingualism-in-ancient-italy-800-200-bc/)' (AH/R010943/1) and Durham University, in collaboration with the [ENCODE Project](https://site.unibo.it/encode/en/project#:~:text=ENCODE%20is%20a%20three%2Dyear,now%20essential%20digital%20competences%20required).
+## Funded by '[Connectivity and Competition](https://katherinemcdonald.net/research/connectivity-and-competition-multilingualism-in-ancient-italy-800-200-bc/)' (AH/R010943/1) and Durham University, in collaboration with the [ENCODE Project](https://site.unibo.it/encode/en/project#:~:text=ENCODE%20is%20a%20three%2Dyear,now%20essential%20digital%20competences%20required).
 
-Organisers: Katherine McDonald, Gabriel Bodard & Irene Vagionakis
+## Organisers: Katherine McDonald, Gabriel Bodard & Irene Vagionakis
 
-Programme
-All times UK (UTC+1)
+## Programme
+## All times UK (UTC+1)
 
-Monday 4th April
+### Monday 4th April
 Morning (online):
 Self-paced videos, practical epigraphy skills and overview
 [What is epigraphy?](https://youtu.be/1SQY5gAfg1M) (30 min) (Gabriel Bodard, Irene Vagionakis, Katherine McDonald)
