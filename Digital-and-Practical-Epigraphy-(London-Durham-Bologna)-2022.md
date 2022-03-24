@@ -6,32 +6,36 @@
 
 ***
 
+**_Workshop Syllabus_**
+
 **Monday 4th April: Introduction to Epigraphy and Reading Inscriptions**
+1. **Morning**
 * [What is epigraphy?](https://youtu.be/1SQY5gAfg1M) (30 min) (Gabriel Bodard, Irene Vagionakis, Katherine McDonald)
 * [Introduction to Leiden conventions](https://youtu.be/ISigJoXhisc) (20 min) (slides) (Gabriel Bodard, Irene Vagionakis)
 * [Skills needed by an epigraphist](https://youtu.be/xjOD-vmmevQ) (30 min) (Gabriel Bodard, Katherine McDonald)
-* Reading an inscription (5 min)
-* Squeezes and squeeze making (5 min)
+* [Reading an inscription with raking light](https://www.youtube.com/watch?v=81WyIixoYRI&t=2s) (5 min)
+* [Squeezes and squeeze making](https://www.youtube.com/watch?v=24kkwzrAw4k&t=5s) (12 min)
 * [Making a squeeze, demo](https://www.youtube.com/watch?v=JNV-uLUjyvY) (5 min) EXTERNAL VIDEO (Charalambos Kritzas, former Director of the Epigraphical Museum in Athens; Krateros Project video)
-* Drawing inscriptions (5 min)
+* [Drawing inscriptions](https://www.youtube.com/watch?v=0VtUtJIVmDI&t=24s) (12 min)
+2. **Afternoon
 * 12pm: Welcome (live online and in person)
 * 2pm: Guest lecture on historical illustration by Dr Matilde Grimaldi (live online)
 * 3.30pm: Questions and trouble-shooting of exercises (live online and in-person)
 
 **Tuesday 5th April: Photogrammetry and Imaging**
-* Types of 3D scanning and imaging (10 min) (slides) (Alicia Walsh)
-* Non-3D imaging methods (15 min) (slides) (Gabriel Bodard & Alicia Walsh)
-* Types of 3D object (20 min) (slides) (Gabriel Bodard)
-* Theory of photogrammetry (12 min) (slides) (Alicia Walsh)
-* Photogrammetry software options (14 min) (slides) (Gabriel Bodard)
-* Photography for photogrammetry (3 min) (Alicia Walsh)
-* Walkthrough of photogrammetry with Metashape (11 min) (Alicia Walsh)
-* Overview of Metashape interface (5 min) (Alicia Walsh)
-* Introduction to outdoor photogrammetry (10 min) (slides) (Alicia Walsh)
-* Outdoor photogrammetry field demo (3 min) (Valeria Vitale & Gabriel Bodard)
-* Youtube tutorial by Samantha Porter on stitching together two halves of a model (EXTERNAL: 20 min)
-* Editing your model in Meshmixer (11 min) (Alicia Walsh)
-* (conference paper) Making Monsters in Meshmixer (20 mins) (Valeria Vitale 2017) 
+* [Types of 3D scanning and imaging](https://youtu.be/S19IxyCDOQ8) (10 min) (Alicia Walsh)
+* [Non-3D imaging methods](https://youtu.be/TQDae_5B3Bk) (15 min) (Gabriel Bodard & Alicia Walsh)
+* [Types of 3D object](https://youtu.be/_i_dxiDnWNU) (20 min) (Gabriel Bodard)
+* [Theory of photogrammetry](https://youtu.be/FomQoU6wDwE) (12 min) (Alicia Walsh)
+* [Photogrammetry software options](https://youtu.be/yWQ306iscD8) (14 min) (Gabriel Bodard)
+* [Photography for photogrammetry](https://youtu.be/E31SS_mB1X8) (3 min) (Alicia Walsh)
+* [Walkthrough of photogrammetry with Metashape](https://youtu.be/G-il2Neh928) (11 min) (Alicia Walsh)
+* [Overview of Metashape interface](https://youtu.be/onPOBaS5fCA) (5 min) (Alicia Walsh)
+* [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min) (Alicia Walsh)
+* [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min) (Valeria Vitale & Gabriel Bodard)
+* [Youtube tutorial by Samantha Porter on stitching together two halves of a model](https://www.youtube.com/watch?v=pYE0KOa5oGk) (EXTERNAL: 20 min)
+* [Editing your model in Meshmixer](https://youtu.be/GcllXGPU8_M) (11 min) (Alicia Walsh)
+* [Making Monsters in Meshmixer](https://youtu.be/IPwEnNXYE68?t=3596) (20 mins) (Valeria Vitale, conference paper 2017) 
 * 2.30pm: Guest lecture Aykan Akcay, “An introduction to the Photogrammetry and RTI capturing of worn inscriptions” (live online)
 * 3.30pm: Q&A and troubleshooting (live online and in-person)
 
