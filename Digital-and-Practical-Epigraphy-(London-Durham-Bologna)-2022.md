@@ -14,10 +14,10 @@ _Morning_
 * [What is epigraphy?](https://youtu.be/1SQY5gAfg1M) (30 min) (Gabriel Bodard, Irene Vagionakis, Katherine McDonald)
 * [Introduction to Leiden conventions](https://youtu.be/ISigJoXhisc) (20 min) (slides) (Gabriel Bodard, Irene Vagionakis)
 * [Skills needed by an epigraphist](https://youtu.be/xjOD-vmmevQ) (30 min) (Gabriel Bodard, Katherine McDonald)
-* [Reading an inscription with raking light](https://www.youtube.com/watch?v=81WyIixoYRI&t=2s) (5 min)
-* [Squeezes and squeeze making](https://www.youtube.com/watch?v=24kkwzrAw4k&t=5s) (12 min)
+* [Reading an inscription with raking light](https://www.youtube.com/watch?v=81WyIixoYRI&t=2s) (6 min) (Katherine McDonald)
+* [Squeezes and squeeze making](https://www.youtube.com/watch?v=24kkwzrAw4k&t=5s) (13 min) (Katherine McDonald)
 * [Making a squeeze, demo](https://www.youtube.com/watch?v=JNV-uLUjyvY) (5 min) EXTERNAL VIDEO (Charalambos Kritzas, former Director of the Epigraphical Museum in Athens; Krateros Project video)
-* [Drawing inscriptions](https://www.youtube.com/watch?v=0VtUtJIVmDI&t=24s) (12 min)
+* [Drawing inscriptions](https://www.youtube.com/watch?v=0VtUtJIVmDI&t=24s) (12 min) (Katherine McDonald)
 
 _Afternoon_
 * 12pm: Welcome (live online and in person)
