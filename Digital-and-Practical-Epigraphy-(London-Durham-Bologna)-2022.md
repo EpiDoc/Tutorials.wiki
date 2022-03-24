@@ -9,7 +9,7 @@
 **_Workshop Syllabus_**
 
 **Monday 4th April: Introduction to Epigraphy and Reading Inscriptions**
-1. **Morning**
+_Morning_
 * [What is epigraphy?](https://youtu.be/1SQY5gAfg1M) (30 min) (Gabriel Bodard, Irene Vagionakis, Katherine McDonald)
 * [Introduction to Leiden conventions](https://youtu.be/ISigJoXhisc) (20 min) (slides) (Gabriel Bodard, Irene Vagionakis)
 * [Skills needed by an epigraphist](https://youtu.be/xjOD-vmmevQ) (30 min) (Gabriel Bodard, Katherine McDonald)
@@ -17,7 +17,7 @@
 * [Squeezes and squeeze making](https://www.youtube.com/watch?v=24kkwzrAw4k&t=5s) (12 min)
 * [Making a squeeze, demo](https://www.youtube.com/watch?v=JNV-uLUjyvY) (5 min) EXTERNAL VIDEO (Charalambos Kritzas, former Director of the Epigraphical Museum in Athens; Krateros Project video)
 * [Drawing inscriptions](https://www.youtube.com/watch?v=0VtUtJIVmDI&t=24s) (12 min)
-2. **Afternoon
+_Afternoon_
 * 12pm: Welcome (live online and in person)
 * 2pm: Guest lecture on historical illustration by Dr Matilde Grimaldi (live online)
 * 3.30pm: Questions and trouble-shooting of exercises (live online and in-person)
