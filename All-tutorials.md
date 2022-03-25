@@ -6,6 +6,11 @@ All videos hosted on the [EpiDoc training Youtube channel](https://www.youtube.c
 
 * [What is epigraphy?](https://youtu.be/1SQY5gAfg1M) ([slides](https://docs.google.com/presentation/d/1GSkC_PlGNwQGJEyhn0H_WJrgYKjCqOil3cqNL0slqTk/present)) (Gabriel Bodard & Katherine McDonald) (33 min)
 * [The Leiden System](https://youtu.be/ISigJoXhisc) ([slides](https://docs.google.com/presentation/d/1WZ9esp9S1rKVfWQyZ-HuQTadN_NxMiW2XYi6yYTihtw/present)) (Irene Vagionakis) (20 min)
+* [Skills needed by an epigraphist](https://youtu.be/xjOD-vmmevQ) (30 min) (Gabriel Bodard, Katherine McDonald)
+* [Reading an inscription with raking light](https://www.youtube.com/watch?v=81WyIixoYRI&t=2s) (5 min) (Katherine McDonald)
+* [Squeezes and squeeze making](https://www.youtube.com/watch?v=24kkwzrAw4k&t=5s) (13 min) (Katherine McDonald)
+* [Making a squeeze, demo](https://www.youtube.com/watch?v=JNV-uLUjyvY) (5 min) EXTERNAL VIDEO (Charalambos Kritzas, former Director of the Epigraphical Museum in Athens; Krateros Project video)
+* [Drawing inscriptions](https://www.youtube.com/watch?v=0VtUtJIVmDI&t=24s) (12 min) (Katherine McDonald)
 
 ### Introductions
 
