@@ -20,9 +20,3 @@ You may still find some of these older introductions to text encoding and EpiDoc
 
 * [EpiDoc at Sunoikisis Digital Classics](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-at-SunoikisisDC)
 * [EpiDoc training materials](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Training_Materials) from Digital Classicist
-
-### Aspirational list of EpiDoc video tutorials
-
-The full list of planned or requested EpiDoc tutorial and video topics. Links to individual videos will be added as they appear.
-
-* [Planned EpiDoc Syllabus](https://github.com/EpiDoc/Tutorials/wiki/Planned-syllabus)
