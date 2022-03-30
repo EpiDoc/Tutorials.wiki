@@ -43,7 +43,7 @@ _Morning_
 
 _Afternoon_
 * 2.30pm: Guest lecture by Aykan Akcay, “An introduction to the Photogrammetry and RTI capturing of worn inscriptions” (live online)
-* 3.30pm: Q&A and troubleshooting (live online and in-person)
+* 3.30–4.45pm: Q&A and troubleshooting (live online and in-person)
 
 **Wednesday 6th April: XML and Epidoc**
 
@@ -63,7 +63,7 @@ _You may also find these worked examples useful:_
 
 _Afternoon_
 * 2pm: Hands-on practice in Oxygen (live in-person and online)
-* 3.30pm: Guest lecture: Dr Caroline Barron on forgeries (live, in person; can be watched online)
+* 3.30–4.45pm: Guest lecture: Dr Caroline Barron on forgeries (live, in person; can be watched online)
 
 _You can use the following videos in the practice session, as suit your interests._
 * [Abbreviations](https://youtu.be/Mi61GlWlbe0) (Irene Vagionakis) (8 min)
@@ -97,5 +97,5 @@ _Morning_
 _Afternoon_
 * 2pm: Photogrammetry feedback
 * 3pm: Live Q&A and trouble-shooting
-* 4pm: Feedback for us and end
+* 4–4.45pm: Feedback for us and end
 
