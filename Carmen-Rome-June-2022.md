@@ -43,7 +43,9 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 
 #### If you need to revise basic EpiDoc skills before the workshop:
 
-* tba
+#### 1. Introduction
+
+* [The rules of XML] (https://www.youtube.com/watch?v=qS5ZdfwMfIA) [(slides)] (https://docs.google.com/presentation/d/1RjxtoDtSFtVRi46v9FittmMcbHt8kamald7NXalAUWE/present?slide=id.i0) (Gabriel Bodard) (19 min)
 
 #### If you want to go a bit further:
 
