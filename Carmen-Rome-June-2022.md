@@ -1,0 +1,37 @@
+## CARMEN EpiDoc Practice Workshop
+
+June 21–23, 2022, Rome
+
+Instructors: Gabriel Bodard (London), Marta Fogagnolo (Bologna)
+
+This workshop will give students the opportunity to practice EpiDoc using their own inscriptions from the CARMEN project, or elsewhere, with a series of guided exercises, and live support from the instructors. Rather than tuition in new materials, this event seeks to consolidate previously acquired skills in text encoding and epigraphic markup through hands-on practice, questions and help.
+
+### Draft programme
+
+#### Tuesday June 21
+
+10:30 Welcome
+12:00 Lunch
+14:00 Practice
+17:00 ends
+
+
+#### Wednesday June 22
+
+10:00 Practice
+12:00 Lunch
+14:00 Practice
+17:00 ends
+
+
+#### Thursday June 23
+
+10:00 Welcome
+12:00 Lunch
+14:00 Practice
+16:30 ends
+17:15–18:45 SunoikisisDC seminar: [Natural Language Processing and Historical Maps](https://youtu.be/7NK2KyP2BYs) (online)
+
+### Online tutorials
+
+* tba
