@@ -4,7 +4,14 @@ June 21–23, 2022, Rome
 
 Instructors: Gabriel Bodard (London), Marta Fogagnolo (Bologna)
 
-This workshop will give students the opportunity to practice EpiDoc using their own inscriptions from the CARMEN project, or elsewhere, with a series of guided exercises, and live support from the instructors. Rather than tuition in new materials, this event seeks to consolidate previously acquired skills in text encoding and epigraphic markup through hands-on practice, questions and help.
+This workshop will give students the opportunity to practice EpiDoc using their own inscriptions from the CARMEN project, or elsewhere, with a series of guided exercises, and live support from the instructors. Rather than tuition in new materials, this event seeks to consolidate previously acquired skills in text encoding and epigraphic markup through hands-on practice, questions and help. Your questions and encoding needs will dictate the content of the workshop.
+
+### Before the workshop
+
+* Make sure you have the [Oxygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html) installed on your laptop, with a valid license (either a 30-day [trial license](https://www.oxygenxml.com/xml_editor/register.html?p=editor), or if that has already expired, a full license paid for by your project)
+* Bring at least 5–10 of your own inscriptions, whether carmina epigraphica or anything else that you have worked on, to practice with during the workshop
+* If you already have questions about EpiDoc, please bring them along to share with the group at the workshop
+* If you need to revise basic EpiDoc skills, see the [videos]() section below for some online tutorials
 
 ### Draft programme
 
