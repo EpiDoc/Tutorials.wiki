@@ -46,6 +46,12 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 #### 1. Introduction
 
 * [The rules of XML](https://www.youtube.com/watch?v=qS5ZdfwMfIA) ([slides](https://docs.google.com/presentation/d/1RjxtoDtSFtVRi46v9FittmMcbHt8kamald7NXalAUWE/present?slide=id.i0)) (Gabriel Bodard) (19 min)
+* [Semantic markup example](https://www.youtube.com/watch?v=1YHfRuqF6q8) ([slides](https://docs.google.com/presentation/d/1di8UJ0b8Iy1GFKI7vqKGLD6wgI9JwR3P0Irnfq1DEjc/present?slide=id.i0)) (Irene Vagionakis) (9 min)
+* [Introduction to the EpiDoc Guidelines](https://www.youtube.com/watch?v=mK8S-olT34k) ([EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/)) (Irene Vagionakis) (13 min)
+* [Structure of an EpiDoc edition](https://www.youtube.com/watch?v=sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit#slide=id.gc106531bbe_0_351)) (Irene Vagionakis) (18 min)
+* [Displaying EpiDoc files using EFES](https://www.youtube.com/watch?v=zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova) (18 min)
+
+#### 2. Text Transcription
 
 #### If you want to go a bit further:
 
