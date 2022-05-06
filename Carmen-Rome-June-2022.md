@@ -10,27 +10,27 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 
 #### Tuesday June 21
 
-10:30 Welcome
-12:00 Lunch
-14:00 Practice
-17:00 ends
+- 10:30 Welcome
+- 12:00 Lunch
+- 14:00 Practice
+- 17:00 ends
 
 
 #### Wednesday June 22
 
-10:00 Practice
-12:00 Lunch
-14:00 Practice
-17:00 ends
+- 10:00 Practice
+- 12:00 Lunch
+- 14:00 Practice
+- 17:00 ends
 
 
 #### Thursday June 23
 
-10:00 Welcome
-12:00 Lunch
-14:00 Practice
-16:30 ends
-17:15–18:45 SunoikisisDC seminar: [Natural Language Processing and Historical Maps](https://youtu.be/7NK2KyP2BYs) (online)
+- 10:00 Welcome
+- 12:00 Lunch
+- 14:00 Practice
+- 16:30 ends
+- 17:15–18:45 SunoikisisDC seminar: [Natural Language Processing and Historical Maps](https://youtu.be/7NK2KyP2BYs) (online)
 
 ### Online tutorials
 
