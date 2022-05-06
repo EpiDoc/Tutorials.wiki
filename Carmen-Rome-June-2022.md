@@ -34,4 +34,10 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 
 ### Online tutorials
 
+#### If you need to revise basic EpiDoc skills before the workshop:
+
+* tba
+
+#### If you want to go a bit further:
+
 * tba
