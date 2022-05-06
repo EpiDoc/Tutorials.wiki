@@ -11,7 +11,7 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 * Make sure you have the [Oxygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html) installed on your laptop, with a valid license (either a 30-day [trial license](https://www.oxygenxml.com/xml_editor/register.html?p=editor), or if that has already expired, a full license paid for by your project)
 * Bring at least 5–10 of your own inscriptions, whether carmina epigraphica or anything else that you have worked on, to practice with during the workshop
 * If you already have questions about EpiDoc, please bring them along to share with the group at the workshop
-* If you need to revise basic EpiDoc skills, see the [videos]() section below for some online tutorials
+* If you need to revise basic EpiDoc skills, see the [videos](https://github.com/EpiDoc/Tutorials/wiki/Carmen-Rome-June-2022#online-tutorials) section below for some online tutorials
 
 ### Draft programme
 
