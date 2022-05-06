@@ -53,6 +53,15 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 
 #### 2. Text Transcription
 
+* [Latin inscription example in Oxygen](https://www.youtube.com/watch?v=JuR70GTBouc) (Irene Vagionakis) (17 min)
+* [Abbreviations](https://www.youtube.com/watch?v=Mi61GlWlbe0&feature=youtu.be) ([slides](https://docs.google.com/presentation/d/1Pg_llzQT1heMs98EgMUT7w1uGY0RgwBgTbpKrVy4cJ8/present?slide=id.p1)) (Irene Vagionakis) (8 min)
+* [Symbols](https://www.youtube.com/watch?v=dJFQ5deKquM) ([slides](https://docs.google.com/presentation/d/1vco4xkRb91YD705UmGxikIOMDuSRW61k0qLL21ubzPw/present?slide=id.p)) (Irene Vagionakis) (10 min)
+* [Complex lacunae](https://www.youtube.com/watch?v=5IldEHfFCeg) ([slides](https://docs.google.com/presentation/d/1zlgaWnTjyiJ4S5779WU4utzJrIwGu03-xA-5gAPvzms/present?slide=id.p)) (Gabriel Bodard) (14 min)
+* [Editorial corrections](https://www.youtube.com/watch?v=R7ftZCMobkE) ([slides](https://docs.google.com/presentation/d/1kQ2Ug7eLIBa6tPy2QU4pioXG1Ugz2LYSzJSGlRXzRZk/present?slide=id.p)) (Gabriel Bodard) (13 min)
+* [Fragments and sections of text](https://www.youtube.com/watch?v=UEKy6fENHGU) ([slides](https://docs.google.com/presentation/d/1fLVq9n9ML4S-QPsE4W__wOchY07arcA8FIRyz45jkr4/present?slide=id.i0)) (Gabriel Bodard) (19 min) 
+
 #### If you want to go a bit further:
 
-* tba
+* [Certainty and precision](https://www.youtube.com/watch?v=XEXMlNGxx9M) ([slides](https://docs.google.com/presentation/d/1RUct4ecZd5aUPusHM6HKB-x9akZSJlZs0zG8-BWPS0c/present?slide=id.i0)) (Gabriel Bodard) (17 min)
+* [Verse inscriptions](https://www.youtube.com/watch?v=PGOCJBOMi6Q) ([slides](https://docs.google.com/presentation/d/1Q8y7evPzl1msYRP2gSw3YtuBEaHC-ZM-mapnlrSsPVA/present?slide=id.i0)) (Gabriel Bodard) (13 min)
+* [Apparatus criticus](https://www.youtube.com/watch?v=A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present?slide=id.i0)) (Gabriel Bodard) (26 min)
