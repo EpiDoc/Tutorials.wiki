@@ -19,7 +19,7 @@ The workshop will be suitable for advanced undergraduates, postgraduates and ear
 * Valeria Vitale (The Alan Turing Institute)
 
 ### Draft programme
-**NB: Workshop times are in EEST = GMT+3 **
+**NB: Workshop times are in EEST = GMT+3**
 
 #### Day 1: Monday May 23
 
@@ -197,7 +197,7 @@ For all exercises, you are encouraged to use your own texts from your project, o
 #### Simple inscriptions for exercises 1–2
 
 * [Bernand _Inscr. Métr._ 121](https://inscriptions.packhum.org/text/217009) (Greek)
-* [Bernand, Inscr. Métr. 165](https://inscriptions.packhum.org/text/217053) (Greek)
+* [Bernand, _Inscr. Métr._ 165](https://inscriptions.packhum.org/text/217053) (Greek)
 * [IOSPE V 3](https://iospe.kcl.ac.uk/5.3.html) (Greek)
 * [IOSPE I 1](https://iospe.kcl.ac.uk/1.1.html) (Greek)
 * [IRT 1076](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1076.html) (Greek)
@@ -209,8 +209,8 @@ For all exercises, you are encouraged to use your own texts from your project, o
 
 #### Longer inscriptions for tagging/indexing
 
-* [Bernand, Inscr. Métr. 129](https://inscriptions.packhum.org/text/217017) (Greek)
-* [Bernand, Inscr. Métr. 167](https://inscriptions.packhum.org/text/217055) (Greek)
+* [Bernand, _Inscr. Métr._ 129](https://inscriptions.packhum.org/text/217017) (Greek)
+* [Bernand, _Inscr. Métr._ 167](https://inscriptions.packhum.org/text/217055) (Greek)
 * [IOSPE V 6](https://iospe.kcl.ac.uk/5.6.html) (Greek)
 * [IRT 1073](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1073.html) (Greek)
 * [IRCyr C.221](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.221.html) (Greek)
@@ -222,7 +222,7 @@ For all exercises, you are encouraged to use your own texts from your project, o
 
 #### More challenging inscriptions for exercise 4
 
-* [Bernand, Inscr. Métr. 169](https://inscriptions.packhum.org/text/217057) (Greek)
+* [Bernand, _Inscr. Métr._ 169](https://inscriptions.packhum.org/text/217057) (Greek)
 * [IOSPE V 18](https://iospe.kcl.ac.uk/5.18.html) (Greek)
 * [IOSPE I 2](https://iospe.kcl.ac.uk/1.2.html) (Greek)
 * [IRCyr C.416](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.416.html) (Greek)
