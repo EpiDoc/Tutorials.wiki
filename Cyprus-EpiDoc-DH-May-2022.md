@@ -191,7 +191,7 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 ## EpiDoc exercises
 
-
+For all exercises, you are encouraged to use your own texts from your project, or texts that you are interested in and know well.
 
 ### Practice inscriptions
 
@@ -203,8 +203,8 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 * [IOSPE I 1](https://iospe.kcl.ac.uk/1.1.html) (Greek)
 * [IRT 1076](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1076.html) (Greek)
 * [IRCyr M.228](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/M.228.html) (Latin)
-*  (Latin)
-*  (Latin)
+* [IRT 291](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT0291.html) (Latin)
+* [IRT 1585](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1585.html) (Latin)
 *  (Latin)
 *  (Latin)
 
@@ -214,10 +214,10 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 * [Bernand, Inscr. Métr. 167](https://inscriptions.packhum.org/text/217055) (Greek)
 * [IOSPE V 6](https://iospe.kcl.ac.uk/5.6.html) (Greek)
 * [IRT 1073](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1073.html) (Greek)
-* 
+* [IRCyr C.221](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.221.html) (Greek)
 * [IRCyr P.138](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/P.138.html) (Latin)
-*  (Latin)
-*  (Latin)
+* [IRT 1093](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1093.html) (Latin)
+* [IRT 413](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT0413.html) (Latin)
 *  (Latin)
 *  (Latin)
 
@@ -227,6 +227,12 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 * [IOSPE V 18](https://iospe.kcl.ac.uk/5.18.html) (Greek)
 * [IOSPE I 2](https://iospe.kcl.ac.uk/1.2.html) (Greek)
 * [IRCyr C.416](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.416.html) (Greek)
+* [IRCyr M.245](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/M.245.html) (Greek)
+*  (Latin)
+*  (Latin)
+*  (Latin)
+*  (Latin)
+*  (Latin)
 * [IRCyr A.68](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/A.68.html) (Greek/Latin bilingual)
 
 #### For further texts, you may copy texts and/or descriptive data from some of the following projects
