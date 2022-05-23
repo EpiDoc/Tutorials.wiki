@@ -159,7 +159,6 @@ This session will offer practice in encoding editorial corrections and apparatus
    * [Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)
    * [Apparatus Criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)
 
-
 Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 **Text analysis**
@@ -205,8 +204,8 @@ For all exercises, you are encouraged to use your own texts from your project, o
 * [IRCyr M.228](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/M.228.html) (Latin)
 * [IRT 291](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT0291.html) (Latin)
 * [IRT 1585](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1585.html) (Latin)
-*  (Latin)
-*  (Latin)
+* [RIB 11](https://romaninscriptionsofbritain.org/inscriptions/11) (Latin)
+* [RIB 15](https://romaninscriptionsofbritain.org/inscriptions/15) (Latin)
 
 #### Longer inscriptions for tagging/indexing
 
@@ -218,8 +217,8 @@ For all exercises, you are encouraged to use your own texts from your project, o
 * [IRCyr P.138](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/P.138.html) (Latin)
 * [IRT 1093](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1093.html) (Latin)
 * [IRT 413](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT0413.html) (Latin)
-*  (Latin)
-*  (Latin)
+* [IRT 1647](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1647.html) (Latin)
+* [IRCyr C.146](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.146.html) (Latin)
 
 #### More challenging inscriptions for exercise 4
 
@@ -228,11 +227,11 @@ For all exercises, you are encouraged to use your own texts from your project, o
 * [IOSPE I 2](https://iospe.kcl.ac.uk/1.2.html) (Greek)
 * [IRCyr C.416](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.416.html) (Greek)
 * [IRCyr M.245](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/M.245.html) (Greek)
-*  (Latin)
-*  (Latin)
-*  (Latin)
-*  (Latin)
-*  (Latin)
+* [IRT 37](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT0037.html) (Latin)
+* [RIB 1281](https://romaninscriptionsofbritain.org/inscriptions/1281) (Latin)
+* [RIB 154](https://romaninscriptionsofbritain.org/inscriptions/154) (Latin)
+* [RIB 92](https://romaninscriptionsofbritain.org/inscriptions/92) (Latin)
+* [RIB 91](https://romaninscriptionsofbritain.org/inscriptions/91) (Latin)
 * [IRCyr A.68](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/A.68.html) (Greek/Latin bilingual)
 
 #### For further texts, you may copy texts and/or descriptive data from some of the following projects
