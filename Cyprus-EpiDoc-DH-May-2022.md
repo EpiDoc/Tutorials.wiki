@@ -68,3 +68,14 @@ Before the session:
    * [Origin date](https://youtu.be/1617chQsYc8) ([slides](https://docs.google.com/presentation/d/1v2vS2t5b2zbDhjA9YQ9SPOGA6iEkDysTE-cv0_vjrhA/present)) (Gabriel Bodard) (18 min)
 
 _to be continued…_
+
+## Exercises
+
+For all exercises, you are encouraged to use your own texts from your project, or texts that you are interested in and know well. If you want suggestions, you may copy texts and/or descriptive data from some of the following projects:
+* [Epigraphic Database Heidelberg](https://edh-www.adw.uni-heidelberg.de/) (Latin inscriptions)
+* [PHI Epigraphy](https://inscriptions.packhum.org/) (Greek inscriptions)
+* [Papyri.info](http://papyri.info/) (Greek Papyri)
+* [Inscriptions of the Northern Black Sea](https://iospe.kcl.ac.uk/) (mostly Greek inscriptions)
+* [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (Latin inscriptions)
+* [Collection of Greek Ritual Norms](http://cgrn.ulg.ac.be/) (Greek inscriptions)
+* [US Epigraphy project](https://usepigraphy.brown.edu/) (mostly Latin inscriptions)
