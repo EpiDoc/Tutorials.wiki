@@ -201,6 +201,8 @@ For further texts, you may copy texts and/or descriptive data from some of the f
 * [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (Latin inscriptions)
 * [Collection of Greek Ritual Norms](http://cgrn.ulg.ac.be/) (Greek inscriptions)
 * [US Epigraphy project](https://usepigraphy.brown.edu/) (mostly Latin inscriptions)
+* [Inscriptions of Roman Cyrenaica](https://ircyr2020.inslib.kcl.ac.uk/en/) (mostly Greek inscriptions)
+* [Inscriptions of Roman Tripolitania](https://irt2021.inslib.kcl.ac.uk/en/) (mostly Latin inscriptions)
 
 #### Details of the daily exercises
 
