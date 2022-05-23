@@ -147,6 +147,29 @@ Before the session:
    * [Indexing transcription features](https://youtu.be/srIle-gQiLw) ([slides](https://docs.google.com/presentation/d/194gabbxy5O4vwwpbnh1UlG2ZSJ9ZEsdU3nD0xWp_2U8/present)) (Irene Vagionakis) (5 min)
    * [Bibliography](https://youtu.be/XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present)) (Gabriel Bodard) (16 min)
 
+#### Day 4: Thursday May 26
+
+Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
+
+**Editorial correction and Apparatus Criticus**
+
+This session will offer practice in encoding editorial corrections and apparatus criticus in EpiDoc. During the workshop you will encode your own or some practice files, with support from the instructors in the room.
+
+* Required: watch the following instructional videos before the workshop:
+   * [Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)
+   * [Apparatus Criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)
+
+
+Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
+
+**Text analysis**
+
+This session will introduce the very basics of the concept of textual analysis, including visualisation, translation alignment, and linguistic analysis. Exercises involving [Voyant Tools](https://voyant-tools.org/) and the [Ugarit Aligner](https://ugarit.ialigner.com/) will be suggested.
+
+* Optional:
+   * [Introduction to visualisation and Voyant Tools](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Analysis-with-Voyant)
+   * [Introduction to translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Translation-and-Text-Alignment)
+
 ***
 
 ## EpiDoc exercises
