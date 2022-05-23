@@ -166,8 +166,8 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 This session will introduce the very basics of the concept of textual analysis, including visualisation, translation alignment, and linguistic analysis. Exercises involving [Voyant Tools](https://voyant-tools.org/) and the [Ugarit Aligner](https://ugarit.ialigner.com/) will be suggested.
 
 * Optional:
-   * [Introduction to visualisation and Voyant Tools](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Analysis-with-Voyant)
-   * [Introduction to translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Translation-and-Text-Alignment)
+   * [Introduction to visualisation and Voyant Tools](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Analysis-with-Voyant) (SunoikisisDC: Aurélien Berra, Christopher Ohge) (90 mins)
+   * [Introduction to translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Translation-and-Text-Alignment) (SunoikisisDC: Chiara Palladino, Farnoosh Shamsian, Maia Shukhoshvili) (90 mins)
 
 #### Day 5: Friday May 27
 
