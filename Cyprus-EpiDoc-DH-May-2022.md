@@ -191,9 +191,46 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 ## EpiDoc exercises
 
-For all exercises, you are encouraged to use your own texts from your project, or texts that you are interested in and know well.
 
-For further texts, you may copy texts and/or descriptive data from some of the following projects:
+
+### Practice inscriptions
+
+#### Simple inscriptions for exercises 1–2
+
+* [Bernand _Inscr. Métr._ 121](https://inscriptions.packhum.org/text/217009) (Greek)
+* [Bernand, Inscr. Métr. 165](https://inscriptions.packhum.org/text/217053) (Greek)
+* [IOSPE V 3](https://iospe.kcl.ac.uk/5.3.html) (Greek)
+* [IOSPE I 1](https://iospe.kcl.ac.uk/1.1.html) (Greek)
+* [IRT 1076](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1076.html) (Greek)
+* [IRCyr M.228](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/M.228.html) (Latin)
+*  (Latin)
+*  (Latin)
+*  (Latin)
+*  (Latin)
+
+#### Longer inscriptions for tagging/indexing
+
+* [Bernand, Inscr. Métr. 129](https://inscriptions.packhum.org/text/217017) (Greek)
+* [Bernand, Inscr. Métr. 167](https://inscriptions.packhum.org/text/217055) (Greek)
+* [IOSPE V 6](https://iospe.kcl.ac.uk/5.6.html) (Greek)
+* [IRT 1073](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1073.html) (Greek)
+* 
+* [IRCyr P.138](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/P.138.html) (Latin)
+*  (Latin)
+*  (Latin)
+*  (Latin)
+*  (Latin)
+
+#### More challenging inscriptions for exercise 4
+
+* [Bernand, Inscr. Métr. 169](https://inscriptions.packhum.org/text/217057) (Greek)
+* [IOSPE V 18](https://iospe.kcl.ac.uk/5.18.html) (Greek)
+* [IOSPE I 2](https://iospe.kcl.ac.uk/1.2.html) (Greek)
+* [IRCyr C.416](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.416.html) (Greek)
+* [IRCyr A.68](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/A.68.html) (Greek/Latin bilingual)
+
+#### For further texts, you may copy texts and/or descriptive data from some of the following projects
+
 * [Epigraphic Database Heidelberg](https://edh-www.adw.uni-heidelberg.de/) (Latin inscriptions)
 * [PHI Epigraphy](https://inscriptions.packhum.org/) (Greek inscriptions)
 * [Papyri.info](http://papyri.info/) (Greek Papyri)
@@ -204,7 +241,7 @@ For further texts, you may copy texts and/or descriptive data from some of the f
 * [Inscriptions of Roman Cyrenaica](https://ircyr2020.inslib.kcl.ac.uk/en/) (mostly Greek inscriptions)
 * [Inscriptions of Roman Tripolitania](https://irt2021.inslib.kcl.ac.uk/en/) (mostly Latin inscriptions)
 
-#### Details of the daily exercises
+### Details of the daily exercises
 
 **Day 1: Encode object description**. Take at least 5 inscriptions or papyri, create a copy of the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) (right-click on the link and "save link as…"), and encode the object description in EpiDoc.
 
