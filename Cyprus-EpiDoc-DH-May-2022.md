@@ -202,15 +202,15 @@ For all exercises, you are encouraged to use your own texts from your project, o
 
 Details of the daily exercises follows:
 
-**Day 1: Encode object description**. Take at least 5 inscriptions or papyri (more if they are all very short), create a copy of the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) (right-click on the link and "save link as…"), and encode the object description in EpiDoc.
+**Day 1: Encode object description**. Take at least 5 inscriptions or papyri, create a copy of the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) (right-click on the link and "save link as…"), and encode the object description in EpiDoc.
 
-**Day 2: Encode text transcription features**. ...
+**Day 2: Encode text transcription features**. Take at least 5 inscriptions or papyri (more if they are all very short), create a copy of the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) (right-click on the link and "save link as…"), and encode the Greek or Latin transcribed text in EpiDoc.
 
-**Day 3: Encode indexing features**. ...
+**Day 3: Encode indexing features**. Take the EpiDoc files you encoded in the first two exercises, and add encoding for names, places, and any other features of the text or description that would be useful to index. Consider what normalization or authority list information would be useful for this indexing.
 
-**Day 4: Encode editorial corrections and critical apparatus**. ...
+**Day 4: Encode editorial corrections and critical apparatus**. Take _either_ the texts you used in exercises 1–3, _or_ some of the more advanced texts from the list, and encode editorial corrections and other features that would be useful to see represented in an apparatus criticus of the epigraphic edition.
 
-**Day 5: Display EpiDoc files in EFES**. ...
+**Day 5: Display EpiDoc files in EFES**. Set up EFES according the the [Installation Guide](https://github.com/EpiDoc/EFES/wiki/Installation) and copy your EpiDoc files from examples 1–4 into the folder `/webapps/ROOT/content/xml/epidoc/`. Index the platform, and look at your inscriptions in the table of contents. Does this help you spot any errors in your encoding, or features you would like to see displayed differently by the EpiDoc Stylesheets?
 
 Files to download and copy (right-click on the link and "save link as…"):
 * [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) 
