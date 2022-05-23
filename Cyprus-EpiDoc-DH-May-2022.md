@@ -80,6 +80,17 @@ For all exercises, you are encouraged to use your own texts from your project, o
 * [Collection of Greek Ritual Norms](http://cgrn.ulg.ac.be/) (Greek inscriptions)
 * [US Epigraphy project](https://usepigraphy.brown.edu/) (mostly Latin inscriptions)
 
+Details of the daily exercises follows:
+
+**Day 1: Encode object description and display in EFES** : take at least 5 inscriptions or papyri (more if they are all very short), create a copy of the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) (right-click on the link and "save link as…"), and encode the object description in EpiDoc. Copy your files into the `content/xml/epidoc/` folder of your EFES install, and check that you can see the text in your browser. **[Workaround in Oxygen if you can't use EFES](https://github.com/EpiDoc/Tutorials/issues/4#issuecomment-818848559)**
+
+**Day 2** : ...
+
+**Day 3** : ...
+
+**Day 4** : ...
+
+**Day 5** : ...
 
 Files to download and copy (right-click on the link and "save link as…"):
 * [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) 
