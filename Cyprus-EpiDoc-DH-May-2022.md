@@ -191,7 +191,9 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 ## EpiDoc exercises
 
-For all exercises, you are encouraged to use your own texts from your project, or texts that you are interested in and know well. If you want suggestions, you may copy texts and/or descriptive data from some of the following projects:
+For all exercises, you are encouraged to use your own texts from your project, or texts that you are interested in and know well.
+
+For further texts, you may copy texts and/or descriptive data from some of the following projects:
 * [Epigraphic Database Heidelberg](https://edh-www.adw.uni-heidelberg.de/) (Latin inscriptions)
 * [PHI Epigraphy](https://inscriptions.packhum.org/) (Greek inscriptions)
 * [Papyri.info](http://papyri.info/) (Greek Papyri)
@@ -200,7 +202,7 @@ For all exercises, you are encouraged to use your own texts from your project, o
 * [Collection of Greek Ritual Norms](http://cgrn.ulg.ac.be/) (Greek inscriptions)
 * [US Epigraphy project](https://usepigraphy.brown.edu/) (mostly Latin inscriptions)
 
-Details of the daily exercises follows:
+#### Details of the daily exercises
 
 **Day 1: Encode object description**. Take at least 5 inscriptions or papyri, create a copy of the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) (right-click on the link and "save link as…"), and encode the object description in EpiDoc.
 
