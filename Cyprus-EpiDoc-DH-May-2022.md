@@ -170,6 +170,23 @@ This session will introduce the very basics of the concept of textual analysis, 
    * [Introduction to visualisation and Voyant Tools](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Analysis-with-Voyant)
    * [Introduction to translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Translation-and-Text-Alignment)
 
+#### Day 5: Friday May 27
+
+Morning 10:00 – 12:30  [Coffee Break: 11:00 ‒ 11:30]
+
+**Visualising and Publishing EpiDoc with EFES**
+
+This session will focus on using the EFES platform to visualise, search and publish your EpiDoc files. Instructors will be available to support you during the practice sessions.
+
+Before the workshop:
+* Download [EFES](https://github.com/EpiDoc/EFES/) (click on “Code” → “Download ZIP”), and follow the [Installation instructions](https://github.com/EpiDoc/EFES/wiki/Installation) (including making sure you have the correct Java version to run EFES on your operating system)
+* Watch the following instructional video:
+   * [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova) (18 min)
+
+Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
+
+**Closing discussion, feedback and further resources**
+
 ***
 
 ## EpiDoc exercises
