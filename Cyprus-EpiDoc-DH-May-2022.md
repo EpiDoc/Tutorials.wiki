@@ -79,3 +79,12 @@ For all exercises, you are encouraged to use your own texts from your project, o
 * [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (Latin inscriptions)
 * [Collection of Greek Ritual Norms](http://cgrn.ulg.ac.be/) (Greek inscriptions)
 * [US Epigraphy project](https://usepigraphy.brown.edu/) (mostly Latin inscriptions)
+
+
+Files to download and copy (right-click on the link and "save link as…"):
+* [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) 
+* [EpiDoc Schema](https://epidoc.stoa.org/schema/latest/tei-epidoc.rng)
+
+*NB*1: make a copy of the template under a new name (which should not include any spaces) before editing it, so you can have a new copy for each EpiDoc text you edit.
+
+*NB*2: do not copy the schema file (`tei-epidoc.rng`) into the EpiDoc folder in EFES, or the programme will not be able to harvest and index properly.
