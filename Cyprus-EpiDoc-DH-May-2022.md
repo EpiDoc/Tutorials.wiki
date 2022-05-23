@@ -67,7 +67,87 @@ Before the session:
    * [Origin and locations of object](https://youtu.be/biQl8iqTtII) ([slides](https://docs.google.com/presentation/d/1yVye7sNb2lhoYbxvLcUlwxbCIPajg_MovR6ugPUCos0/present)) (Irene Vagionakis) (12 min)
    * [Origin date](https://youtu.be/1617chQsYc8) ([slides](https://docs.google.com/presentation/d/1v2vS2t5b2zbDhjA9YQ9SPOGA6iEkDysTE-cv0_vjrhA/present)) (Gabriel Bodard) (18 min)
 
-_to be continued…_
+#### Day 2: Tuesday May 24
+
+Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
+
+**Introducing semantic annotation and Linked Open GeoData**
+
+This session will introduce the main concepts of Linked Open Data for cultural heritage, with a particular focus on place. It will explain the role played by authority lists of unique identifiers, such as gazetteers for places and prosopographies for people, and how they enable meaningful connections among different resources and new pathways for discovery and exploration. The practical exercise will be based on the award winning online annotation platform Recogito. Students will produce their own semantic annotations on text and images, through a user-friendly graphic interface.
+
+Before the session:
+* Required
+   * Create a free account on [Recogito](https://recogito.pelagios.org/)
+* Optional
+   * [Introduction to digital gazetteers](https://youtu.be/Jmy64_CeZwI) (Johan Åhlfeldt, Tom Elliott, Valeria Vitale) (90 min)
+   * [Linked GeoData](https://youtu.be/NLDrQ7-av4Y) (Anne Chen, Rainer Simon, Valeria Vitale) (90 min)
+   * [LOD, geodata and annotation](https://youtu.be/WgnRxR_LCuo) (Paula Granados Garcia and Valeria Vitale) (90 min)
+   * [Recogito Tutorial](https://github.com/pelagios/pelagios.github.io/wiki)
+
+Readings
+* Vitale, V., Soto, P. D., Simon, R., Barker, E., Isaksen, L., & Kahn, R. (2021). Pelagios–Connecting Histories of Place. Part I: Methods and Tools. _International Journal of Humanities and Arts Computing_ 15(1-2), 5-32. Available https://www.euppublishing.com/doi/abs/10.3366/ijhac.2021.0260
+* Chiara Palladino. 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
+* Rainer Simon, Valeria Vitale, et al. 2019. “Revisiting Linking Early Geospatial Documents with Recogito.” _e-Perimetron_ 14.3, 150-163. Available: http://www.e-perimetron.org/Vol_14_3/Simon_et_al.pdf
+
+Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
+
+**EpiDoc text transcription**
+
+This session will involve practice in encoding text transcription features and other elements of the transcribed text of an inscription, papyrus, or other historical text-bearing object, building on the example of the Leiden System for papyrology and epigraphy. You will receive hands-on support as you encode some texts in EpiDoc XML in an XML editor.
+
+Before the session:
+* Required: watch the following instructional videos before the workshop:
+   * [Structure of an EpiDoc Edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/edit)) (Irene Vagionakis) (18 min)
+   * [EpiDoc Transcription Quick-Reference](https://youtu.be/TdugL3P_6VI) ([PDF](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)) (Gabriel Bodard) (10 min)
+   * [Greek inscription example in Oxygen](https://youtu.be/X99YYZoZSl0) (Gabriel Bodard) (34 min)
+   * [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1Pg_llzQT1heMs98EgMUT7w1uGY0RgwBgTbpKrVy4cJ8/present)) (Irene Vagionakis) (8 min)
+   * [Symbols](https://youtu.be/dJFQ5deKquM) ([slides](https://docs.google.com/presentation/d/1vco4xkRb91YD705UmGxikIOMDuSRW61k0qLL21ubzPw/present)) (Irene Vagionakis) (10 min)
+   * [Complex lacunae](https://youtu.be/5IldEHfFCeg) ([slides](http://tinyurl.com/gaplacuna)) (Gabriel Bodard) (14 min)
+* Optional: you may also like to watch some of the following videos:
+   * [Latin inscription example in Oxygen](https://youtu.be/JuR70GTBouc) (Irene Vagionakis) (17 min)
+   * [Fragments and sections of text](https://youtu.be/UEKy6fENHGU) ([slides](http://bit.ly/2mkSXGZ)) (Gabriel Bodard) (19 min)
+   * [Verse Inscriptions](https://youtu.be/PGOCJBOMi6Q) ([slides](http://tinyurl.com/verseepidoc)) (Gabriel Bodard) (13 min)
+   * [Certainty and precision](https://youtu.be/XEXMlNGxx9M) ([slides](https://docs.google.com/presentation/d/1RUct4ecZd5aUPusHM6HKB-x9akZSJlZs0zG8-BWPS0c/present)) (Gabriel Bodard) (17 min)
+
+#### Day 3: Wednesday May 25
+
+Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
+
+**Geo-visualisation and GIS.**
+
+The particular session will focus on the use of ARCGIS software for mapping applications and geovisualization purposes. It will introduce the environment and the main options (spatial tools) available from the software, discuss the different types of data (raster and vector) that can be supported, the import of existing databases or spreadsheets, the population of attributes, the use of freely available background layers, and the creation of maps based on the different attributes of the features.
+
+* [Alternative video tutorial and exercise for remote participants](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/8-GIS)
+
+Videos:
+* [Vector vs. raster data models](https://www.coursera.org/lecture/introduction-gis-mapping/vector-vs-raster-data-models-klwhS)
+* [Spatial references](https://developers.arcgis.com/documentation/spatial-references/#vertical-coordinate-systems)
+
+Readings:
+* [Intro to GIS: An Archaeological Perspective](https://sandbox.idre.ucla.edu/sandbox/intro-to-gis-an-archaeological-perspective-2)
+* [Mapping Historical Archaeology and Industrial Heritage](https://journal.caa-international.org/articles/10.5334/jcaa.77/galley/110/download/)
+* [GIS, critique, representation and beyond](https://www.researchgate.net/publication/258157948_GIS_critique_representation_and_beyond)
+* [A systematic GIS-based analysis of settlement developments in the landscape of Venusia in the Hellenistic-Roman period](https://link.springer.com/article/10.1007/s12520-017-0561-y)
+* [Examining Land-Use through GIS-Based Kernel Density Estimation: A Re-Evaluation of Legacy Data from the Berbati-Limnes Survey](https://www.tandfonline.com/doi/full/10.1080/00934690.2019.1570481)
+
+Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
+
+**Place and person tagging in EpiDoc**
+
+This session will focus on the tagging of personal names, placenames, and other features that might be indexed or controlled by authority lists in an EpiDoc project. Compare these methods to the tagging of personal and place names in the Recogito session this morning. You will be expected to practice tagging your own texts or some example inscriptions provided, and there will be questions and support.
+
+Before the session:
+* Required: watch the following instructional videos before the workshop:
+   * [Authority lists](https://youtu.be/zYJvxuy9J7M) ([slides](https://docs.google.com/presentation/d/1uub14Rw_EHv9sDxf_feFgGzRmlAVn-k_pTuBzYlRMxg/edit)) (Martina Filosa) (16 min)
+   * [Places mentioned in text](https://youtu.be/B3deTFww3ig) ([slides](https://docs.google.com/presentation/d/1QjYA5bEE_hkb-A2Cs8STDs65tEBpH8g0d7ys1CQrNKQ/present)) (Irene Vagionakis) (5 min)
+   * [Names and persons](https://youtu.be/UfVZcc1oFJ8) ([slides](https://docs.google.com/presentation/d/1jzL62tv_Xmjx-H8Bdd3ejB_woJQJcgd8xTEAXTohQlM/present)) (Gabriel Bodard) (15 min)
+* Optional: you may also like to watch some of the following videos:
+   * [Words and lemmatization](https://youtu.be/QF2L_hWqzJA) ([slides](https://docs.google.com/presentation/d/1mp1wyDAY4Tb_tEMbxwWKiVMxdg7N-O7D6TeJ1WhKJcQ/present)) (Gabriel Bodard) (18 min)
+   * [Arbitrarily indexable features](https://youtu.be/e0aRiXe9cZg) ([slides](https://docs.google.com/presentation/d/1K3vbT_yCiLO7pAKdlm6Ss3WkomssZHOsmDa3879b-X0/present)) (Irene Vagionakis) (6 min)
+   * [Indexing transcription features](https://youtu.be/srIle-gQiLw) ([slides](https://docs.google.com/presentation/d/194gabbxy5O4vwwpbnh1UlG2ZSJ9ZEsdU3nD0xWp_2U8/present)) (Irene Vagionakis) (5 min)
+   * [Bibliography](https://youtu.be/XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present)) (Gabriel Bodard) (16 min)
+
+***
 
 ## EpiDoc exercises
 
