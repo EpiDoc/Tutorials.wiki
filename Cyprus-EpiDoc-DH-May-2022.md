@@ -69,7 +69,7 @@ Before the session:
 
 _to be continued…_
 
-## Exercises
+## EpiDoc exercises
 
 For all exercises, you are encouraged to use your own texts from your project, or texts that you are interested in and know well. If you want suggestions, you may copy texts and/or descriptive data from some of the following projects:
 * [Epigraphic Database Heidelberg](https://edh-www.adw.uni-heidelberg.de/) (Latin inscriptions)
