@@ -75,6 +75,12 @@ Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
 
 This session will introduce the main concepts of Linked Open Data for cultural heritage, with a particular focus on place. It will explain the role played by authority lists of unique identifiers, such as gazetteers for places and prosopographies for people, and how they enable meaningful connections among different resources and new pathways for discovery and exploration. The practical exercise will be based on the award winning online annotation platform Recogito. Students will produce their own semantic annotations on text and images, through a user-friendly graphic interface.
 
+#### Files to annotate:
+
+* [Inscriptions in the Theatre of Dionysos](https://recogito.pelagios.org/document/2ynvy9oxuqtpks)
+* [Travels and Adventures-Chapters 1-6](https://recogito.pelagios.org/document/yinerzdrstnfhu)
+* [Cyprus Insula](https://recogito.pelagios.org/document/hoitsjivfymd6i)
+
 Before the session:
 * Required
    * Create a free account on [Recogito](https://recogito.pelagios.org/)
