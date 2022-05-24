@@ -148,7 +148,7 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 **Place and person tagging in EpiDoc**
 
-This session will focus on the tagging of personal names, placenames, and other features that might be indexed or controlled by authority lists in an EpiDoc project. Compare these methods to the tagging of personal and place names in the Recogito session this morning. You will be expected to practice tagging your own texts or some example inscriptions provided, and there will be questions and support.
+This session will focus on the tagging of personal names, placenames, and other features that might be indexed or controlled by authority lists in an EpiDoc project. Compare these methods to the tagging of personal and place names in the Recogito session yesterday morning. You will be expected to practice tagging your own texts or some example inscriptions provided, and there will be questions and support.
 
 Before the session:
 * Required: watch the following instructional videos before the workshop:
