@@ -80,7 +80,8 @@ This session will introduce the main concepts of Linked Open Data for cultural h
 
 * [Inscriptions in the Theatre of Dionysos](https://recogito.pelagios.org/document/2ynvy9oxuqtpks)
 * [Travels and Adventures-Chapters 1-6](https://recogito.pelagios.org/document/yinerzdrstnfhu)
-* [Cyprus Insula](https://recogito.pelagios.org/document/hoitsjivfymd6i)
+* [Cyprus Insula](https://recogito.pelagios.org/document/hoitsjivfymd6i) (IIIF; not working in workshop)
+* [Tabula Peuteringiana](https://recogito.pelagios.org/document/v6aucunjspxt3z)
 
 Before the session:
 * Required
