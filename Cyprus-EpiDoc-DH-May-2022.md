@@ -264,7 +264,10 @@ For all exercises, you are encouraged to use your own texts from your project, o
 
 **Day 5: Display EpiDoc files in EFES**. Set up EFES according the the [Installation Guide](https://github.com/EpiDoc/EFES/wiki/Installation) and copy your EpiDoc files from examples 1–4 into the folder `/webapps/ROOT/content/xml/epidoc/`. Index the platform, and look at your inscriptions in the table of contents. Does this help you spot any errors in your encoding, or features you would like to see displayed differently by the EpiDoc Stylesheets?
 
+#### Downloads
+
 Files to download and copy (right-click on the link and "save link as…"):
+
 * [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) 
 * [EpiDoc Schema](https://epidoc.stoa.org/schema/latest/tei-epidoc.rng)
 
