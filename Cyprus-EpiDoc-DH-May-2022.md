@@ -131,7 +131,7 @@ Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
 
 The particular session will focus on the use of ArcGIS software for mapping applications and geovisualization purposes. It will introduce the environment and the main options (spatial tools) available from the software, discuss the different types of data (raster and vector) that can be supported, the import of existing databases or spreadsheets, the population of attributes, the use of freely available background layers, and the creation of maps based on the different attributes of the features.
 
-([Alternative video tutorial and exercise for remote participants who can't get ArcGIS working](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/8-GIS))
+([Alternative video tutorial and exercise for remote participants who can't get ArcGIS working or prefer to use free software](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/8-GIS))
 
 Before the session:
 * **Remote participants**: Register for a 21-day free trial of [ArcGIS](https://www.esri.com/en-us/arcgis/products/arcgis-online/trial)
