@@ -129,9 +129,14 @@ Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
 
 **Geo-visualisation and GIS.**
 
-The particular session will focus on the use of ARCGIS software for mapping applications and geovisualization purposes. It will introduce the environment and the main options (spatial tools) available from the software, discuss the different types of data (raster and vector) that can be supported, the import of existing databases or spreadsheets, the population of attributes, the use of freely available background layers, and the creation of maps based on the different attributes of the features.
+The particular session will focus on the use of ArcGIS software for mapping applications and geovisualization purposes. It will introduce the environment and the main options (spatial tools) available from the software, discuss the different types of data (raster and vector) that can be supported, the import of existing databases or spreadsheets, the population of attributes, the use of freely available background layers, and the creation of maps based on the different attributes of the features.
 
-* [Alternative video tutorial and exercise for remote participants](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/8-GIS)
+([Alternative video tutorial and exercise for remote participants who can't get ArcGIS working](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/8-GIS))
+
+Before the session:
+* **Remote participants**: Register for a 21-day free trial of [ArcGIS](https://www.esri.com/en-us/arcgis/products/arcgis-online/trial)
+   * (in-person participants will use the ArcGIS installed on the PCs in the computer lab)
+* **All**: download and unzip the following zip archive: [GIS_DIGITAL_HUMANITIES_2022.zip](https://github.com/EpiDoc/Tutorials/raw/master/downloads/GIS_DIGITAL_HUMANITIES_2022.zip). (**NB** if you are in the computer lab, you will need to unzip the files on your own machine and then copy then to the lab PC on a USB stick.)
 
 Videos:
 * [Vector vs. raster data models](https://www.coursera.org/lecture/introduction-gis-mapping/vector-vs-raster-data-models-klwhS)
