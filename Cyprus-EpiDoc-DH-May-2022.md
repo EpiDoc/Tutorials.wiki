@@ -32,6 +32,7 @@ This session will introduce the concept of 3D imaging of heritage artefacts (or 
 Before the session:
 * Install Agisoft Metashape on your laptop with a free 30-day trial licence (not more than 30 days before the end of the workshop)
 * Bring your camera, smartphone or tablet, and a USB cable to transfer photographs to your laptop
+   * If you use an iPhone/iPad as your camera, make sure you know how to [download images as JPG files](https://www.howtogeek.com/345504/how-to-open-heic-files-on-windows-or-convert-them-to-jpeg/)
 * Optional: you may like to watch some of these instructional videos before the workshop:
    * [3D approaches and methods](https://youtu.be/pSJ11xjSbw4) (10 min) ([slides](https://docs.google.com/presentation/d/1gNUGx7iHSRtskTeYZ1QafxnKditchvMUU6VkdhFMT2Q/present)) (Gabriel Bodard)
    * [Types of 3D scanning and imaging](https://youtu.be/S19IxyCDOQ8) (10 min) ([slides](https://docs.google.com/presentation/d/1Ca1Yaqdgl-dN6zT8Gs6UWq7pzPMEdKp4Z5o4BJ11Cvg/present)) (Alicia Walsh)
