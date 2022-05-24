@@ -51,6 +51,9 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 This session will allow you to practice the EpiDoc XML recommendations for encoding descriptions of text-bearing objects such as ancient inscriptions. We will focus on the markup of physical description and historical context of artefacts, and give hands-on support working with editions in an XML editor.
 
+For the exercise:
+* Download (right-click on the link and "save link as…") the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw)
+
 Before the session:
 * Install Oxygen XML Editor on your laptop with a free 30-day trial licence (not more than 30 days before the end of the workshop)
 * Required: watch the following instructional videos before the workshop:
@@ -102,6 +105,9 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 **EpiDoc text transcription**
 
 This session will involve practice in encoding text transcription features and other elements of the transcribed text of an inscription, papyrus, or other historical text-bearing object, building on the example of the Leiden System for papyrology and epigraphy. You will receive hands-on support as you encode some texts in EpiDoc XML in an XML editor.
+
+For the exercise:
+* Download (right-click on the link and "save link as…") the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw)
 
 Before the session:
 * Required: watch the following instructional videos before the workshop:
