@@ -257,6 +257,7 @@ For all exercises, you are encouraged to use your own texts from your project, o
 * [IOSPE I 2](https://iospe.kcl.ac.uk/1.2.html) (Greek)
 * [IRCyr C.416](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.416.html) (Greek)
 * [IRCyr M.245](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/M.245.html) (Greek)
+* [IAph 12.101](https://insaph.kcl.ac.uk/insaph/iaph2007/iAph120101.html) (Greek)
 * [IRT 37](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT0037.html) (Latin)
 * [RIB 1281](https://romaninscriptionsofbritain.org/inscriptions/1281) (Latin)
 * [RIB 154](https://romaninscriptionsofbritain.org/inscriptions/154) (Latin)
