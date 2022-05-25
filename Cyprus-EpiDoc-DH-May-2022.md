@@ -1,6 +1,6 @@
 ## Digital Humanities Introductory Workshop:
 ### An introduction to technologies for text editing, geographical visualisation and 3D imaging.
-### 23-27 May 2022, 10:00 ‒ 12:30 (EEST), 14:30 ‒ 17:00 (EEST)
+**23-27 May 2022, 10:00 ‒ 12:30 (EEST), 14:30 ‒ 17:00 (EEST)**
 
 Workshop organised by the Department of Classics and Philosophy and the Department of History and Archaeology of the University of Cyprus,  in collaboration with Laboratory of Geophysical-Satellite Remote Sensing and Archaeo-environment, Institute of Classical Studies, School of Advanced Study, University of London, Department of History and Cultures - Alma Mater Studiorum Università di Bologna, and ENCODE.
 
@@ -23,9 +23,9 @@ The workshop will be suitable for advanced undergraduates, postgraduates and ear
 
 #### Day 1: Monday May 23
 
-Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
+##### 3D imaging: photogrammetry
 
-**3D imaging: photogrammetry**
+Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
 
 This session will introduce the concept of 3D imaging of heritage artefacts (or any other object). We will focus in particular on the technique of photogrammetry—the production of a 3D model from multiple digital photographs of an object. You will be able to try out the methods yourself using your own digital camera, tablet or smartphone, and running the 3D modelling process using free trial software on your laptop.
 
@@ -45,9 +45,9 @@ Before the session:
    * [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min)  ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present)) (Alicia Walsh)
    * [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min) (Valeria Vitale & Gabriel Bodard)
 
-Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
+##### EpiDoc object description
 
-**EpiDoc object description**
+Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 This session will allow you to practice the EpiDoc XML recommendations for encoding descriptions of text-bearing objects such as ancient inscriptions. We will focus on the markup of physical description and historical context of artefacts, and give hands-on support working with editions in an XML editor.
 
@@ -73,13 +73,13 @@ Before the session:
 
 #### Day 2: Tuesday May 24
 
-Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
+##### Introducing semantic annotation and Linked Open GeoData
 
-**Introducing semantic annotation and Linked Open GeoData**
+Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
 
 This session will introduce the main concepts of Linked Open Data for cultural heritage, with a particular focus on place. It will explain the role played by authority lists of unique identifiers, such as gazetteers for places and prosopographies for people, and how they enable meaningful connections among different resources and new pathways for discovery and exploration. The practical exercise will be based on the award winning online annotation platform Recogito. Students will produce their own semantic annotations on text and images, through a user-friendly graphic interface.
 
-#### Files to annotate:
+Files to annotate:
 
 * [Inscriptions in the Theatre of Dionysos](https://recogito.pelagios.org/document/2ynvy9oxuqtpks)
 * [Travels and Adventures-Chapters 1-6](https://recogito.pelagios.org/document/yinerzdrstnfhu)
@@ -94,15 +94,14 @@ Before the session:
    * [Linked GeoData](https://youtu.be/NLDrQ7-av4Y) (Anne Chen, Rainer Simon, Valeria Vitale) (90 min)
    * [LOD, geodata and annotation](https://youtu.be/WgnRxR_LCuo) (Paula Granados Garcia and Valeria Vitale) (90 min)
    * [Recogito Tutorial](https://github.com/pelagios/pelagios.github.io/wiki)
+   * Readings
+      * Vitale, V., Soto, P. D., Simon, R., Barker, E., Isaksen, L., & Kahn, R. (2021). Pelagios–Connecting Histories of Place. Part I: Methods and Tools. _International Journal of Humanities and Arts Computing_ 15(1-2), 5-32. Available https://www.euppublishing.com/doi/abs/10.3366/ijhac.2021.0260
+      * Chiara Palladino. 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
+      * Rainer Simon, Valeria Vitale, et al. 2019. “Revisiting Linking Early Geospatial Documents with Recogito.” _e-Perimetron_ 14.3, 150-163. Available: http://www.e-perimetron.org/Vol_14_3/Simon_et_al.pdf
 
-Readings
-* Vitale, V., Soto, P. D., Simon, R., Barker, E., Isaksen, L., & Kahn, R. (2021). Pelagios–Connecting Histories of Place. Part I: Methods and Tools. _International Journal of Humanities and Arts Computing_ 15(1-2), 5-32. Available https://www.euppublishing.com/doi/abs/10.3366/ijhac.2021.0260
-* Chiara Palladino. 2016. "New Approaches to Ancient Spatial Models: Digital Humanities and Classical Geography." In _Digital Approaches and the Ancient World_. Edd. G. Bodard, Y. Broux & S. Tarte. _BICS_ 59.2, 56-70. Available: http://onlinelibrary.wiley.com/doi/10.1111/j.2041-5370.2016.12038.x/full
-* Rainer Simon, Valeria Vitale, et al. 2019. “Revisiting Linking Early Geospatial Documents with Recogito.” _e-Perimetron_ 14.3, 150-163. Available: http://www.e-perimetron.org/Vol_14_3/Simon_et_al.pdf
+##### EpiDoc text transcription
 
 Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
-
-**EpiDoc text transcription**
 
 This session will involve practice in encoding text transcription features and other elements of the transcribed text of an inscription, papyrus, or other historical text-bearing object, building on the example of the Leiden System for papyrology and epigraphy. You will receive hands-on support as you encode some texts in EpiDoc XML in an XML editor.
 
@@ -125,16 +124,16 @@ Before the session:
 
 #### Day 3: Wednesday May 25
 
+##### Geo-visualisation and GIS.
+
 Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
 
-**Geo-visualisation and GIS.**
+This session will focus on the use of ArcGIS software for mapping applications and geo-visualization purposes. It will introduce the environment and the main options (spatial tools) available from the software, discuss the different types of data (raster and vector) that can be supported, the import of existing databases or spreadsheets, the population of attributes, the use of freely available background layers, and the creation of maps based on the different attributes of the features.
 
-The particular session will focus on the use of ArcGIS software for mapping applications and geovisualization purposes. It will introduce the environment and the main options (spatial tools) available from the software, discuss the different types of data (raster and vector) that can be supported, the import of existing databases or spreadsheets, the population of attributes, the use of freely available background layers, and the creation of maps based on the different attributes of the features.
-
-([Alternative video tutorial and exercise for remote participants who can't get ArcGIS working or prefer to use free software](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/8-GIS))
+([Alternative video tutorial and exercise for remote participants who can't get ArcGIS working or prefer to use free QGIS software](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/8-GIS))
 
 Before the session:
-* **Remote participants**: Register for a 21-day free trial of [ArcGIS](https://www.esri.com/en-us/arcgis/products/arcgis-online/trial)
+* **Remote participants**: Register for a 21-day free trial of [ArcGIS](https://www.esri.com/en-us/arcgis/products/arcgis-online/trial) **or** watch the alternative video above and install the free QGIS package as instructed there
    * (in-person participants will use the ArcGIS installed on the PCs in the computer lab)
 * **All**: download and unzip the following zip archive: [GIS_DIGITAL_HUMANITIES_2022.zip](https://github.com/EpiDoc/Tutorials/raw/master/downloads/GIS_DIGITAL_HUMANITIES_2022.zip). (**NB** if you are in the computer lab, you will need to unzip the files on your own machine and then copy then to the lab PC on a USB stick.)
 
@@ -149,9 +148,9 @@ Readings:
 * [A systematic GIS-based analysis of settlement developments in the landscape of Venusia in the Hellenistic-Roman period](https://link.springer.com/article/10.1007/s12520-017-0561-y)
 * [Examining Land-Use through GIS-Based Kernel Density Estimation: A Re-Evaluation of Legacy Data from the Berbati-Limnes Survey](https://www.tandfonline.com/doi/full/10.1080/00934690.2019.1570481)
 
-Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
+##### Place and person tagging in EpiDoc
 
-**Place and person tagging in EpiDoc**
+Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 This session will focus on the tagging of personal names, placenames, and other features that might be indexed or controlled by authority lists in an EpiDoc project. Compare these methods to the tagging of personal and place names in the Recogito session yesterday morning. You will be expected to practice tagging your own texts or some example inscriptions provided, and there will be questions and support.
 
@@ -168,9 +167,9 @@ Before the session:
 
 #### Day 4: Thursday May 26
 
-Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
+##### Editorial correction and Apparatus Criticus
 
-**Editorial correction and Apparatus Criticus**
+Morning 10:00 – 12:30 [Coffee Break: 11:00 ‒ 11:30]
 
 This session will offer practice in encoding editorial corrections and apparatus criticus in EpiDoc. During the workshop you will encode your own or some practice files, with support from the instructors in the room.
 
@@ -178,9 +177,9 @@ This session will offer practice in encoding editorial corrections and apparatus
    * [Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)
    * [Apparatus Criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)
 
-Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
+##### Text analysis
 
-**Text analysis**
+Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 This session will introduce the very basics of the concept of textual analysis, including visualisation, translation alignment, and linguistic analysis. Exercises involving [Voyant Tools](https://voyant-tools.org/) and the [Ugarit Aligner](https://ugarit.ialigner.com/) will be suggested.
 
@@ -190,9 +189,9 @@ This session will introduce the very basics of the concept of textual analysis, 
 
 #### Day 5: Friday May 27
 
-Morning 10:00 – 12:30  [Coffee Break: 11:00 ‒ 11:30]
+##### Visualising and Publishing EpiDoc with EFES
 
-**Visualising and Publishing EpiDoc with EFES**
+Morning 10:00 – 12:30  [Coffee Break: 11:00 ‒ 11:30]
 
 This session will focus on using the EFES platform to visualise, search and publish your EpiDoc files. Instructors will be available to support you during the practice sessions.
 
@@ -201,9 +200,9 @@ Before the workshop:
 * Watch the following instructional video:
    * [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova) (18 min)
 
-Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
+##### Closing discussion, feedback and further resources
 
-**Closing discussion, feedback and further resources**
+Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 ***
 
