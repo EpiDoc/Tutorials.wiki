@@ -154,6 +154,17 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 This session will focus on the tagging of personal names, placenames, and other features that might be indexed or controlled by authority lists in an EpiDoc project. Compare these methods to the tagging of personal and place names in the Recogito session yesterday morning. You will be expected to practice tagging your own texts or some example inscriptions provided, and there will be questions and support.
 
+For the exercise:
+* Person URIs:
+   * [Lexicon of Greek Personal Names](https://www.lgpn.ox.ac.uk/)
+   * [Prosopography of the Byzantine World](http://pbw2016.kdl.kcl.ac.uk/)
+   * [Prosopographia Imperii Romani](https://pir.bbaw.de/)
+   * [Digital Prosopography of the Roman Republic](https://romanrepublic.ac.uk/)
+   * [Wikidata](https://www.wikidata.org/)
+* Place URIs:
+   * [Pleiades Gazetteer](https://pleiades.stoa.org/)
+   * [Geonames](https://www.geonames.org/)
+
 Before the session:
 * Required: watch the following instructional videos before the workshop:
    * [Authority lists](https://youtu.be/zYJvxuy9J7M) ([slides](https://docs.google.com/presentation/d/1uub14Rw_EHv9sDxf_feFgGzRmlAVn-k_pTuBzYlRMxg/edit)) (Martina Filosa) (16 min)
