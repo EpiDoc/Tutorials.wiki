@@ -1,5 +1,5 @@
 ## Digital Humanities Introductory Workshop:
-### An introduction to technologies for text editing, geographical visualisation and 3D imaging.
+**An introduction to technologies for text editing, geographical visualisation and 3D imaging**
 **23-27 May 2022, 10:00 ‒ 12:30 (EEST), 14:30 ‒ 17:00 (EEST)**
 
 Workshop organised by the Department of Classics and Philosophy and the Department of History and Archaeology of the University of Cyprus,  in collaboration with Laboratory of Geophysical-Satellite Remote Sensing and Archaeo-environment, Institute of Classical Studies, School of Advanced Study, University of London, Department of History and Cultures - Alma Mater Studiorum Università di Bologna, and ENCODE.
