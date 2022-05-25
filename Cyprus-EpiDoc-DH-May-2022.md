@@ -192,11 +192,23 @@ This session will offer practice in encoding editorial corrections and apparatus
 
 Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
-This session will introduce the very basics of the concept of textual analysis, including visualisation, translation alignment, and linguistic analysis. Exercises involving [Voyant Tools](https://voyant-tools.org/) and the [Ugarit Aligner](https://ugarit.ialigner.com/) will be suggested.
+This session will introduce the very basics of the concept of textual analysis, including visualisation, translation alignment, and linguistic analysis. Exercises involving [Voyant Tools](https://voyant-tools.org/) and the [Ugarit iAligner](https://ugarit.ialigner.com/) will be suggested.
 
+* Before the workshop: sign up for an account on [Ugarit iAligner](https://ugarit.ialigner.com/signup.php)
 * Optional:
    * [Introduction to visualisation and Voyant Tools](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Analysis-with-Voyant) (SunoikisisDC: Aurélien Berra, Christopher Ohge) (90 mins)
    * [Introduction to translation alignment](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Translation-and-Text-Alignment) (SunoikisisDC: Chiara Palladino, Farnoosh Shamsian, Maia Shukhoshvili) (90 mins)
+
+Texts to visualise and/or align:
+* [Aelian's _De Natura Animalium_](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Summer/Aelian_NA.zip) to download: 17 txt files in a ZIP archive -- in Ancient Greek; [lemmatised forms](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/raw/main/Summer/Aelian_NA_lemmatized.txt) -- single file, Greek dictionary headings.
+* [Multilinguial Bible texts](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/tree/master/2020-Digital-Classics-slides/Translation%20Alignment/data/txt)
+* [Butler's English translation of Homer's _Iliad_](http://classics.mit.edu/Homer/iliad.mb.txt)
+* [Butler's English translation of Homer's _Odyssey_](http://classics.mit.edu/Homer/odyssey.mb.txt)
+   * [More translated classical texts from MIT Classics](http://classics.mit.edu/Browse/index.html)
+* Wikisource:
+   * [Ancient Poetry in English](https://en.wikisource.org/wiki/Portal:Ancient_poetry)
+   * [Ancient Greek texts from Vikitheke](https://el.wikisource.org/wiki/%CE%9A%CE%B1%CF%84%CE%B7%CE%B3%CE%BF%CF%81%CE%AF%CE%B1:%CE%91%CF%81%CF%87%CE%B1%CE%AF%CE%B1_%CE%BA%CE%B1%CE%B9_%CE%9A%CE%BB%CE%B1%CF%83%CE%B9%CE%BA%CE%AE_%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B5%CE%AF%CE%B1)
+   * [Latin texts from Vicifons](https://la.wikisource.org/wiki/Pagina_prima)
 
 #### Day 5: Friday May 27
 
