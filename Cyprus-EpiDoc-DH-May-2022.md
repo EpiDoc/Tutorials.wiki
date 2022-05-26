@@ -194,6 +194,8 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 This session will introduce the very basics of the concept of textual analysis, including visualisation, translation alignment, and linguistic analysis. Exercises involving [Voyant Tools](https://voyant-tools.org/) and the [Ugarit iAligner](https://ugarit.ialigner.com/) will be suggested.
 
+* [Slides for this session](https://tinyurl.com/textanalysiscyprus)
+
 * Before the workshop: sign up for an account on [Ugarit iAligner](https://ugarit.ialigner.com/signup.php)
 * Optional:
    * [Introduction to visualisation and Voyant Tools](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Analysis-with-Voyant) (SunoikisisDC: Aurélien Berra, Christopher Ohge) (90 mins)
