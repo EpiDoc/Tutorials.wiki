@@ -174,7 +174,6 @@ Before the session:
    * [Words and lemmatization](https://youtu.be/QF2L_hWqzJA) ([slides](https://docs.google.com/presentation/d/1mp1wyDAY4Tb_tEMbxwWKiVMxdg7N-O7D6TeJ1WhKJcQ/present)) (Gabriel Bodard) (18 min)
    * [Arbitrarily indexable features](https://youtu.be/e0aRiXe9cZg) ([slides](https://docs.google.com/presentation/d/1K3vbT_yCiLO7pAKdlm6Ss3WkomssZHOsmDa3879b-X0/present)) (Irene Vagionakis) (6 min)
    * [Indexing transcription features](https://youtu.be/srIle-gQiLw) ([slides](https://docs.google.com/presentation/d/194gabbxy5O4vwwpbnh1UlG2ZSJ9ZEsdU3nD0xWp_2U8/present)) (Irene Vagionakis) (5 min)
-   * [Bibliography](https://youtu.be/XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present)) (Gabriel Bodard) (16 min)
 
 #### Day 4: Thursday May 26
 
@@ -187,6 +186,7 @@ This session will offer practice in encoding editorial corrections and apparatus
 * Required: watch the following instructional videos before the workshop:
    * [Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)
    * [Apparatus Criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)
+   * [Bibliography](https://youtu.be/XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present)) (Gabriel Bodard) (16 min)
 
 ##### Text analysis
 
