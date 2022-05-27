@@ -231,6 +231,7 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 
 Sources of further support or training:
 
+* [All EpiDoc training videos](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials)
 * [Digital Classicist Wiki](https://wiki.digitalclassicist.org/)
 * [Digital Classicist mailing list](https://jiscmail.ac.uk/digitalclassicist)
 * [Markup list](https://lsv.uky.edu/archives/markup.html)
@@ -242,6 +243,8 @@ Sources of further support or training:
 * [DH Oxford Summer School](https://digital.humanities.ox.ac.uk/digital-humanities-oxford-summer-school)
 * [DH Summer Institute Victoria](https://dhsi.org/)
 * [European Summer University in Digital Humanities, Leipzig](https://esu.fdhl.info/)
+* [EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/)
+* [EFES User Guide](https://github.com/EpiDoc/EFES/wiki/User-Guide)
 * [List of EpiDoc projects](https://wiki.digitalclassicist.org/Category:EpiDoc)
 
 ***
