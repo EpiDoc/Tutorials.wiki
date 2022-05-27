@@ -232,6 +232,7 @@ Afternoon 14:30 – 17:00 [Coffee Break: 15:30 ‒ 16:00]
 Sources of further support or training:
 
 * [All EpiDoc training videos](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials)
+* [All 3D training videos](https://github.com/SASDigitalHumanitiesTraining/3D/wiki/All-3D-Tutorials)
 * [Digital Classicist Wiki](https://wiki.digitalclassicist.org/)
 * [Digital Classicist mailing list](https://jiscmail.ac.uk/digitalclassicist)
 * [Markup list](https://lsv.uky.edu/archives/markup.html)
