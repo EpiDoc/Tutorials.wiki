@@ -15,7 +15,7 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 * If you already have questions about EpiDoc, please bring them along to share with the group at the workshop
 * If you need to revise basic EpiDoc skills, see the [videos](https://github.com/EpiDoc/Tutorials/wiki/Carmen-Rome-June-2022#online-tutorials) section below for some online tutorials
 
-### Draft programme
+### Workshop programme
 
 #### Tuesday June 21
 
