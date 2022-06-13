@@ -90,3 +90,65 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 #### 5. Other
 * [Bibliography](https://www.youtube.com/watch?v=XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present?slide=id.p)) (Gabriel Bodard) (16 min)
 * [Including images](https://www.youtube.com/watch?v=gfISKmoehYc) ([slides](https://docs.google.com/presentation/d/13_Ml2e1X_hS45MuaLJcVxfM_cj-ufIe9T0doj2fOBBg/present?slide=id.p)) (Irene Vagionakis) (6 min)
+
+***
+
+## EpiDoc exercises
+
+For all exercises, you are encouraged to use your own texts from your project, or texts that you are interested in and know well. In case you want to use other texts, here you find a selection of inscriptions on which you can work:
+
+### Practice inscriptions
+
+#### Simple inscriptions 
+
+* [Bernand _Inscr. Métr._ 121](https://inscriptions.packhum.org/text/217009) (Greek)
+* [Bernand, _Inscr. Métr._ 165](https://inscriptions.packhum.org/text/217053) (Greek)
+* [IOSPE I 1](https://iospe.kcl.ac.uk/1.1.html) (Greek)
+* [IRT 1076](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1076.html) (Greek)
+* [IRCyr M.228](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/M.228.html) (Latin)
+* [IRT 291](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT0291.html) (Latin)
+* [IRT 1585](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1585.html) (Latin)
+* [IRT 1588](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1588.html) (Latin)
+* [RIB 11](https://romaninscriptionsofbritain.org/inscriptions/11) (Latin)
+* [RIB 15](https://romaninscriptionsofbritain.org/inscriptions/15) (Latin)
+
+#### Longer inscriptions for tagging/indexing
+
+* [Bernand, _Inscr. Métr._ 129](https://inscriptions.packhum.org/text/217017) (Greek)
+* [Bernand, _Inscr. Métr._ 167](https://inscriptions.packhum.org/text/217055) (Greek)
+* [IOSPE V 6](https://iospe.kcl.ac.uk/5.6.html) (Greek)
+* [IRT 1073](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1073.html) (Greek)
+* [IRCyr C.221](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.221.html) (Greek)
+* [IAph 11.55](https://insaph.kcl.ac.uk/insaph/iaph2007/iAph110055.html) (Greek - lots of names)
+* [IRCyr P.138](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/P.138.html) (Latin)
+* [IRT 1093](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1093.html) (Latin)
+* [IRT 413](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT0413.html) (Latin)
+* [IRT 1647](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT1647.html) (Latin)
+* [IRCyr C.146](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.146.html) (Latin)
+
+#### More challenging inscriptions (encoding apparatus)
+
+* [Bernand, _Inscr. Métr._ 169](https://inscriptions.packhum.org/text/217057) (Greek)
+* [IOSPE V 18](https://iospe.kcl.ac.uk/5.18.html) (Greek)
+* [IOSPE I 2](https://iospe.kcl.ac.uk/1.2.html) (Greek)
+* [IRCyr C.416](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/C.416.html) (Greek)
+* [IRCyr M.245](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/M.245.html) (Greek)
+* [IAph 12.101](https://insaph.kcl.ac.uk/insaph/iaph2007/iAph120101.html) (Greek)
+* [IRT 37](https://irt2021.inslib.kcl.ac.uk/en/inscriptions/IRT0037.html) (Latin)
+* [RIB 1281](https://romaninscriptionsofbritain.org/inscriptions/1281) (Latin)
+* [RIB 154](https://romaninscriptionsofbritain.org/inscriptions/154) (Latin)
+* [RIB 92](https://romaninscriptionsofbritain.org/inscriptions/92) (Latin)
+* [RIB 91](https://romaninscriptionsofbritain.org/inscriptions/91) (Latin)
+* [IRCyr A.68](https://ircyr2020.inslib.kcl.ac.uk/en/inscriptions/A.68.html) (Greek/Latin bilingual)
+
+#### For further texts, you may copy texts and/or descriptive data from some of the following projects
+
+* [Epigraphic Database Heidelberg](https://edh-www.adw.uni-heidelberg.de/) (Latin inscriptions)
+* [PHI Epigraphy](https://inscriptions.packhum.org/) (Greek inscriptions)
+* [Inscriptions of the Northern Black Sea](https://iospe.kcl.ac.uk/) (mostly Greek inscriptions)
+* [Roman Inscriptions of Britain](https://romaninscriptionsofbritain.org/) (Latin inscriptions)
+* [Collection of Greek Ritual Norms](http://cgrn.ulg.ac.be/) (Greek inscriptions)
+* [US Epigraphy project](https://usepigraphy.brown.edu/) (mostly Latin inscriptions)
+* [Inscriptions of Roman Cyrenaica](https://ircyr2020.inslib.kcl.ac.uk/en/) (mostly Greek inscriptions)
+* [Inscriptions of Roman Tripolitania](https://irt2021.inslib.kcl.ac.uk/en/) (mostly Latin inscriptions)
+* [Ancient Greek Inscriptions from Bulgaria](https://telamon.uni-sofia.bg/en/) (Greek inscriptions)
