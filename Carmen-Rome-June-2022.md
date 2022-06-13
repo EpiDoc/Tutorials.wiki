@@ -20,24 +20,27 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 #### Tuesday June 21
 
 - 10:30 Welcome
+- 11:00 Practice and EpiDoc questions
 - 12:00 Lunch
 - 14:00 Practice
+   - _coffee 15:15–15:45_
 - 17:00 ends
-
 
 #### Wednesday June 22
 
-- 10:00 Practice
+- 10:00 Text encoding workshop with Paolo Monella
 - 12:00 Lunch
 - 14:00 Practice
+   - _coffee 15:15–15:45_
 - 17:00 ends
-
 
 #### Thursday June 23
 
 - 10:00 Welcome
 - 12:00 Lunch
 - 14:00 Practice
+   - _coffee 15:15–15:45_
+- 15:45 Feedback and discussion
 - 16:30 ends
 - 17:15–18:45 SunoikisisDC seminar: [Natural Language Processing and Historical Maps](https://youtu.be/7NK2KyP2BYs) (online)
 
