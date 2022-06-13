@@ -30,7 +30,7 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 
 - 10:00 Practice EpiDoc
 - 12:00 Lunch
-- 14:00 Text encoding workshop with Paolo Monella
+- 14:00 Encoding pre-modern writing systems (workshop with Paolo Monella)
    - _coffee 15:15–15:45_
 - 17:00 ends
 
