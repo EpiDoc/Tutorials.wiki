@@ -28,17 +28,17 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 
 #### Wednesday June 22
 
-- 10:00 Text encoding workshop with Paolo Monella
+- 10:00 Practice EpiDoc
 - 12:00 Lunch
-- 14:00 Practice EpiDoc and TEI
+- 14:00 Text encoding workshop with Paolo Monella
    - _coffee 15:15–15:45_
 - 17:00 ends
 
 #### Thursday June 23
 
-- 10:00 Practice EpiDoc
+- 10:00 Practice EpiDoc and TEI
 - 12:00 Lunch
-- 14:00 Practice EpiDoc
+- 14:00 Practice EpiDoc and TEI
    - _coffee 15:15–15:45_
 - 15:45 Feedback and discussion
 - 16:30 ends
