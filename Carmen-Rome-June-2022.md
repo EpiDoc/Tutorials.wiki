@@ -72,6 +72,5 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 * [Apparatus criticus](https://www.youtube.com/watch?v=A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present?slide=id.i0)) (Gabriel Bodard) (26 min)
 
 #### 3. Description and History
-* [Repository and identifier] (https://www.youtube.com/watch?v=P2p5aiPnYA0) ([slides] (https://docs.google.com/presentation/d/1MjUT2e9-s4FQYKjoo8zOswmMq_B94_tf4FwK8VPrgIE/present?slide=id.p)) (Irene Vagionakis) (6 min)
-* [Description of Object] (https://www.youtube.com/watch?v=wbbRpSKa-ZY) ([slides] (https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present?slide=id.p)) (Irene Vagionakis) (9 min)
-* [Description of campus or layout]
+* [Repository and identifier](https://www.youtube.com/watch?v=P2p5aiPnYA0) ([slides] (https://docs.google.com/presentation/d/1MjUT2e9-s4FQYKjoo8zOswmMq_B94_tf4FwK8VPrgIE/present?slide=id.p)) (Irene Vagionakis) (6 min)
+* [Description of Object](https://www.youtube.com/watch?v=wbbRpSKa-ZY) ([slides] (https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present?slide=id.p)) (Irene Vagionakis) (9 min)
