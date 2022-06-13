@@ -78,3 +78,15 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 * [Description of hands, lettering and scripts](https://www.youtube.com/watch?v=DEL4K0COJvM) ([slides](https://docs.google.com/presentation/d/1bR37tfFsS791rJ9T_FhtWMxsaeJLxCZi1xwOIs6Pa2s/present?slide=id.p)) (Gabriel Bodard) (10 min)
 * [Origin date](https://www.youtube.com/watch?v=1617chQsYc8) ([slides](https://docs.google.com/presentation/d/1v2vS2t5b2zbDhjA9YQ9SPOGA6iEkDysTE-cv0_vjrhA/present?slide=id.p)) (Gabriel Bodard) (18 min)
 * [Origin and locations of object](https://www.youtube.com/watch?v=biQl8iqTtII) ([slides](https://docs.google.com/presentation/d/1yVye7sNb2lhoYbxvLcUlwxbCIPajg_MovR6ugPUCos0/present?slide=id.p)) (Irene Vagionakis) (12 min)
+
+#### 4. Indexing
+* [Authority lists](https://www.youtube.com/watch?v=zYJvxuy9J7M) ([slides](https://docs.google.com/presentation/d/1uub14Rw_EHv9sDxf_feFgGzRmlAVn-k_pTuBzYlRMxg/edit)) (Martina Filosa) (16 min)
+* [Word and lemmatisation](https://www.youtube.com/watch?v=QF2L_hWqzJA) ([slides](https://docs.google.com/presentation/d/1mp1wyDAY4Tb_tEMbxwWKiVMxdg7N-O7D6TeJ1WhKJcQ/present?slide=id.i0)) (Gabriel Bodard) (18 min)
+* [Places mentioned in the text](https://www.youtube.com/watch?v=B3deTFww3ig) ([slides](https://docs.google.com/presentation/d/1QjYA5bEE_hkb-A2Cs8STDs65tEBpH8g0d7ys1CQrNKQ/present?slide=id.p)) (Irene Vagionakis) (5 min)
+* [Names and persons](https://www.youtube.com/watch?v=UfVZcc1oFJ8&feature=youtu.be) ([slides](https://docs.google.com/presentation/d/1jzL62tv_Xmjx-H8Bdd3ejB_woJQJcgd8xTEAXTohQlM/present?slide=id.p)) (Gabriel Bodard) (15 min)
+* [Arbitrarily indexable features](https://www.youtube.com/watch?v=e0aRiXe9cZg) ([slides](https://docs.google.com/presentation/d/1K3vbT_yCiLO7pAKdlm6Ss3WkomssZHOsmDa3879b-X0/present?slide=id.p)) (Irene Vagionakis) (6 min)
+* [Indexing transcription feautures](https://www.youtube.com/watch?v=srIle-gQiLw) ([slides](https://docs.google.com/presentation/d/194gabbxy5O4vwwpbnh1UlG2ZSJ9ZEsdU3nD0xWp_2U8/present?slide=id.p)) (Irene Vagionakis) (5 min)
+
+#### 5. Other
+* [Bibliography](https://www.youtube.com/watch?v=XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present?slide=id.p)) (Gabriel Bodard) (16 min)
+* [Including images](https://www.youtube.com/watch?v=gfISKmoehYc) ([slides](https://docs.google.com/presentation/d/13_Ml2e1X_hS45MuaLJcVxfM_cj-ufIe9T0doj2fOBBg/present?slide=id.p)) (Irene Vagionakis) (6 min)
