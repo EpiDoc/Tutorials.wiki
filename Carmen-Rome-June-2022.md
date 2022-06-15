@@ -65,7 +65,7 @@ This workshop will give students the opportunity to practice EpiDoc using their 
 * [Editorial corrections](https://www.youtube.com/watch?v=R7ftZCMobkE) ([slides](https://docs.google.com/presentation/d/1kQ2Ug7eLIBa6tPy2QU4pioXG1Ugz2LYSzJSGlRXzRZk/present?slide=id.p)) (Gabriel Bodard) (13 min)
 * [Fragments and sections of text](https://www.youtube.com/watch?v=UEKy6fENHGU) ([slides](https://docs.google.com/presentation/d/1fLVq9n9ML4S-QPsE4W__wOchY07arcA8FIRyz45jkr4/present?slide=id.i0)) (Gabriel Bodard) (19 min) 
 
-#### If you want to go a bit further:
+##### If you want to go a bit further:
 
 * [Certainty and precision](https://www.youtube.com/watch?v=XEXMlNGxx9M) ([slides](https://docs.google.com/presentation/d/1RUct4ecZd5aUPusHM6HKB-x9akZSJlZs0zG8-BWPS0c/present?slide=id.i0)) (Gabriel Bodard) (17 min)
 * [Verse inscriptions](https://www.youtube.com/watch?v=PGOCJBOMi6Q) ([slides](https://docs.google.com/presentation/d/1Q8y7evPzl1msYRP2gSw3YtuBEaHC-ZM-mapnlrSsPVA/present?slide=id.i0)) (Gabriel Bodard) (13 min)
