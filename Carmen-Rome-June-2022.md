@@ -42,7 +42,7 @@ This workshop will give students the opportunity to practice EpiDoc using their 
    - _coffee 15:15–15:45_
 - 15:45 Feedback and discussion
 - 16:30 ends
-- 17:15–18:45 SunoikisisDC seminar: [Natural Language Processing and Historical Maps](https://youtu.be/7NK2KyP2BYs) (online)
+- 17:15–18:45 SunoikisisDC seminar: [Natural Language Processing and Historical Maps](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/SunoikisisDC-Summer-2022-Session-9) (online)
 
 ### Online tutorials
 
