@@ -1,6 +1,8 @@
 While we are populating the full EpiDoc syllabus, you may find some of these introductions to text encoding and EpiDoc (from the [Sunoikisis Digital Classics](https://github.com/SunoikisisDC) programmes over the last few years) a useful start.
 
 * Object description and process in EpiDoc (Bodard/Filosa), January 2023: [YouTube video](https://youtu.be/o55W_PHlkyI); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/wiki/Ch-1-EpiDoc)
+* Text Encoding I: EpiDoc (Bodard/Yordanova)), October 2021: [YouTube video](https://youtu.be/_yocloUZGfw); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Encoding-I-EpiDoc)
+* Text Encoding II: Objects (Bodard/DiGiulio), October 2021: [YouTube video](https://youtu.be/Rr4DrbmQnB8); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Encoding-II-Objects)
 * EpiDoc XML (Bodard/Sopracasa/Vagionakis), October 2020: [YouTube video](https://youtu.be/AUBUzReTMSI); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2020-2021/wiki/3-EpiDoc)
 * EpiDoc (Bodard/Tupman), February 2020: [YouTube video](https://youtu.be/GXwAlECHAc4); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-3-EpiDoc-1)
 * EFES (Bodard/Filosa/Stoyanova), February 2020: [YouTube video](https://youtu.be/w95M9k4PomU); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2019-2020/wiki/DC-Session-5-EpiDoc-2)
