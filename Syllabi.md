@@ -1,5 +1,6 @@
 This page collects the programmes of EpiDoc Workshops and curated syllabi of individual training programmes that include video tutorials, slideshows, and other training materials (which should be more structured than the [full list of video tutorials](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials) on this site).
 
+* [Institute of Classical Studies, London, EpiDoc workshop, April 25–26, 2023](London-April-2023)
 * [CARMEN EpiDoc practice workshop, June 21–23, 2022, Rome](Carmen-Rome-June-2022)
 * [Cyprus EpiDoc and Digital Humanities workshop, May 23–27, 2022](Cyprus-EpiDoc-DH-May-2022)
 * [Digital & Practical Epigraphy Workshop, April 4–8, 2022](Digital-and-Practical-Epigraphy-(London-Durham-Bologna)-2022)
