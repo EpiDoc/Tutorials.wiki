@@ -1,0 +1,19 @@
+Mycenaean Greek texts (ca. 1350-1150) are written in a syllabary that we call Linear B. In scholarly editions they are usually transcribed using latin letters and a system (Wingspread Conventions) similar to, but not identical with, the Leiden Conventions. Digital encoding of Mycenaean texts (as in the online databases [DAMOS](https://damos.hf.uio.no/) and [LiBER](https://liber.cnr.it/)), at the moment, has not made use of EpiDoc. However, to facilitate work on Mycenaean inscriptions to conform to FAIR principles (e.g. to make exchange and reuse of data by other epigraphical databases easier) work on the alignment of EpiDoc with Mycenaean usage (https://epidoc.stoa.org/gl/latest/app-epi-mycenaean.html) was recently started and published as an appendix to the EpiDoc-guidelines.
+
+The workshop will be a hands-on, collaborative, group work on completing the alignment of EpiDoc with the Wingspread Conventions, with the aim – in addition to provide a new encoding tool for Mycenologists – of giving and in-depth picture of the workings of EpiDoc and how it can be adapted to different epigraphic traditions.
+
+Participants are required to get acquainted with the basics of EpiDoc and of Myceanean transcription beforehand. USeful links below:
+
+===Introductions to EpiDoc===
+
+* [The Rules of XML](https://youtu.be/qS5ZdfwMfIA) ([slides](https://tinyurl.com/xmlrules)) (Gabriel Bodard) (19 min) (Quite technical introducion if you have never used XML before)
+* [EpiDoc Transcription Quick-Reference](https://youtu.be/TdugL3P_6VI) ([QuickRef](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)) (Gabriel Bodard) (10 min)
+* [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1Pg_llzQT1heMs98EgMUT7w1uGY0RgwBgTbpKrVy4cJ8/present)) (Irene Vagionakis) (8 min)
+[Symbols](https://youtu.be/dJFQ5deKquM) ([slides](https://docs.google.com/presentation/d/1vco4xkRb91YD705UmGxikIOMDuSRW61k0qLL21ubzPw/present)) (Irene Vagionakis) (10 min)
+[Complex lacunae](https://youtu.be/5IldEHfFCeg) ([slides](http://tinyurl.com/gaplacuna)) (Gabriel Bodard) (14 min)
+[Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)
+
+===Introductions to Wingspread and DAMOS===
+
+* tba
+
