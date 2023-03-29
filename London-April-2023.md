@@ -39,7 +39,6 @@ We invite applications for a two-day intensive training workshop in the use of E
 * [Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)
 * [Certainty and precision](https://youtu.be/XEXMlNGxx9M) ([slides](https://docs.google.com/presentation/d/1RUct4ecZd5aUPusHM6HKB-x9akZSJlZs0zG8-BWPS0c/present)) (Gabriel Bodard) (17 min)
 * [Fragments and sections of text](https://youtu.be/UEKy6fENHGU) ([slides](http://bit.ly/2mkSXGZ)) (Gabriel Bodard) (19 min)
-
 * [Structure QuickReference](https://youtu.be/hk8RyH7tBY4) ([PDF](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/structure-cheatsheet.pdf?format=raw)) (Irene Vagionakis) (5 min)
 * [Description of Object](https://youtu.be/wbbRpSKa-ZY) ([slides](https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present)) (Irene Vagionakis) (9 min)
 * [Origin date](https://youtu.be/1617chQsYc8) ([slides](https://docs.google.com/presentation/d/1v2vS2t5b2zbDhjA9YQ9SPOGA6iEkDysTE-cv0_vjrhA/present)) (Gabriel Bodard) (18 min)
