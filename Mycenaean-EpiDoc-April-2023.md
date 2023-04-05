@@ -8,7 +8,7 @@ Mycenaean Greek texts (ca. 1350-1150) are written in a syllabary that we call Li
 
 The workshop will be a hands-on, collaborative, group work on completing the alignment of EpiDoc with the Wingspread Conventions, with the aim—in addition to provide a new encoding tool for Mycenologists—of giving an in-depth picture of the workings of EpiDoc and how it can be adapted to different epigraphic traditions.
 
-Participants are expected to be acquainted with the basics of EpiDoc and of Myceanean transcription beforehand. Useful links below:
+Participants are expected to be acquainted with the basics of EpiDoc and of Myceanean transcription beforehand. Useful links below (if you need them):
 
 ### Introductions to EpiDoc
 
