@@ -1,3 +1,7 @@
+**Training session as part of [Epigraphy.info Workshop 7](https://epigraphy.info/workshop_7/).**
+
+KU Leuven, Monday April 24, 11:00-13:00 CEST.
+
 <img src="https://raw.githubusercontent.com/EpiDoc/Tutorials/master/images/fp1-1-31.png" align="right" height="350"/>
 
 Mycenaean Greek texts (ca. 1350-1150) are written in a syllabary that we call Linear B. In scholarly editions they are usually transcribed using latin letters and a system (Wingspread Conventions) similar to, but not identical with, the Leiden Conventions. Digital encoding of Mycenaean texts (as in the online databases [DAMOS](https://damos.hf.uio.no/) and [LiBER](https://liber.cnr.it/)), at the moment, has not made use of EpiDoc. However, to facilitate work on Mycenaean inscriptions to conform to FAIR principles (e.g. to make exchange and reuse of data by other epigraphical databases easier) work on the [alignment of EpiDoc with Mycenaean usage](https://epidoc.stoa.org/gl/latest/app-epi-mycenaean.html) was recently started and published as an appendix to the EpiDoc-guidelines.
