@@ -13,7 +13,7 @@ Participants are expected to be acquainted with the basics of EpiDoc and of Myce
 * [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1Pg_llzQT1heMs98EgMUT7w1uGY0RgwBgTbpKrVy4cJ8/present)) (Irene Vagionakis) (8 min)
 * [Symbols](https://youtu.be/dJFQ5deKquM) ([slides](https://docs.google.com/presentation/d/1vco4xkRb91YD705UmGxikIOMDuSRW61k0qLL21ubzPw/present)) (Irene Vagionakis) (10 min)
 * [Complex lacunae](https://youtu.be/5IldEHfFCeg) ([slides](http://tinyurl.com/gaplacuna)) (Gabriel Bodard) (14 min)
-[Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)
+* [Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)
 
 ### Introductions to Wingspread and DAMOS
 
