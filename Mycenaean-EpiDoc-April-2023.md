@@ -21,5 +21,6 @@ Participants are expected to be acquainted with the basics of EpiDoc and of Myce
 
 ### Introductions to Wingspread and DAMOS
 
-* tba
+* [Wingspread to EpiDoc working spreadsheet](https://docs.google.com/spreadsheets/d/128xY6za_L53A_MBqJHtJxIh7d-PGbYxLFaeUCbv7_EM)
+* …
 
