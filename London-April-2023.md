@@ -9,11 +9,11 @@ We invite applications for a two-day intensive training workshop in the use of E
 
 ### Preparation
 
-* **Before you arrive** download the [Oxygen XML Editor]() and install a 30-day trial license on your computer.
+* **Before you arrive** download the [Oxygen XML Editor](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html) and install a 30-day trial license on your computer.
 * Create a new folder on your computer and download into it (right-click the link and download source):
-  * [EpiDoc Template]()
-  * [EpiDoc RNG Schema]()
-* If you have a corpus or some inscriptions/papyri you would like to work on, please feel free to bring them with you.
+  * [EpiDoc Template](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/xml/ex-epidoctemplate.xml)
+  * [EpiDoc RNG Schema](https://epidoc.stoa.org/schema/latest/tei-epidoc.rng)
+* If you have a corpus or some inscriptions/papyri you would like to work on, please feel free to bring them with you (ideally as digital files).
 
 ## Programme
 
