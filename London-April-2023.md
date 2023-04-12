@@ -38,7 +38,7 @@ We invite applications for a two-day intensive training workshop in the use of E
 - 16:00 Private practice
 - 17:30 Join us in a local beer garden [Royal National Hotel](https://goo.gl/maps/zixZcGwiWLj4sLU46)
 
-**Optional**:
+**Optional further viewing**:
 
 * [Origins, goals and contributions to EpiDoc](https://youtu.be/TwGS47RqGWs) ([slides](https://docs.google.com/presentation/d/1XFiIBgoFiyvcfQm6dDDqK5XS5S5IfSmMDgA3AI6IBbQ/present)) (Gabriel Bodard) (27 min)
 * [Semantic Markup example](https://youtu.be/1YHfRuqF6q8) ([slides](https://docs.google.com/presentation/d/1di8UJ0b8Iy1GFKI7vqKGLD6wgI9JwR3P0Irnfq1DEjc/present)) (Irene Vagionakis) (9 min)
@@ -69,7 +69,7 @@ We invite applications for a two-day intensive training workshop in the use of E
 - 15:30 Discussion and feedback
 - 16:00 Session ends
 
-**Optional**:
+**Optional further viewing**:
 
 * [Apparatus Criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)
 * [Edition metadata](https://youtu.be/mlk1buDWfgU) ([slides](https://docs.google.com/presentation/d/1oC6It_EUlITKul7v9prKn9NMhM5hrd8l__ZQbBwA4eA/present)) (Gabriel Bodard) (16 min)
