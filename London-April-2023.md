@@ -7,6 +7,14 @@
 
 We invite applications for a two-day intensive training workshop in the use of EpiDoc ([http://epidoc.sf.net/](http://epidoc.sf.net/)), the de facto standard for encoding ancient epigraphic and papyrological editions in TEI XML for online publication and interchange. The workshop will introduce the encoding of ancient texts in XML, and sources of information and support on EpiDoc. No technical knowledge is required, but participants are expected to be familiar with the transcription conventions for inscriptions and papyri (“Leiden”), and either Greek, Latin or other ancient languages of their epigraphic tradition.
 
+#### Preparation
+
+* **Before you arrive** download the [Oxygen XML Editor]() and install a 30-day trial license on your computer.
+* Create a new folder on your computer and download into it (right-click the link and download source):
+  * [EpiDoc Template]()
+  * [EpiDoc RNG Schema]()
+* If you have a corpus or some inscriptions/papyri you would like to work on, please feel free to bring them with you.
+
 ### Programme
 
 #### Day 1: Tuesday April 25, 2023
@@ -31,10 +39,13 @@ We invite applications for a two-day intensive training workshop in the use of E
 
 **Programme of day**
 
-- 10:30 Welcome and introductions
-- 11:00 tba
-- 16:00 private practice
-- 17:00 join us in a local pub
+- 11:00 Welcome and introductions
+- 11:30 Getting started encoding
+- 12:00 Encoding exercise
+- 13:00–14:30 **Lunch**
+- 14:30 Advanced text encoding and supported practice
+- 16:00 Private practice
+- 17:30 Join us in a local pub 
 
 #### Day 2: Wednesday April 26, 2023
 
