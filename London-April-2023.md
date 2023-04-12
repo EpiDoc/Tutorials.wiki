@@ -42,10 +42,10 @@ We invite applications for a two-day intensive training workshop in the use of E
 - 11:00 Welcome and introductions
 - 11:30 Getting started encoding
 - 12:00 Encoding exercise
-- 13:00–14:30 **Lunch**
-- 14:30 Advanced text encoding and supported practice
+- 13:00–14:30 *Lunch*
+- 14:30 Advanced text encoding and guided practice
 - 16:00 Private practice
-- 17:30 Join us in a local pub 
+- 17:30 Join us in a local beer garden [Royal National Hotel](https://goo.gl/maps/zixZcGwiWLj4sLU46)
 
 #### Day 2: Wednesday April 26, 2023
 
@@ -70,7 +70,10 @@ We invite applications for a two-day intensive training workshop in the use of E
 
 **Programme of day**
 
-- 10:00 room open
+- 10:00 Room open
 - 11:00 Session starts: Guided practice and questions about advanced encoding
-- … tba
+- 12:00 Encoding description and history of object
+- 13:00–14:30 *Lunch*
+- 14:30 Guided practice
+- 15:30 Discussion and feedback
 - 16:00 Session ends
