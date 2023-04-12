@@ -36,7 +36,7 @@ We invite applications for a two-day intensive training workshop in the use of E
 - 13:00–14:30 *Lunch*
 - 14:30 Advanced text encoding and guided practice
 - 16:00 Private practice
-- 17:30 Join us in a local beer garden [Royal National Hotel](https://goo.gl/maps/zixZcGwiWLj4sLU46)
+- 17:30 Join us in a local beer garden ([Royal National Hotel](https://goo.gl/maps/zixZcGwiWLj4sLU46))
 
 **Optional further viewing**:
 
