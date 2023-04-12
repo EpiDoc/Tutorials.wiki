@@ -29,8 +29,12 @@ We invite applications for a two-day intensive training workshop in the use of E
 * [Greek inscription example in Oxygen](https://youtu.be/X99YYZoZSl0) (Gabriel Bodard) (34 min)
 * [Symbols](https://youtu.be/dJFQ5deKquM) ([slides](https://docs.google.com/presentation/d/1vco4xkRb91YD705UmGxikIOMDuSRW61k0qLL21ubzPw/present)) (Irene Vagionakis) (10 min)
 
-10:30 Welcome and introductions
-11:00 tba
+**Programme of day**
+
+- 10:30 Welcome and introductions
+- 11:00 tba
+- 16:00 private practice
+- 17:00 join us in a local pub
 
 #### Day 2: Wednesday April 26, 2023
 
@@ -53,6 +57,9 @@ We invite applications for a two-day intensive training workshop in the use of E
 * [Description of campus or layout](https://youtu.be/qUQwSLxC0jE) ([slides](https://docs.google.com/presentation/d/1HM5n2BTJSiEro_eilXlDxiW725FKtQTEc_Gp8LRBwtY/present)) (Gabriel Bodard) (5 min)
 * [Description of Hands, Lettering and Script](https://youtu.be/DEL4K0COJvM) ([slides](https://docs.google.com/presentation/d/1bR37tfFsS791rJ9T_FhtWMxsaeJLxCZi1xwOIs6Pa2s/present)) (Gabriel Bodard) (10 min)
 
-10:00 room open
-11:00 Session starts: Guided practice and questions about advanced encoding
-… tba
+**Programme of day**
+
+- 10:00 room open
+- 11:00 Session starts: Guided practice and questions about advanced encoding
+- … tba
+- 16:00 Session ends
