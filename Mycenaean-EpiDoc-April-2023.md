@@ -21,6 +21,6 @@ Participants are expected to be acquainted with the basics of EpiDoc and of Myce
 
 ### Introductions to Wingspread and DAMOS
 
-* Wingspread Conventions overview (tba)
-* [Introduction to Digital Mycenology](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Mycenology) (+ [Youtube video](https://youtu.be/Mx_RxnY_jiI)) (1h 23 min)
+* [Wingspread Conventions overview] 
+* [Introduction to Digital Mycenology](https://github.com/SunoikisisDC/SunoikisisDC-2016-2017/wiki/Digital-Mycenology) (+ [Youtube video](https://youtu.be/Mx_RxnY_jiI)) (1h 23 min, min. 18:38 - min. 28:50: introduction to Mycenaean))
 * [Wingspread to EpiDoc working spreadsheet](https://docs.google.com/spreadsheets/d/128xY6za_L53A_MBqJHtJxIh7d-PGbYxLFaeUCbv7_EM)
