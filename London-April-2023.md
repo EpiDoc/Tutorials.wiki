@@ -1,7 +1,7 @@
 ## EpiDoc Workshop: Training in digital epigraphy and papyrology
 
 * **Date**: April 25–26, 2023 (starting 11:00 Tuesday; finishing 16:00 Wednesday)
-* **Venue**: Institute of Classical Studies, Senate House, University of London
+* **Venue**: Room 349, Institute of Classical Studies, Senate House, University of London
 * **Cost**: £40/ £20 unwaged and unfunded
 * **Tutors**: Gabriel Bodard & Simona Stoyanova
 
