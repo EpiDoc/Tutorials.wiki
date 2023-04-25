@@ -80,4 +80,5 @@ We invite applications for a two-day intensive training workshop in the use of E
 
 **Notes and questions**:
 
-* [ISicily EpiDoc viewer](https://isicily.github.io/epidoc-viewer/)
+* Quick and easy visualiser: [ISicily EpiDoc viewer](https://isicily.github.io/epidoc-viewer/)
+* [Markup list](http://lsv.uky.edu/archives/markup.html)
