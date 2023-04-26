@@ -85,3 +85,9 @@ We invite applications for a two-day intensive training workshop in the use of E
 * [All EpiDoc tutorial videos](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials)
 * [List of EpiDoc projects](https://wiki.digitalclassicist.org/Category:EpiDoc)
 * [EpiDoc Feature Requests](https://sourceforge.net/p/epidoc/feature-requests/) and [Bugs](https://sourceforge.net/p/epidoc/bugs/)
+* [Learn Regular Expressions (Regex)](https://regexone.com/)
+* [Learn XPath](https://www.w3schools.com/xml/xpath_intro.asp)
+
+**EFES**
+* Tutorial on [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (18 min)
+* Download [EFES](https://github.com/epidoc/EFES)
