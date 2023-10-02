@@ -1,6 +1,6 @@
 This page collects the programmes of EpiDoc Workshops and curated syllabi of individual training programmes that include video tutorials, slideshows, and other training materials (which should be more structured than the [full list of video tutorials](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials) on this site).
 
-* [EpiDoc for MA modules Latin Epigraphy and Roman Epigraphy, UCL October 2023 – March 2024](UCL-2023-24)
+* [MA Latin Epigraphy and Roman Epigraphy, UCL October 2023 – March 2024](UCL-2023-24)
 * [Institute of Classical Studies, London, EpiDoc workshop, April 25–26, 2023](London-April-2023)
 * [Workshop on Mycenaean and EpiDoc, Leuven, April 24, 2023](Mycenaean-EpiDoc-April-2023)
 * [CARMEN EpiDoc practice workshop, June 21–23, 2022, Rome](Carmen-Rome-June-2022)
