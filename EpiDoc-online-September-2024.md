@@ -1,5 +1,5 @@
 # EpiDoc workshop (Online only)
-September 9–12, 2024
+**September 9–12, 2024**
 * Monday Sep 9, 15:00 BST
 * Wednesday Sep 11, 15:00 BST
 * Thursday Sep 12, 15:00 BST
