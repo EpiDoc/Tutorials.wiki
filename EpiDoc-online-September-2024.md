@@ -31,49 +31,56 @@ Starting with a copy of the [EpiDoc Template](https://github.com/EpiDoc/Source/r
 * Greek inscriptions:[ PHI](https://inscriptions.packhum.org/),[ AIUK collections on AIO](https://www.atticinscriptions.com/browse/bysource/). Suggestions:[ PH2302](https://inscriptions.packhum.org/text/2302),[ PH334064](https://inscriptions.packhum.org/text/334064),[ AIUK 2 no. 5](https://www.atticinscriptions.com/inscription/AIUK2/5?text_type=greek),[ AIUK 2 no. 8](https://www.atticinscriptions.com/inscription/AIUK2/8?text_type=greek).
 * Papyri:[ Papyri.info](http://papyri.info/). Suggestions:[ BGU 1.4](http://papyri.info/ddbdp/bgu;1;4),[ P.Oxy 5364](http://papyri.info/ddbdp/p.oxy;83;5364).
 
-## Before Wednesday
+### Before Wednesday
 Pick another 3–4 texts and focus on the "Manuscript Description" features of the edition. Encode as many of the features of object description, document history, and other metadata as you can find.
-The EpiDoc[ Structure Quick Reference](https://svn.code.sf.net/p/epidoc/code/trunk/guidelines/msword/structure-cheatsheet.pdf) (PDF) will be a useful guide to encoding
-For more detail, see EpiDoc Guidelines section on[ Descriptive and Historical data](https://epidoc.stoa.org/gl/dev/app-allsupp.html)
-If you want to see some examples of already marked-up inscriptions, you may visit[ IGCyr](https://igcyr.unibo.it/),[ IOSPE](https://iospe.kcl.ac.uk/) or[ CGRN](http://cgrn.ulg.ac.be/).
-Before Thursday
+  * The EpiDoc[ Structure Quick Reference](https://svn.code.sf.net/p/epidoc/code/trunk/guidelines/msword/structure-cheatsheet.pdf) (PDF) will be a useful guide to encoding
+  * For more detail, see EpiDoc Guidelines section on [Descriptive and Historical data](https://epidoc.stoa.org/gl/dev/app-allsupp.html)
+  * If you want to see some examples of already marked-up inscriptions, you may visit[ IGCyr](https://igcyr.unibo.it/),[ IOSPE](https://iospe.kcl.ac.uk/) or[ CGRN](http://cgrn.ulg.ac.be/).
+
+### Before Thursday
 For this exercise it would be particularly useful to use 2–3 of your own texts, or those with which you are most familiar, but feel free to use the sample sites above to find new, complex texts to use. Mark them up as richly as possible. Look for interesting features that you don’t yet know how to encode, and make your best effort at figuring them out. Bring your questions along to the Thursday session so we can try to work them out together.
 
-Background (optional):
-[Origins, goals and contributions to EpiDoc](https://youtu.be/TwGS47RqGWs) ([slides](https://docs.google.com/presentation/d/1XFiIBgoFiyvcfQm6dDDqK5XS5S5IfSmMDgA3AI6IBbQ/present)) (Gabriel Bodard) (27 min)
-[Why Publish inscriptions with XML?](https://youtu.be/oaTJW2y0yU8) ([slides](https://docs.google.com/presentation/d/1GXEEqR089tbOFMdi0l3J4JmSfI2klrFJX1rea7nPU_0/present)) (Charlotte Tupman) (18 min)
-[Reminder of the Leiden System](https://youtu.be/ISigJoXhisc) ([slides](https://docs.google.com/presentation/d/1WZ9esp9S1rKVfWQyZ-HuQTadN_NxMiW2XYi6yYTihtw/present)) (Irene Vagionakis) (20 min)
-[Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) ([guidelines](https://epidoc.stoa.org/gl/latest/)) (Irene Vagionakis) (13 min)
-[EpiDoc Transcription Quick-Reference](https://youtu.be/TdugL3P_6VI) ([QuickRef](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)) (Gabriel Bodard) (10 min)
-[Structure QuickReference](https://youtu.be/hk8RyH7tBY4) ([PDF](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/structure-cheatsheet.pdf?format=raw)) (Irene Vagionakis) (5 min)
-Introductions—watch before Monday:
-[Semantic Markup example](https://youtu.be/1YHfRuqF6q8) ([slides](https://docs.google.com/presentation/d/1di8UJ0b8Iy1GFKI7vqKGLD6wgI9JwR3P0Irnfq1DEjc/present)) (Irene Vagionakis) (9 min)
-[The Rules of XML](https://youtu.be/qS5ZdfwMfIA) ([slides](https://tinyurl.com/xmlrules)) (Gabriel Bodard) (19 min)
-[Introduction to Oxygen XML Editor](https://youtu.be/JqnhTCpeIOg) (Gabriel Bodard) (19 min)
-[Structure of an EpiDoc Edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/present)) (Irene Vagionakis) (18 min)
-[Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1Pg_llzQT1heMs98EgMUT7w1uGY0RgwBgTbpKrVy4cJ8/present)) (Irene Vagionakis) (8 min)
-[Complex lacunae](https://youtu.be/5IldEHfFCeg) ([slides](http://tinyurl.com/gaplacuna)) (Gabriel Bodard) (14 min)
-[Optional] [Latin inscription example in Oxygen](https://youtu.be/JuR70GTBouc) (Irene Vagionakis) (17 min)
-[Optional] [Greek inscription example in Oxygen](https://youtu.be/X99YYZoZSl0) (Gabriel Bodard) (34 min)
-Further encoding details—watch before Wednesday
-[Symbols](https://youtu.be/dJFQ5deKquM) ([slides](https://docs.google.com/presentation/d/1vco4xkRb91YD705UmGxikIOMDuSRW61k0qLL21ubzPw/present)) (Irene Vagionakis) (10 min)
-[Fragments and sections of text](https://youtu.be/UEKy6fENHGU) ([slides](http://bit.ly/2mkSXGZ)) (Gabriel Bodard) (19 min)
-[Repository and identifier](https://youtu.be/P2p5aiPnYA0) ([slides](https://docs.google.com/presentation/d/1MjUT2e9-s4FQYKjoo8zOswmMq_B94_tf4FwK8VPrgIE/present)) (Irene Vagionakis) (6 min)
-[Description of Object](https://youtu.be/wbbRpSKa-ZY) ([slides](https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present)) (Irene Vagionakis) (9 min)
-[Description of campus or layout](https://youtu.be/qUQwSLxC0jE) ([slides](https://docs.google.com/presentation/d/1HM5n2BTJSiEro_eilXlDxiW725FKtQTEc_Gp8LRBwtY/present)) (Gabriel Bodard) (5 min)
-[Description of Hands, Lettering and Script](https://youtu.be/DEL4K0COJvM) ([slides](https://docs.google.com/presentation/d/1bR37tfFsS791rJ9T_FhtWMxsaeJLxCZi1xwOIs6Pa2s/present)) (Gabriel Bodard) (10 min)
-[Origin date](https://youtu.be/1617chQsYc8) ([slides](https://docs.google.com/presentation/d/1v2vS2t5b2zbDhjA9YQ9SPOGA6iEkDysTE-cv0_vjrhA/present)) (Gabriel Bodard) (18 min)
-[Origin and locations of object](https://youtu.be/biQl8iqTtII) ([slides](https://docs.google.com/presentation/d/1yVye7sNb2lhoYbxvLcUlwxbCIPajg_MovR6ugPUCos0/present)) (Irene Vagionakis) (12 min)
-Advanced EpiDoc—watch before Thursday
-[Edition metadata](https://youtu.be/mlk1buDWfgU) ([slides](https://docs.google.com/presentation/d/1oC6It_EUlITKul7v9prKn9NMhM5hrd8l__ZQbBwA4eA/present)) (Gabriel Bodard) (16 min)
-[Recording responsibility and revisions](https://youtu.be/aDLH-UN__o0) ([slides](https://docs.google.com/presentation/d/14BgslCamAGFuumySRIR05CGUBlBKg6x9nrFsS9yReTI/present)) (Polina Yordanova) (5 min)
-[Certainty and precision](https://youtu.be/XEXMlNGxx9M) ([slides](https://docs.google.com/presentation/d/1RUct4ecZd5aUPusHM6HKB-x9akZSJlZs0zG8-BWPS0c/present)) (Gabriel Bodard) (17 min)
-[Verse Inscriptions](https://youtu.be/PGOCJBOMi6Q) ([slides](http://tinyurl.com/verseepidoc)) (Gabriel Bodard) (13 min)
-[Names and persons](https://youtu.be/UfVZcc1oFJ8) ([slides](https://docs.google.com/presentation/d/1jzL62tv_Xmjx-H8Bdd3ejB_woJQJcgd8xTEAXTohQlM/present)) (Gabriel Bodard) (15 min)
-Optional advanced markup features
-[Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)
-[Apparatus Criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)
-[Bibliography](https://youtu.be/XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present)) (Gabriel Bodard) (16 min)
-Optional publication display tool:
-[Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova) (18 min)
-EFES instructions and documentation at: https://github.com/EpiDoc/EFES/wiki/User-Guide
+# Videos:
+## Background (optional)
+* [Origins, goals and contributions to EpiDoc](https://youtu.be/TwGS47RqGWs) ([slides](https://docs.google.com/presentation/d/1XFiIBgoFiyvcfQm6dDDqK5XS5S5IfSmMDgA3AI6IBbQ/present)) (Gabriel Bodard) (27 min)
+* [Why Publish inscriptions with XML?](https://youtu.be/oaTJW2y0yU8) ([slides](https://docs.google.com/presentation/d/1GXEEqR089tbOFMdi0l3J4JmSfI2klrFJX1rea7nPU_0/present)) (Charlotte Tupman) (18 min)
+* [Reminder of the Leiden System](https://youtu.be/ISigJoXhisc) ([slides](https://docs.google.com/presentation/d/1WZ9esp9S1rKVfWQyZ-HuQTadN_NxMiW2XYi6yYTihtw/present)) (Irene Vagionakis) (20 min)
+* [Introduction to EpiDoc Guidelines](https://youtu.be/mK8S-olT34k) ([guidelines](https://epidoc.stoa.org/gl/latest/)) (Irene Vagionakis) (13 min)
+* [EpiDoc Transcription Quick-Reference](https://youtu.be/TdugL3P_6VI) ([QuickRef](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/quickref.pdf?format=raw)) (Gabriel Bodard) (10 min)
+* [Structure QuickReference](https://youtu.be/hk8RyH7tBY4) ([PDF](https://sourceforge.net/p/epidoc/code/HEAD/tree/trunk/guidelines/msword/structure-cheatsheet.pdf?format=raw)) (Irene Vagionakis) (5 min)
+
+## Introductions—watch before Monday:
+* [Semantic Markup example](https://youtu.be/1YHfRuqF6q8) ([slides](https://docs.google.com/presentation/d/1di8UJ0b8Iy1GFKI7vqKGLD6wgI9JwR3P0Irnfq1DEjc/present)) (Irene Vagionakis) (9 min)
+* [The Rules of XML](https://youtu.be/qS5ZdfwMfIA) ([slides](https://tinyurl.com/xmlrules)) (Gabriel Bodard) (19 min)
+* [Introduction to Oxygen XML Editor](https://youtu.be/JqnhTCpeIOg) (Gabriel Bodard) (19 min)
+* [Structure of an EpiDoc Edition](https://youtu.be/sjhB4cxc2wA) ([slides](https://docs.google.com/presentation/d/1CKUF9U3Gc_qWPZiRPLkfGfzlqh7C5u51pzESE6qdfzQ/present)) (Irene Vagionakis) (18 min)
+* [Abbreviations](https://youtu.be/Mi61GlWlbe0) ([slides](https://docs.google.com/presentation/d/1Pg_llzQT1heMs98EgMUT7w1uGY0RgwBgTbpKrVy4cJ8/present)) (Irene Vagionakis) (8 min)
+* [Complex lacunae](https://youtu.be/5IldEHfFCeg) ([slides](http://tinyurl.com/gaplacuna)) (Gabriel Bodard) (14 min)
+* [Optional] [Latin inscription example in Oxygen](https://youtu.be/JuR70GTBouc) (Irene Vagionakis) (17 min)
+* [Optional] [Greek inscription example in Oxygen](https://youtu.be/X99YYZoZSl0) (Gabriel Bodard) (34 min)
+
+## Further encoding details—watch before Wednesday
+* [Symbols](https://youtu.be/dJFQ5deKquM) ([slides](https://docs.google.com/presentation/d/1vco4xkRb91YD705UmGxikIOMDuSRW61k0qLL21ubzPw/present)) (Irene Vagionakis) (10 min)
+* [Fragments and sections of text](https://youtu.be/UEKy6fENHGU) ([slides](http://bit.ly/2mkSXGZ)) (Gabriel Bodard) (19 min)
+* [Repository and identifier](https://youtu.be/P2p5aiPnYA0) ([slides](https://docs.google.com/presentation/d/1MjUT2e9-s4FQYKjoo8zOswmMq_B94_tf4FwK8VPrgIE/present)) (Irene Vagionakis) (6 min)
+* [Description of Object](https://youtu.be/wbbRpSKa-ZY) ([slides](https://docs.google.com/presentation/d/1P63Uz6XgYMb1RZd-XIGkmcqiiRt639AxJNTEheqhn14/present)) (Irene Vagionakis) (9 min)
+* [Description of campus or layout](https://youtu.be/qUQwSLxC0jE) ([slides](https://docs.google.com/presentation/d/1HM5n2BTJSiEro_eilXlDxiW725FKtQTEc_Gp8LRBwtY/present)) (Gabriel Bodard) (5 min)
+* [Description of Hands, Lettering and Script](https://youtu.be/DEL4K0COJvM) ([slides](https://docs.google.com/presentation/d/1bR37tfFsS791rJ9T_FhtWMxsaeJLxCZi1xwOIs6Pa2s/present)) (Gabriel Bodard) (10 min)
+* [Origin date](https://youtu.be/1617chQsYc8) ([slides](https://docs.google.com/presentation/d/1v2vS2t5b2zbDhjA9YQ9SPOGA6iEkDysTE-cv0_vjrhA/present)) (Gabriel Bodard) (18 min)
+* [Origin and locations of object](https://youtu.be/biQl8iqTtII) ([slides](https://docs.google.com/presentation/d/1yVye7sNb2lhoYbxvLcUlwxbCIPajg_MovR6ugPUCos0/present)) (Irene Vagionakis) (12 min)
+
+## Advanced EpiDoc—watch before Thursday
+* [Edition metadata](https://youtu.be/mlk1buDWfgU) ([slides](https://docs.google.com/presentation/d/1oC6It_EUlITKul7v9prKn9NMhM5hrd8l__ZQbBwA4eA/present)) (Gabriel Bodard) (16 min)
+* [Recording responsibility and revisions](https://youtu.be/aDLH-UN__o0) ([slides](https://docs.google.com/presentation/d/14BgslCamAGFuumySRIR05CGUBlBKg6x9nrFsS9yReTI/present)) (Polina Yordanova) (5 min)
+* [Certainty and precision](https://youtu.be/XEXMlNGxx9M) ([slides](https://docs.google.com/presentation/d/1RUct4ecZd5aUPusHM6HKB-x9akZSJlZs0zG8-BWPS0c/present)) (Gabriel Bodard) (17 min)
+* [Verse Inscriptions](https://youtu.be/PGOCJBOMi6Q) ([slides](http://tinyurl.com/verseepidoc)) (Gabriel Bodard) (13 min)
+* [Names and persons](https://youtu.be/UfVZcc1oFJ8) ([slides](https://docs.google.com/presentation/d/1jzL62tv_Xmjx-H8Bdd3ejB_woJQJcgd8xTEAXTohQlM/present)) (Gabriel Bodard) (15 min)
+
+## Optional advanced markup features
+* [Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)
+* [Apparatus Criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)
+* [Bibliography](https://youtu.be/XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present)) (Gabriel Bodard) (16 min)
+
+## Optional publication display tool:
+* [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova) (18 min)
+* EFES instructions and documentation at: https://github.com/EpiDoc/EFES/wiki/User-Guide
