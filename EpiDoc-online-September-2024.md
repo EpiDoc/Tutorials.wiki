@@ -1,12 +1,13 @@
 # EpiDoc workshop (Online only)
-**September 9–12, 2024**
+
+**Institute of Classical Studies, London. September 9–12, 2024**
 * Monday Sep 9, 15:00 BST
 * Wednesday Sep 11, 15:00 BST
 * Thursday Sep 12, 15:00 BST
 
 **Tutors**: Gabriel Bodard, Marta Fogagnolo, Tamara Kalkhitashvili, Polina Yordanova
 
-**Booking**: https://ics.sas.ac.uk/events/epidoc-training
+**Booking**: https://ics.sas.ac.uk/events/epidoc-training (now closed)
 
 We invite applications for a three-day online only, flipped training workshop in the use of EpiDoc (http://epidoc.sf.net/), the de facto standard for encoding ancient epigraphic and papyrological editions in TEI XML for online publication and interchange. The workshop will introduce the encoding of ancient texts in XML, and sources of information and support on EpiDoc. No technical knowledge is required, but participants are expected to be familiar with the transcription conventions for inscriptions and papyri (Leiden System and similar) and either Greek, Latin or other ancient languages.
 
