@@ -4,7 +4,6 @@ This page collects the programmes of EpiDoc Workshops and curated syllabi of ind
 
 * [Online EpiDoc Workshop](EpiDoc-online-September-2024), Institute of Classical Studies, September 9–12, 2024
 * [Digital Epigraphy and Papyrology, Workshop EpiDoc, University of Vienna, 7-11 May 2024](https://altegeschichte.univie.ac.at/news-events/news-artikel/detailansicht/news/epidoc-workshop/) [External]
-* [ICS and Durham University EpiDoc workshop, April 9–11, 2024](Durham-2024)
 * [MA Latin Epigraphy and Roman Epigraphy, UCL October 2023 – March 2024](UCL-2023-24)
 
 **2023**
