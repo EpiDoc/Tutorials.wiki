@@ -23,8 +23,8 @@ The workshop will involve asynchronous training materials and exercises, and thr
 
 We will not be covering publication or display of EpiDoc files in this workshop. If you want to, you may try out by yourself one of the following methods for viewing your EpiDoc files in a browser:
 * [iSicily EpiDoc Viewer](https://isicily.github.io/epidoc-viewer/)
-* [EFES](https://github.com/epidoc/EFES/) (see “Optional publication display tool” below)
 * [Oxygen Stylesheets Project](https://github.com/EpiDoc/Training-materials) (see “[Running EpiDoc Stylesheets](https://github.com/EpiDoc/Training-materials/raw/master/Quickrefs/Running_Epidoc_Stylesheets.pdf)” for instructions)
+* [EFES](https://github.com/epidoc/EFES/) (see “Optional publication display tool” below)
 
 ## Exercise:
 ### Before Monday
