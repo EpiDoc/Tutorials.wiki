@@ -111,7 +111,7 @@ For this exercise it would be particularly useful to use 2–3 of your own texts
 * Good starting bibliography: [EpiDoc | Wikipedia](https://en.wikipedia.org/wiki/EpiDoc)
 * Technical information: [EpiDoc | Digital Classicist Wiki](https://wiki.digitalclassicist.org/EpiDoc)
 * If you're really keen to read more about EpiDoc and digital epigraphy:
-  * Gabriel Bodard & Polina Yordanova. 2020. "Publication, Testing and Visualization with EFES: A tool for all stages of the EpiDoc editing process." Studia Digitalia Universitatis Babeș-Bolyai 65.1 (2020), pp. 17–35. Available: https://doi.org/10.24193/subbdigitalia.2020.1.02
+  * Gabriel Bodard & Polina Yordanova. 2020. "Publication, Testing and Visualization with EFES: A tool for all stages of the EpiDoc editing process." _Studia Digitalia Universitatis Babeș-Bolyai_ 65.1 (2020), pp. 17–35. Available: https://doi.org/10.24193/subbdigitalia.2020.1.02
   * Hugh Cayless & Charlotte Roueché. 2009. "Epigraphy in 2017." _Digital Humanities Quarterly_ 3(1). Available: http://digitalhumanities.org/dhq/vol/3/1/000030/000030.html
   * Julia Flanders & Charlotte Roueché. 2006. "Introduction To Markup For Epigraphers." _Stoa Review_ 2021-08-19. Available: https://blog.stoa.org/archives/4084
   * Lisa Anderson & Heidi Wendt. 2014. "Ancient Relationships, Modern Intellectual Horizons: The practical challenges and possibilities of encoding Greek and Latin inscriptions." In ed. M.T. Rutz & M.M. Kersel, _Archaeologies of Text: Archaeology, Technology, and Ethics._ Oxbow Books. Pp. 164–175.
