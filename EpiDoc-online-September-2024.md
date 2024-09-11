@@ -104,3 +104,14 @@ For this exercise it would be particularly useful to use 2–3 of your own texts
   * Within VSC, please go to the **Extensions** button on the left bar (5th button down) and in the "Search Extensions in Marketplace" field enter **XML**. Of the many plugins offered, install the plugin "XML (XML Language Support by Red Hat)". Then in the same field enter **tei** and install the plugin "tei-publisher-vscode (Visual Studio Code extension to support TEI editing)".
   * You will need to **restart your computer** (not just the software) after installing these plugins.
 
+## Where to find out more about EpiDoc
+
+* First call: [EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/)
+* A friendly place to ask humans for help: [Markup mailing list](https://lsv.uky.edu/archives/markup.html)
+* Good starting bibliography: [EpiDoc | Wikipedia](https://en.wikipedia.org/wiki/EpiDoc)
+* Technical information: [EpiDoc | Digital Classicist Wiki](https://wiki.digitalclassicist.org/EpiDoc)
+* If you're really keen to read more about EpiDoc and digital epigraphy:
+  * Gabriel Bodard & Polina Yordanova. 2020. "Publication, Testing and Visualization with EFES: A tool for all stages of the EpiDoc editing process." Studia Digitalia Universitatis Babeș-Bolyai 65.1 (2020), pp. 17–35. Available: https://doi.org/10.24193/subbdigitalia.2020.1.02
+  * Hugh Cayless & Charlotte Roueché. 2009. "Epigraphy in 2017." _Digital Humanities Quarterly_ 3(1). Available: http://digitalhumanities.org/dhq/vol/3/1/000030/000030.html
+  * Julia Flanders & Charlotte Roueché. 2006. "Introduction To Markup For Epigraphers." _Stoa Review_ 2021-08-19. Available: https://blog.stoa.org/archives/4084
+  * Lisa Anderson & Heidi Wendt. 2014. "Ancient Relationships, Modern Intellectual Horizons: The practical challenges and possibilities of encoding Greek and Latin inscriptions." In ed. M.T. Rutz & M.M. Kersel, _Archaeologies of Text: Archaeology, Technology, and Ethics._ Oxbow Books. Pp. 164–175.
