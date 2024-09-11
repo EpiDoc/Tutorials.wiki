@@ -89,8 +89,17 @@ For this exercise it would be particularly useful to use 2–3 of your own texts
 
 ## Further Resources
 
-#### If you find that Oxygen is not auto-completing or giving contextual menu when you try to insert elements and attributes:
+### Oxygen not auto-completing or giving contextual menus
 * With an EpiDoc file open, try pressing the "validate" button on the Oxygen toolbar. (The button with a red check mark.) 
 ![validate](https://github.com/user-attachments/assets/0934f498-b4b5-4d4c-9d12-5f750d06ab52)
 * If a security message pops up (possibly complaining about an insecure, external schema file), it should give you the options "accept", "accept and remember" or "reject". Select "accept and remember".
 
+* If this doesn't fix the issue, try downloading the schema (right click on [this link](https://epidoc.stoa.org/schema/latest/tei-epidoc.rng) and **Save as…**), and put it in the same folder on your computer as your XML files.
+* Change the second and third lines of your XML file so they list only the file name, not the full URL. I.e. change `<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng"` to `<?xml-model href="tei-epidoc.rng"` — twice.
+
+### Free alternatives to Oxygen
+* Oxygen is an excellent XML editor, especially for TEI and EpiDoc, and good value for money. However if you want to work with a free tool, any "code editor" (such as [Atom](), [Sublime](), [jEdit](), or even [Notepad++]() etc. will also work.
+* One advanced option, including plugins for XML validation and content completion is Visual Studio Code; installation instructions follow:
+  * Download and install [Visual Studio Code](https://code.visualstudio.com/download), and check that you are able to open and edit text files.
+  * Within VSC, please go to the **Extensions** button on the left bar (5th button down) and in the "Search Extensions in Marketplace" field enter **XML**. Of the many plugins offered, install the plugin "XML (XML Language Support by Red Hat)". Then in the same field enter **tei** and install the plugin "tei-publisher-vscode (Visual Studio Code extension to support TEI editing)".
+  * You will need to **restart your computer** (not just the software) after installing these plugins.
