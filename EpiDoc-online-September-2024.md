@@ -93,7 +93,6 @@ For this exercise it would be particularly useful to use 2–3 of your own texts
 * With an EpiDoc file open, try pressing the "validate" button on the Oxygen toolbar. (The button with a red check mark.) 
 ![validate](https://github.com/user-attachments/assets/0934f498-b4b5-4d4c-9d12-5f750d06ab52)
 * If a security message pops up (possibly complaining about an insecure, external schema file), it should give you the options "accept", "accept and remember" or "reject". Select "accept and remember".
-
 * If this doesn't fix the issue, try downloading the schema (right click on [this link](https://epidoc.stoa.org/schema/latest/tei-epidoc.rng) and **Save as…**), and put it in the same folder on your computer as your XML files.
 * Change the second and third lines of your XML file so they list only the file name, not the full URL. I.e. change `<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng"` to `<?xml-model href="tei-epidoc.rng"` — twice.
 
