@@ -98,8 +98,9 @@ For this exercise it would be particularly useful to use 2–3 of your own texts
 * Change the second and third lines of your XML file so they list only the file name, not the full URL. I.e. change `<?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng"` to `<?xml-model href="tei-epidoc.rng"` — twice.
 
 ### Free alternatives to Oxygen
-* Oxygen is an excellent XML editor, especially for TEI and EpiDoc, and good value for money. However if you want to work with a free tool, any "code editor" (such as [Atom](), [Sublime](), [jEdit](), or even [Notepad++]() etc. will also work.
+* Oxygen is an excellent XML editor, especially for TEI and EpiDoc, and good value for money. However if you want to work with a free tool, any "code editor" (such as [Atom](https://atom-editor.cc/), [Sublime](https://www.sublimetext.com/download), [jEdit](https://www.jedit.org/), or even [Notepad++](https://notepad-plus-plus.org/) etc. will also work (although without most of the features that make us love Oxygen).
 * One advanced option, including plugins for XML validation and content completion is Visual Studio Code; installation instructions follow:
   * Download and install [Visual Studio Code](https://code.visualstudio.com/download), and check that you are able to open and edit text files.
   * Within VSC, please go to the **Extensions** button on the left bar (5th button down) and in the "Search Extensions in Marketplace" field enter **XML**. Of the many plugins offered, install the plugin "XML (XML Language Support by Red Hat)". Then in the same field enter **tei** and install the plugin "tei-publisher-vscode (Visual Studio Code extension to support TEI editing)".
   * You will need to **restart your computer** (not just the software) after installing these plugins.
+
