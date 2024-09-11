@@ -86,3 +86,11 @@ For this exercise it would be particularly useful to use 2–3 of your own texts
 ### Optional publication display tool:
 * [Displaying EpiDoc files using EFES](https://youtu.be/zk4Pt3MdJpg) (Gabriel Bodard, Irene Vagionakis & Polina Yordanova) (18 min)
 * EFES instructions and documentation at: https://github.com/EpiDoc/EFES/wiki/User-Guide
+
+## Further Resources
+
+#### If you find that Oxygen is not auto-completing or giving contextual menu when you try to insert elements and attributes:
+* With an EpiDoc file open, try pressing the "validate" button on the Oxygen toolbar. (The button with a red check mark.) 
+![validate](https://github.com/user-attachments/assets/0934f498-b4b5-4d4c-9d12-5f750d06ab52)
+* If a security message pops up (possibly complaining about an insecure, external schema file), it should give you the options "accept", "accept and remember" or "reject". Select "accept and remember".
+
