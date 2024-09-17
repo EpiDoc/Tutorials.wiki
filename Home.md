@@ -20,3 +20,11 @@ You may still find some of these older introductions to text encoding and EpiDoc
 
 * [EpiDoc at Sunoikisis Digital Classics](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-at-SunoikisisDC)
 * [EpiDoc training materials](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Training_Materials) from Digital Classicist
+
+### Other XML Training
+
+Those new to EpiDoc might also find general training in XML and/or TEI useful. A good general introduction to XML at [W3 Schools](http://www.w3schools.com/xml/xml_whatis.asp) might be a useful start, and the [Wikipedia entry for XML](http://en.wikipedia.org/wiki/XML) includes an introduction to [processing interfaces](http://en.wikipedia.org/wiki/XML#Programming_interfaces) and practices.
+
+The TEI website has a section on [learning the TEI](http://www.tei-c.org/Support/Learn/index.xml), including a [Teach Yourself TEI](http://www.tei-c.org/Support/Learn/tutorials.xml) guide. Training events are listed at the [TEI current events](http://wiki.tei-c.org/index.php/Current_events) page.
+
+For information and advice on more advanced XML tools, such as XSLT, XQuery or Solr for publishing, indexing and searching EpiDoc files, see the page on [Software](https://sourceforge.net/p/epidoc/wiki/Software/)
