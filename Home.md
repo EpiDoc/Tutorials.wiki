@@ -20,6 +20,7 @@ You may still find some of these older introductions to text encoding and EpiDoc
 
 * [EpiDoc at Sunoikisis Digital Classics](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-at-SunoikisisDC)
 * [EpiDoc training materials](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Training_Materials) from Digital Classicist
+* A list of [past workshops](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Past_Events) up to 2021 with links to programs and syllabi is also available on Digital Classicist.
 
 ### Other XML Training
 
