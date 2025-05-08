@@ -15,7 +15,7 @@ Link to full programme including times and venues: https://ahi.maynoothuniversit
 ## Software to install in advance:
 1. Oxygen XML Editor ([download](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html)) ([30-day free trial](https://www.oxygenxml.com/xml_editor/register.html?p=editor))
    1. If you prefer, you may instead use an open source XML editor such as [Visual Studio Code](https://code.visualstudio.com/download), with the extensions **XML (XML Language Support by Red Hat)** and **tei-publisher-vscode (Visual Studio Code extension to support TEI editing)** installed. You may need to restart your computer after installing plugins.
-1. Agisoft Metashape Pro ([download](https://www.agisoft.com/downloads/installer/)) (activate 30-day free trial [not demo] on installation)
+1. Agisoft Metashape Pro ([download](https://www.agisoft.com/downloads/installer/)) (activate 30-day free trial [<u>not demo</u>] on installation)
 1. Relight ([download](https://github.com/cnr-isti-vclab/relight/releases)) ([instructions](https://github.com/cnr-isti-vclab/relight/wiki))
    1. Note that your computer may not recognise the software—the installation instructions from the above link provide guidance on how to bypass these warnings.
 
