@@ -35,6 +35,7 @@ Optional: you may like to watch some of these further instructional videos befor
 * [Photogrammetry software options](https://youtu.be/yWQ306iscD8) (14 min) ([slides](https://docs.google.com/presentation/d/1T6xsxp9-4Oxx7PRx2nGvxopQ6twEMx2c7uhu9cu4P-E/present)) (Gabriel Bodard) 
 * [Introduction to outdoor photogrammetry](https://youtu.be/itSrx8HOUgI) (10 min) ([slides](https://docs.google.com/presentation/d/1fQBgX64GwZ035BwBxytvHRwMZu-H0Dww3uKr0nxzTM0/present)) (Alicia Walsh)
 * [Outdoor photogrammetry field demo](https://youtu.be/EKcnPNSStNA) (3 min) (Valeria Vitale & Gabriel Bodard)
+
 We won’t have time to work on this, but if you have an object you need to image in two parts, may be useful:
 * [Aligning and merging chunks](https://youtu.be/WjzQ25j7OHA) (12 min) (Alicia Walsh)
 
