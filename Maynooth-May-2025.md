@@ -10,7 +10,7 @@ Link to full programme including times and venues: https://ahi.maynoothuniversit
    1. For 3D, using a mouse will be much better than your trackpad
 1. Digital camera. Feel free to bring a good camera if you have one, but a tablet or smartphone will also be just fine
    1. Including a physical cable to transfer photographs to your laptop
-   1. If you use an iPhone/iPad as your camera, make sure you know how to[ download images as JPG files](https://www.howtogeek.com/345504/how-to-open-heic-files-on-windows-or-convert-them-to-jpeg/)
+   1. If you use an iPhone/iPad as your camera, make sure you know how to [download images as JPG files](https://www.howtogeek.com/345504/how-to-open-heic-files-on-windows-or-convert-them-to-jpeg/)
 
 ## Software to install in advance:
 1. Oxygen XML Editor ([download](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html)) ([30-day free trial](https://www.oxygenxml.com/xml_editor/register.html?p=editor))
