@@ -1,5 +1,4 @@
-# Digital Epigraphy Workshop
-# 3D imaging and EpiDoc encoding
+# Digital Epigraphy Workshop<br/>3D imaging and EpiDoc encoding
 Trinity College Dublin and Maynooth University
 26-28th May 2025
 
