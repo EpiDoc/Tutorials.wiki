@@ -40,8 +40,8 @@ We won’t have time to work on this, but if you have an object you need to imag
 * [Aligning and merging chunks](https://youtu.be/WjzQ25j7OHA) (12 min) (Alicia Walsh)
 
 (2) Reflectance Transformation Imaging:
-* Intro to RTI photography/capture (Megan Kasten) (tba)
-* Processing RTI/PTM in Relight (Megan Katsen) (tba)
+* [Intro to RTI photography/capture](https://youtu.be/ZfSWWfMqIQM?si=SGAMy5-sdbq9TFv-) (17 min) (#dariah Teach/Costas Papadopoulos)
+* Processing RTI/PTM in Relight (Megan Kasten) (tba)
 
 ### Before Tuesday:
 (1) Object Description:
