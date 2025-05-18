@@ -41,6 +41,7 @@ We won’t have time to work on this, but if you have an object you need to imag
 
 (2) Reflectance Transformation Imaging:
 * [Intro to RTI photography/capture](https://youtu.be/ZfSWWfMqIQM?si=SGAMy5-sdbq9TFv-) (17 min) (#dariah Teach/Costas Papadopoulos)
+* [Intro to RTI photography/capture of large objects/monuments](https://youtu.be/54fBoftqqwo) (16 min) (Megan Kasten)
 * Processing RTI/PTM in Relight (Megan Kasten) (tba)
 
 ### Before Tuesday:
