@@ -50,7 +50,7 @@ We won’t have time to work on this, but if you have an object you need to imag
 ### Before Tuesday:
 For both exercises:
 * Download the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) (right-click and "save link as…") 
-* Also available at the following link [EpiDoc Template] (https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/xml/ex-epidoctemplate.xml) (right-click and select "save page as")
+* Also available at the following link [EpiDoc Template](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/xml/ex-epidoctemplate.xml) (right-click and select "save page as")
 
 (1) Object Description:
 
