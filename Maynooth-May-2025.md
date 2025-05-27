@@ -4,6 +4,8 @@ Trinity College Dublin and Maynooth University
 
 Link to full programme including times and venues: https://ahi.maynoothuniversity.ie/mind-material-middle-ages/wp-content/uploads/2025/03/Programme.pdf
 
+* Programme short link: [tinyurl.com/MUEpiDoc](https://tinyurl.com/MUEpiDoc)
+
 ## Devices to bring on the day:
 1. Laptop (especially for day 1, a tablet won’t be enough)
    1. For 3D, using a mouse will be much better than your trackpad
