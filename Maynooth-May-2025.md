@@ -114,3 +114,12 @@ Required: watch the following instructional videos before the workshop:
 * [Editorial corrections](https://youtu.be/R7ftZCMobkE) ([slides](https://tinyurl.com/siccorr)) (Gabriel Bodard) (13 min)  
 * [Apparatus Criticus](https://youtu.be/A7g9fuJad3c) ([slides](https://docs.google.com/presentation/d/1AKY2aymsVLdn7k7ahEC1IATfU_1CQu9zymCe1v_aw5g/present)) (Gabriel Bodard) (26 min)  
 * [Bibliography](https://youtu.be/XHcyK2aWZCI) ([slides](https://docs.google.com/presentation/d/1Y9is7CNSLa3g8CFxwH2bkNYoy72A91dhddMdGofmV24/present)) (Gabriel Bodard) (16 min)
+
+## Further resources
+
+* [EpiDoc-Markup list](https://www.jiscmail.ac.uk/epidoc-markup)
+* [EpiDoc Tutorials Youtube channel](https://www.youtube.com/@epidoctraining855)
+* [EpiDoc workshops calendar](https://github.com/EpiDoc/Tutorials/wiki/Syllabi)
+* [EpiDoc resources from Institute of Classical Studies](https://ics.sas.ac.uk/ics-digital/epidoc)
+* [EpiDoc at Wikipedia](https://en.wikipedia.org/wiki/EpiDoc) (excellent bibliography)
+* [EpiDoc projects from DigiClass Wiki](https://wiki.digitalclassicist.org/Category:EpiDoc)
