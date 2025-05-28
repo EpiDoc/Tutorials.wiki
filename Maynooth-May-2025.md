@@ -123,3 +123,4 @@ Required: watch the following instructional videos before the workshop:
 * [EpiDoc resources from Institute of Classical Studies](https://ics.sas.ac.uk/ics-digital/epidoc)
 * [EpiDoc at Wikipedia](https://en.wikipedia.org/wiki/EpiDoc) (excellent bibliography)
 * [EpiDoc projects from DigiClass Wiki](https://wiki.digitalclassicist.org/Category:EpiDoc)
+* [London Digital Classicist seminar, June–July 2025](https://blog.stoa.org/archives/4332)
