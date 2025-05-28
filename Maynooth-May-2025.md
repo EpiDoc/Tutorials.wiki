@@ -124,3 +124,5 @@ Required: watch the following instructional videos before the workshop:
 * [EpiDoc at Wikipedia](https://en.wikipedia.org/wiki/EpiDoc) (excellent bibliography)
 * [EpiDoc projects from DigiClass Wiki](https://wiki.digitalclassicist.org/Category:EpiDoc)
 * [London Digital Classicist seminar, June–July 2025](https://blog.stoa.org/archives/4332)
+* [EFES](https://github.com/EpiDoc/EFES/) (publication platform)
+* [iSicily Viewer](https://isicily.github.io/epidoc-viewer/)
