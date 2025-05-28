@@ -89,6 +89,13 @@ Optional: you may also like to watch some of the following videos:
 
 ### Before Wednesday:
 
+* [Donaghmore Stone](https://exist-db.euganeus.arts.gla.ac.uk/exist/apps/ogham/pages/detail.html?doc=I-KID-008)
+* [Logainm gazetteer](https://www.logainm.ie/en/) (e.g. [Donaghmore](https://www.logainm.ie/en/25412))
+* [Geonames](https://www.geonames.org/) (e.g. [Maynooth](https://www.geonames.org/2962668/maynooth.html))
+* [Pleiades gazetteer](https://pleiades.stoa.org/)
+* [Research Organisation Registry](https://ror.org/) (e.g. [NMI](https://ror.org/035t6ww14))
+* [Wikidata](https://www.wikidata.org/) (e.g. [MU](https://www.wikidata.org/wiki/Q2601879))
+
 (1) Place and person tagging:
 
 Required: watch the following instructional videos before the workshop:  
