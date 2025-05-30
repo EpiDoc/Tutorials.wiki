@@ -1,6 +1,9 @@
 # Digital Epigraphy Workshop<br/>3D imaging and EpiDoc encoding
-Trinity College Dublin and Maynooth University
-26-28th May 2025
+Trinity College Dublin and Maynooth University<br/>26-28th May 2025
+
+Tutors: Gabriel Bodard, Megan Kasten, Patricia O’Connor, Nora White
+
+Keynotes: Pádraic Moran, Charlotte Roueché
 
 Link to full programme including times and venues: https://ahi.maynoothuniversity.ie/mind-material-middle-ages/wp-content/uploads/2025/03/Programme.pdf
 
