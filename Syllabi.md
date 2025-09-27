@@ -5,7 +5,7 @@ This page collects the programmes of EpiDoc Workshops and curated syllabi of ind
 
 ### 2026
 
-* [EpiDoc training workshop, Durham University], April 22–24, 2026 (tbc)
+* [EpiDoc training workshop, Durham University](Durham-April-2026), April 22–24, 2026 (tbc)
 * Watch this space for an online EpiDoc training event some time in 2025–26 academic year
 
 ### 2025
