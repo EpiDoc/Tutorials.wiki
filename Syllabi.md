@@ -1,12 +1,17 @@
-This page collects the programmes of EpiDoc Workshops and curated syllabi of individual training programmes, many of which include video tutorials, slideshows, and other training materials (which should be more structured than the [full list of video tutorials](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials) on this site). Events marked [EXTERNAL] may not link to detailed programmes.
+This page collects the programmes of EpiDoc Workshops and curated syllabi of individual training programmes, many of which include video tutorials, slideshows, and other training materials (which should be more structured than the [full list of video tutorials](https://github.com/EpiDoc/Tutorials/wiki/All-tutorials) on this site). Events marked [EXTERNAL] may not link to detailed programmes or online training materials.
+
+### Recurring
+* [EpiDoc office hour](EpiDoc-office-hour), everyone welcome to drop-in with questions or problems
+
+### 2026
+
+* [EpiDoc training workshop, Durham University], April 22–24, 2026 (tbc)
+* Watch this space for an online EpiDoc training event some time in 2025–26 academic year
 
 ### 2025
 
+* [EpiDoc training workshop, University of Glasgow](Glasgow-Dec-2025) December 10–12, 2025 (tbc)
 * Bucharest October 2025 with focus on verse epigraphy (tbc). 
-* Watch this space for an online EpiDoc training event some time in 2025–26 academic year
-* Watch this space for an in-person EpiDoc training event in Durham some time in 2025–26 academic year
-* Watch this space for an in-person EpiDoc training event in Glasgow some time in 2025–26 academic year
-* Watch this space for announcement of an online “EpiDoc office hour” where people are welcome to drop-in with questions or problems.
 * [EpiDoc and Digital Epigraphy Workshop, TCD and Maynooth](Maynooth-May-2025), May 26–28 2025
 
 ### 2024
