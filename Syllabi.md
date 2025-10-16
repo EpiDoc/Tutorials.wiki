@@ -10,7 +10,7 @@ This page collects the programmes of EpiDoc Workshops and curated syllabi of ind
 
 ### 2025
 
-* [EpiDoc training workshop, University of Glasgow](Glasgow-Dec-2025) December 10–12, 2025 (tbc)
+* [EpiDoc training workshop, University of Glasgow](Glasgow-Dec-2025) December 9–11, 2025 (tbc)
 * Bucharest October 2025 with focus on verse epigraphy (tbc). 
 * [EpiDoc and Digital Epigraphy Workshop, TCD and Maynooth](Maynooth-May-2025), May 26–28 2025
 
