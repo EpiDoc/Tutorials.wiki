@@ -1,3 +1,5 @@
+# Editing EpiDoc Workshop and MAPPOLA Training, University of Bucharest and online
+
 **University of Bucharest**  
 **Department of Ancient History, Archaeology and History of Art (Faculty of History)**  
 **30 – 31 October and 6 November 2025**
