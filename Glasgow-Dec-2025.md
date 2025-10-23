@@ -2,13 +2,13 @@
 
 EpiDoc is the de facto standard for the encoding of ancient epigraphic (including ogham) and papyrological editions in TEI XML for online publication and interchange ([epidoc.stoa.org](https://epidoc.stoa.org/)). In this two-day, hands-on training workshop at the University of Glasgow (9–10 December), we will introduce the encoding of ancient and medieval texts in XML, and sources of information and support on EpiDoc. No technical knowledge is required, but participants are expected to be broadly familiar with the transcription conventions for inscriptions or papyri (e.g. the Leiden Conventions), and either Greek, Latin, Irish/Gaelic or the ancient language of their epigraphic or papyrological tradition.
 
-The workshop will involve asynchronous training materials and exercises that you should watch in advance, and hybrid attendance can be facilitated. Participants may also be interested in continuing the EpiDoc discussions on the following day (11 Dec) with an optional morning session, followed by a discussion and showcase that afternoon of two recent EpiDoc projects hosted by the University of Glasgow’s Textual Editing Lab (details [here](https://www.gla.ac.uk/colleges/arts/research/artslab/ourlabs/textualediting/#editinginscriptionswithepidoc-thursday11thdecember2025)).
+The workshop will involve asynchronous training materials and exercises that you should watch in advance, and hybrid attendance can be facilitated. Participants may also be interested in continuing the EpiDoc discussions on the following day (11 Dec) with an optional morning session, followed by a discussion and showcase that afternoon of two recent EpiDoc projects hosted by the University of Glasgow’s Textual Editing Lab ([details here](https://www.gla.ac.uk/colleges/arts/research/artslab/ourlabs/textualediting/#editinginscriptionswithepidoc-thursday11thdecember2025)).
 
 ## Resources to look at in advance
 ### Downloads
 1. Oxygen XML Editor ([download](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html)) ([30-day free trial](https://www.oxygenxml.com/xml_editor/register.html?p=editor))
-   1. If you prefer, you may instead use an open source XML editor such as[ Visual Studio Code](https://code.visualstudio.com/download), with the extensions XML (XML Language Support by Red Hat), tei-publisher-vscode (Visual Studio Code extension to support TEI editing) and Scholarly XML (XML validator (RELAX NG and Schematron)) installed. You may need to restart your computer after installing plugins.
-1. For the EpiDoc exercises: download the[ EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) (right-click on the link and "save link as…")
+   1. If you prefer, you may instead use an open source XML editor such as[ Visual Studio Code](https://code.visualstudio.com/download), with the extensions **XML (XML Language Support by Red Hat)**, **tei-publisher-vscode (Visual Studio Code extension to support TEI editing)** and **Scholarly XML (XML validator (RELAX NG and Schematron)**) installed. You may need to restart your computer after installing plugins.
+1. For the EpiDoc exercises: download the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) (right-click on the link and "save link as…")
 
 ## Tutorials
 
