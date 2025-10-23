@@ -1,4 +1,4 @@
-Starting in September 2025, the EpiDoc community hosts a monthly online drop-in session (one hour per month). During these sessions, experienced EpiDoc users or developers will be available to answer EpiDoc-related questions and provide mentorship for your digital projects. Please feel free to come with questions, encoding difficulties, inscriptions or other ancient texts to share, or just to listen in on the conversation.
+The EpiDoc community hosts a monthly online drop-in session or "office hour". During these open sessions, experienced EpiDoc users or developers will be available to answer EpiDoc-related questions and provide mentorship for your digital projects. If you want to know more about EpiDoc, have specific questions, need technical help, are thinking about a project or just want to hear what other people are up to, please feel free to come with your questions, encoding difficulties, inscriptions or other ancient texts to share, or just to listen in on the conversation.
 
 The next sessions will take place on (booking links coming soon):
 
