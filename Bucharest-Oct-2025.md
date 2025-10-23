@@ -37,9 +37,9 @@ Dr. Marta Fogagnolo, Università di Bologna ([marta.fogagnolo2@unibo.it](mailto:
 
 For those unable to participate in the in-person session on November 1st, an online option is offered to finish the training on November 6, 16:00–19:30 EET.  
 
-**6 November, 16:00–19:30 EET (online)**  
-16:00–17:00: Encoding EpiDoc in the [MAPPOLA database](https://db.mappola.eu/)  
-17:00–19:00: Practice ([MAPPOLA database](https://db.mappola.eu/) or Oxygen)  
-19:00–19:30: Wrap up, feedback  
+**6 November, 17:00–20:30 EET (online)**  
+17:00–18:00: Encoding EpiDoc in the [MAPPOLA database](https://db.mappola.eu/)  
+18:00–20:00: Practice ([MAPPOLA database](https://db.mappola.eu/) or Oxygen)  
+20:00–20:30: Wrap up, feedback  
 
-Registration is necessary by sending an email to Chiara Cenati (chiara.cenati@univie.ac.at) or Marta Fogagnolo (marta.fogagnolo2@unibo.it) by October 27 2025.
+**Registration is cumpolsory**. If you are interested in participating in the training, please register by sending an email to [chiara.cenati@univie.ac.at](mailto:chiara.cenati@univie.ac.at) and/or [marta.fogagnolo2@unibo.it](mailto:marta.fogagnolo2@unibo.it) by **Monday, 27 October 2025**.
