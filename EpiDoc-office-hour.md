@@ -2,10 +2,10 @@ EpiDoc ([epidoc.stoa.org](https://epidoc.stoa.org/)) is the de facto standard f
 
 The EpiDoc community hosts a monthly online drop-in session or "office hour". During these open sessions, experienced EpiDoc users or developers will be available to answer EpiDoc-related questions and provide mentorship for your digital projects. If you want to know more about EpiDoc, have specific questions, need technical help, are thinking about a project or just want to hear what other people are up to, please feel free to come with your questions, encoding difficulties, inscriptions or other ancient texts to share, or just to listen in on the conversation.
 
-The next sessions will take place on (booking links coming soon):
+The next sessions will take place on:
 
-1. Wednesday, November 19: 16:00 GMT = 17:00 CET = 18:00 EET = 11:00 EST
-1. Wednesday, December 10: 16:00 GMT = 17:00 CET = 18:00 EET = 11:00 EST
+1. Wednesday, November 19: 16:00 GMT = 17:00 CET = 18:00 EET = 11:00 EST ([register Nov](https://ics.sas.ac.uk/news-events/events/epidoc-office-hour))
+1. Wednesday, December 10: 16:00 GMT = 17:00 CET = 18:00 EET = 11:00 EST ([register Dec](https://ics.sas.ac.uk/news-events/events/epidoc-office-hour-0))
 
 If you have any questions, please feel free to contact:
 
