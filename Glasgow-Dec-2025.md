@@ -55,11 +55,12 @@ Watch the following instructional videos (as needed) before the workshop. In som
 * [Certainty and precision](https://youtu.be/XEXMlNGxx9M) ([slides](https://docs.google.com/presentation/d/1RUct4ecZd5aUPusHM6HKB-x9akZSJlZs0zG8-BWPS0c/present)) (Gabriel Bodard) (17 min)
 
 ## Further resources
+* [EFES](https://github.com/EpiDoc/EFES/) (publication platform)
+* [iSicily Viewer](https://isicily.github.io/epidoc-viewer/)
+* [Oxygen Stylesheets Project](https://github.com/EpiDoc/Training-materials) (see “[Running EpiDoc Stylesheets](https://github.com/EpiDoc/Training-materials/raw/master/Quickrefs/Running_Epidoc_Stylesheets.pdf)” for instructions)
 * [EpiDoc-Markup list](https://www.jiscmail.ac.uk/epidoc-markup)
 * [EpiDoc Tutorials Youtube channel](https://www.youtube.com/@epidoctraining855)
 * [EpiDoc workshops calendar](https://github.com/EpiDoc/Tutorials/wiki/Syllabi)
 * [EpiDoc resources from Institute of Classical Studies](https://ics.sas.ac.uk/ics-digital/epidoc)
 * [EpiDoc at Wikipedia](https://en.wikipedia.org/wiki/EpiDoc) (excellent bibliography)
 * [EpiDoc projects from Digital Classicist Wiki](https://wiki.digitalclassicist.org/Category:EpiDoc)
-* [EFES](https://github.com/EpiDoc/EFES/) (publication platform)
-* [iSicily Viewer](https://isicily.github.io/epidoc-viewer/)
