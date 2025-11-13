@@ -1,5 +1,7 @@
 # Digitizing ancient and medieval texts: an introduction to EpiDoc
 
+* Registration required. PG students sign up via [EventBrite](https://www.eventbrite.co.uk/e/1865397848179?aff=oddtdtcreator). Staff and researchers, email email: [alex.antoniou@glasgow.ac.uk](mailto:alex.antoniou@glasgow.ac.uk). Deadline for registration Friday 28th November.
+
 EpiDoc is the de facto standard for the encoding of ancient epigraphic (including Ogham) and papyrological editions in TEI XML for online publication and interchange ([epidoc.stoa.org](https://epidoc.stoa.org/)). In this two-day, hands-on training workshop at the University of Glasgow (9–10 December), we will introduce the encoding of ancient and medieval texts in XML, and sources of information and support on EpiDoc. No technical knowledge is required, but participants are expected to be broadly familiar with the transcription conventions for inscriptions or papyri (e.g. the Leiden Conventions), and either Greek, Latin, Irish/Gaelic or the ancient language of their epigraphic or papyrological tradition.
 
 The workshop will involve asynchronous training materials and exercises that you should watch in advance, and hybrid attendance can be facilitated. Participants may also be interested in continuing the EpiDoc discussions on the following day (11 Dec) with an optional morning session, followed by a discussion and showcase that afternoon of two recent EpiDoc projects hosted by the University of Glasgow’s Textual Editing Lab ([details here](https://www.gla.ac.uk/colleges/arts/research/artslab/ourlabs/textualediting/#editinginscriptionswithepidoc-thursday11thdecember2025)).
@@ -9,6 +11,36 @@ The workshop will involve asynchronous training materials and exercises that you
 1. Oxygen XML Editor ([download](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html)) ([30-day free trial](https://www.oxygenxml.com/xml_editor/register.html?p=editor))
    1. If you prefer, you may instead use an open source XML editor such as[ Visual Studio Code](https://code.visualstudio.com/download), with the extensions **XML (XML Language Support by Red Hat)**, **tei-publisher-vscode (Visual Studio Code extension to support TEI editing)** and **Scholarly XML (XML validator RELAX NG and Schematron**) installed. You may need to restart your computer after installing plugins.
 1. For the EpiDoc exercises: download the [EpiDoc Template](https://epidoc.stoa.org/gl/latest/ex-epidoctemplate.xml?format=raw) (right-click on the link and "save link as…")
+
+## Programme
+
+### Tuesday Dec 9
+* 11:00 Welcome and introductions
+   * Gentle Introduction to EpiDoc projects
+   * Encode some inscriptions together
+* 13.00–14.00 Lunch (provided for PG students)
+* 14:00 Text transcription
+   * Practice and discussion (hybrid)
+* 15.30–16.00 Coffee 
+* 16:00–17:00 Independent practice
+
+### Wednesday Dec 10
+* 10:00 Questions and discussion
+* 10:30 Discussion of tools, LOD, vocabs, search, interoperability
+* 11:30 Object Description
+   * Practice and discussion (hybrid)
+* 13.00–14.00: Lunch (provided for PG students)
+* 14:00 Places and people; Editorial correction and apparatus
+   * Practice and discussion (hybrid)
+* 15.30–16.00: Coffee 
+* 16:00 EpiDoc “[Office Hour](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-office-hour)” (hybrid) ([separate signup](https://ics.sas.ac.uk/news-events/events/epidoc-office-hour-0))
+
+### Thursday Dec 11 (Optional)
+* 10:30–12:30 EpiDoc discussion and practice
+* 12:30–14:00 Lunch break
+* 14:00–16:00 Textual Editing Lab seminar: Editing Inscriptions with EpiDoc: Case Studies from Glasgow
+   * All welcome. [Registration required](https://www.eventbrite.com/e/editing-inscriptions-with-epidoc-case-studies-from-glasgow-tickets-1923515068349?aff=oddtdtcreator).
+   * Venue: Boyd Orr Building, Room 709A
 
 ## Tutorials
 
