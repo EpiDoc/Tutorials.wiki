@@ -1,6 +1,6 @@
 # Digitizing ancient and medieval texts: an introduction to EpiDoc
 
-* Registration required. PG students sign up via [EventBrite](https://www.eventbrite.co.uk/e/1865397848179?aff=oddtdtcreator). Staff and researchers, email [alex.antoniou@glasgow.ac.uk](mailto:alex.antoniou@glasgow.ac.uk). Deadline for registration Friday 28th November.
+* Advance booking required. PG students sign up via [EventBrite](https://www.eventbrite.co.uk/e/1865397848179?aff=oddtdtcreator). Staff and researchers, email [alex.antoniou@glasgow.ac.uk](mailto:alex.antoniou@glasgow.ac.uk). Deadline for registration Friday 28th November.
 
 EpiDoc is the de facto standard for the encoding of ancient epigraphic (including Ogham) and papyrological editions in TEI XML for online publication and interchange ([epidoc.stoa.org](https://epidoc.stoa.org/)). In this two-day, hands-on training workshop at the University of Glasgow (9–10 December), we will introduce the encoding of ancient and medieval texts in XML, and sources of information and support on EpiDoc. No technical knowledge is required, but participants are expected to be broadly familiar with the transcription conventions for inscriptions or papyri (e.g. the Leiden Conventions), and either Greek, Latin, Irish/Gaelic or the ancient language of their epigraphic or papyrological tradition.
 
