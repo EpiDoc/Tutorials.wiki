@@ -60,6 +60,6 @@ Watch the following instructional videos (as needed) before the workshop. In som
 * [EpiDoc workshops calendar](https://github.com/EpiDoc/Tutorials/wiki/Syllabi)
 * [EpiDoc resources from Institute of Classical Studies](https://ics.sas.ac.uk/ics-digital/epidoc)
 * [EpiDoc at Wikipedia](https://en.wikipedia.org/wiki/EpiDoc) (excellent bibliography)
-* [EpiDoc projects from DigiClass Wiki](https://wiki.digitalclassicist.org/Category:EpiDoc)
+* [EpiDoc projects from Digital Classicist Wiki](https://wiki.digitalclassicist.org/Category:EpiDoc)
 * [EFES](https://github.com/EpiDoc/EFES/) (publication platform)
 * [iSicily Viewer](https://isicily.github.io/epidoc-viewer/)
