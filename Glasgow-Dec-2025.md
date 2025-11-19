@@ -18,10 +18,9 @@ The workshop will involve asynchronous training materials and exercises that you
 * 11:00 Welcome and introductions
    * Gentle Introduction to EpiDoc projects
    * Encode some inscriptions together
-* 13.00–14.00 Lunch (provided for PG students)
-* 14:00 Text transcription
+* 13.00–14.30 Lunch (provided for PG students)
+* 14:30 Text transcription
    * Practice and discussion (hybrid)
-* 15.30–16.00 Coffee 
 * 16:00–17:00 Independent practice
 
 ### Wednesday Dec 10
