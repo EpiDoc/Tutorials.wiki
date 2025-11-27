@@ -14,7 +14,7 @@ The workshop will involve asynchronous training materials and exercises that you
 
 ## Programme
 
-### Tuesday Dec 9
+### Tuesday 9th Dec (James McCune Smith Building, Room 430)
 * 11:00 Welcome and introductions
    * Gentle Introduction to EpiDoc projects
    * Encode some inscriptions together
@@ -23,7 +23,7 @@ The workshop will involve asynchronous training materials and exercises that you
    * Practice and discussion (hybrid)
 * 16:00–17:00 Independent practice
 
-### Wednesday Dec 10
+### Wednesday 10th Dec (Clarice Pears Building, Room 103A/B)
 * 10:00 Questions and discussion
 * 10:30 Discussion of tools, LOD, vocabs, search, interoperability
 * 11:30 Object Description
@@ -34,7 +34,7 @@ The workshop will involve asynchronous training materials and exercises that you
 * 15.30–16.00: Coffee 
 * 16:00 EpiDoc “[Office Hour](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-office-hour)” (hybrid) ([separate signup](https://ics.sas.ac.uk/news-events/events/epidoc-office-hour-0))
 
-### Thursday Dec 11 (Optional)
+### Thursday 11th Dec (Optional)
 * 10:30–12:30 EpiDoc discussion and practice
 * 12:30–14:00 Lunch break
 * 14:00–16:00 Textual Editing Lab seminar: Editing Inscriptions with EpiDoc: Case Studies from Glasgow
