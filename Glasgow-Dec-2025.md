@@ -18,7 +18,7 @@ The workshop will involve asynchronous training materials and exercises that you
 * 11:00 Welcome and introductions
    * Gentle Introduction to EpiDoc projects
    * Encode some inscriptions together
-* 13.00–14.30 Lunch (provided for PG students)
+* 13:00–14:30 Lunch (provided for PG students)
 * 14:30 Text transcription
    * Practice and discussion (hybrid)
 * 16:00–17:00 Independent practice
@@ -28,10 +28,10 @@ The workshop will involve asynchronous training materials and exercises that you
 * 10:30 Discussion of tools, LOD, vocabs, search, interoperability
 * 11:30–12:30 Object Description
    * Practice and discussion (hybrid)
-* 13.00–14.00: Lunch (provided for PG students)
+* 13:00–14:00: Lunch (provided for PG students)
 * 14:00 Places and people; Editorial correction and apparatus
    * Practice and discussion (hybrid)
-* 15.30–16.00: Coffee 
+* 15:30–16:00: Coffee 
 * 16:00 EpiDoc “[Office Hour](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-office-hour)” (hybrid: [signup for online participants](https://ics.sas.ac.uk/news-events/events/epidoc-office-hour-0))
 
 ### Thursday 11th Dec (Optional)
