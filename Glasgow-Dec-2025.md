@@ -26,7 +26,7 @@ The workshop will involve asynchronous training materials and exercises that you
 ### Wednesday 10th Dec (Clarice Pears Building, Room 103A/B)
 * 10:00 Questions and discussion
 * 10:30 Discussion of tools, LOD, vocabs, search, interoperability
-* 11:30 Object Description
+* 11:30–12:30 Object Description
    * Practice and discussion (hybrid)
 * 13.00–14.00: Lunch (provided for PG students)
 * 14:00 Places and people; Editorial correction and apparatus
