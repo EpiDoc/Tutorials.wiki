@@ -32,7 +32,7 @@ The workshop will involve asynchronous training materials and exercises that you
 * 14:00 Places and people; Editorial correction and apparatus
    * Practice and discussion (hybrid)
 * 15.30–16.00: Coffee 
-* 16:00 EpiDoc “[Office Hour](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-office-hour)” (hybrid) ([separate signup](https://ics.sas.ac.uk/news-events/events/epidoc-office-hour-0))
+* 16:00 EpiDoc “[Office Hour](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-office-hour)” (hybrid: [signup for online participants](https://ics.sas.ac.uk/news-events/events/epidoc-office-hour-0))
 
 ### Thursday 11th Dec (Optional)
 * 10:30–12:30 EpiDoc discussion and practice
