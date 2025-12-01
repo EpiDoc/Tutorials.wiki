@@ -35,7 +35,7 @@ The workshop will involve asynchronous training materials and exercises that you
 * 16:00 EpiDoc “[Office Hour](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-office-hour)” (hybrid: [signup for online participants](https://ics.sas.ac.uk/news-events/events/epidoc-office-hour-0))
 
 ### Thursday 11th Dec (Optional)
-* 10:30–12:30 EpiDoc discussion and practice
+* 10:30–12:30 EpiDoc discussion and practice (Clarice Pears Building, Room 102)
 * 12:30–14:00 Lunch break
 * 14:00–16:00 Textual Editing Lab seminar: Editing Inscriptions with EpiDoc: Case Studies from Glasgow
    * All welcome. [Registration required](https://www.eventbrite.com/e/editing-inscriptions-with-epidoc-case-studies-from-glasgow-tickets-1923515068349?aff=oddtdtcreator).
