@@ -26,7 +26,7 @@ The workshop will involve asynchronous training materials and exercises that you
 
 ### Wednesday 10th Dec (Clarice Pears Building, Room 103A/B)
 * 10:00 Questions and discussion
-* 10:30 Discussion of interoperability
+* 10:30 Discussion of Linked Open Data, interoperability, and controlled vocabularies ([FAIR Epigraphy](https://ontology.inscriptiones.org/) [EAGLE](https://www.eagle-network.eu/resources/vocabularies/))
 * 11:00–12:30 Object Description
    * Practice and discussion (hybrid)
 * 13:00–14:00: Lunch (provided for PG students)
