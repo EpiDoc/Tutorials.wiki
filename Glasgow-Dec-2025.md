@@ -15,7 +15,7 @@ The workshop will involve asynchronous training materials and exercises that you
 ### Tuesday 9th Dec (James McCune Smith Building, Room 430)
 * 11:00 Welcome and introductions
    * Gentle Introduction to EpiDoc projects
-   * Encode some inscriptions together
+   * Encode some inscriptions together (see [Epigraphic Database Heidelberg](https://edh-www.adw.uni-heidelberg.de/) for inscriptions)
    * **[EpiDoc Guidelines](https://epidoc.stoa.org/gl/latest/)**
 * 13:00–14:30 Lunch (provided for PG students)
 * 14:30 Text transcription
