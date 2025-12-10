@@ -26,7 +26,7 @@ The workshop will involve asynchronous training materials and exercises that you
 
 ### Wednesday 10th Dec (Clarice Pears Building, Room 103A/B)
 * 10:00 Questions and discussion
-* 10:30 Discussion of Linked Open Data, interoperability, and controlled vocabularies ([FAIR Epigraphy](https://ontology.inscriptiones.org/), [EAGLE](https://www.eagle-network.eu/resources/vocabularies/), [EpiVoc](https://thesaurus.mom.fr/?idt=th61), [WikiProject Epigraphy](https://www.wikidata.org/wiki/Wikidata:WikiProject_Epigraphy), [Logainm](https://www.logainm.ie/en/), [Pleiades](https://pleiades.stoa.org/), [World Historical Gazetteer](https://whgazetteer.org/))
+* 10:30 Discussion of Linked Open Data, interoperability, and controlled vocabularies ([FAIR Epigraphy](https://ontology.inscriptiones.org/), [EAGLE](https://www.eagle-network.eu/resources/vocabularies/), [EpiVoc](https://thesaurus.mom.fr/?idt=th61), [WikiProject Epigraphy](https://www.wikidata.org/wiki/Wikidata:WikiProject_Epigraphy), [Logainm](https://www.logainm.ie/en/), [Pleiades](https://pleiades.stoa.org/), [Geonames](https://www.geonames.org/), [World Historical Gazetteer](https://whgazetteer.org/))
 * 11:00–12:30 Object Description
    * Practice and discussion (hybrid)
 * 13:00–14:00: Lunch (provided for PG students)
