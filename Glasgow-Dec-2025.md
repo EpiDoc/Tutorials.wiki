@@ -9,7 +9,7 @@ The workshop will involve asynchronous training materials and exercises that you
 ## Resources to look at in advance
 ### Downloads
 1. Oxygen XML Editor ([download](https://www.oxygenxml.com/xml_editor/download_oxygenxml_editor.html)) ([30-day free trial](https://www.oxygenxml.com/xml_editor/register.html?p=editor))
-   1. If you prefer, you may instead use an open source XML editor such as[ Visual Studio Code](https://code.visualstudio.com/download), with the extensions **XML (XML Language Support by Red Hat)**, **tei-publisher-vscode (Visual Studio Code extension to support TEI editing)** and **Scholarly XML (XML validator RELAX NG and Schematron**) installed. You may need to restart your computer after installing plugins.
+   1. If you prefer, you may instead use an open source XML editor such as[ Visual Studio Code](https://code.visualstudio.com/download), with the extensions **XML (XML Language Support by Red Hat)**, **tei-publisher-vscode (Visual Studio Code extension to support TEI editing)** and **[Scholarly XML](https://marketplace.visualstudio.com/items?itemName=raffazizzi.sxml) (XML validator RELAX NG and Schematron**) installed. You may need to restart your computer after installing plugins.
 1. For the EpiDoc exercises: download the [EpiDoc Template](https://raw.githubusercontent.com/EpiDoc/Source/main/guidelines/xml/ex-epidoctemplate.xml) (right-click on the link and "save link as…")
 
 ## Programme
