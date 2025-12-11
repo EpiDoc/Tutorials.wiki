@@ -1,4 +1,6 @@
-# Digitizing ancient and medieval texts: an introduction to EpiDoc
+# Digitising ancient and medieval texts: an introduction to EpiDoc
+
+Taught by Alex Antoniou, Gabriel Bodard, Patricia O'Connor, Nora White.
 
 EpiDoc is the de facto standard for the encoding of ancient epigraphic (including Ogham) and papyrological editions in TEI XML for online publication and interchange ([epidoc.stoa.org](https://epidoc.stoa.org/)). In this two-day, hands-on training workshop at the University of Glasgow (9–10 December), we will introduce the encoding of ancient and medieval texts in XML, and sources of information and support on EpiDoc. No technical knowledge is required, but participants are expected to be broadly familiar with the transcription conventions for inscriptions or papyri (e.g. the Leiden Conventions), and either Greek, Latin, Irish/Gaelic or the ancient language of their epigraphic or papyrological tradition.
 
