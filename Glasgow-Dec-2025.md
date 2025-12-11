@@ -46,7 +46,7 @@ The workshop will involve asynchronous training materials and exercises that you
 * 12:30–14:00 Lunch break
 * 14:00–16:00 Textual Editing Lab seminar: Editing Inscriptions with EpiDoc: Case Studies from Glasgow
    * All welcome. [Registration required](https://www.eventbrite.com/e/editing-inscriptions-with-epidoc-case-studies-from-glasgow-tickets-1923515068349?aff=oddtdtcreator).
-   * Venue: Boyd Orr Building, Room 709A
+   * Venue: Boyd Orr Building, **Room 709B**
 
 ## Tutorials
 
