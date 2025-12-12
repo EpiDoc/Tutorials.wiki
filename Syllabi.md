@@ -5,14 +5,14 @@ This page collects the programmes of EpiDoc Workshops and curated syllabi of ind
 
 ### 2026
 
-* [EpiDoc training workshop, Durham University](Durham-April-2026), April 22–24, 2026 (tbc)
+* [EpiDoc training workshop, Durham University](Durham-April-2026), 22nd–24th April, 2026 (tbc)
 * Watch this space for an online EpiDoc training event some time in 2025–26 academic year
 
 ### 2025
 
-* [EpiDoc training workshop, University of Glasgow](Glasgow-Dec-2025) December 9–11, 2025 (tbc)
-* [EpiDoc Workshop and MAPPOLA Training, University of Bucharest and online](Bucharest-Oct-2025) October 30–November 1 and November 6 2025
-* [EpiDoc and Digital Epigraphy Workshop, TCD and Maynooth](Maynooth-May-2025), May 26–28 2025
+* [EpiDoc training workshop, University of Glasgow](Glasgow-Dec-2025), 9th–11th December, 2025
+* [EpiDoc Workshop and MAPPOLA Training, University of Bucharest and online](Bucharest-Oct-2025) October 30–November 1 and November 6, 2025
+* [EpiDoc and Digital Epigraphy Workshop, TCD and Maynooth](Maynooth-May-2025), 26th–28th May, 2025
 
 ### 2024
 
