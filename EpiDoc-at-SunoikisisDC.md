@@ -1,5 +1,9 @@
 While we are populating the full EpiDoc syllabus, you may find some of these introductions to text encoding and EpiDoc (from the [Sunoikisis Digital Classics](https://github.com/SunoikisisDC) programmes over the last few years) a useful start.
 
+* Epigraphic Object Encoding (Bodard/Maniero-Azzolini/Yordanova), March 2026: [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2025-2026/wiki/7-EpiDoc)
+* Digital editions of inscriptions and papyri (Bodard/Fogagnolo), February 2025: [Youtube Video](https://youtu.be/5GZq1Od7_3U); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2024-2025/wiki/4-EpiDoc)
+* Material context of text-bearing objects (Elagina/Filosa), May 2024: [Youtube video](https://www.youtube.com/watch?v=FsWu5qCBLXw); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/6.-Material-Context)
+* Digital encoding of epigraphic text and object (Bodard/Filosa/White), January 2024: [Youtube video](https://youtu.be/Y_JHU3eU1As); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2023-2024/wiki/1.-EpiDoc)
 * Object description and process in EpiDoc (Bodard/Filosa), January 2023: [YouTube video](https://youtu.be/o55W_PHlkyI); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2022-2023/wiki/Ch-1-EpiDoc)
 * Text Encoding I: EpiDoc (Bodard/Yordanova), October 2021: [YouTube video](https://youtu.be/_yocloUZGfw); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Encoding-I-EpiDoc)
 * Text Encoding II: Objects (Bodard/DiGiulio), October 2021: [YouTube video](https://youtu.be/Rr4DrbmQnB8); [Session outline](https://github.com/SunoikisisDC/SunoikisisDC-2021-2022/wiki/Text-Encoding-II-Objects)
