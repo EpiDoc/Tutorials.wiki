@@ -4,12 +4,12 @@ The EpiDoc community hosts a monthly online drop-in session or â€œoffice hour.â€
 
 The next sessions will take place on:
 
-1. Monday, 19th January 2026: 17:00 GMT = 18:00 CET = 19:00 EET = 12:00 EST ([Registration link](https://ics.sas.ac.uk/news-events/events/epidoc-office-hour-1))
-1. February 2026, tba.
+1. Friday, 20th March 2026: 16:00 GMT = 17:00 CET = 18:00 EET = 11:00 EST (Registration TBA)
+1. Monday, 20th April 2026: 17:00 GMT = 18:00 CET = 19:00 EET = 12:00 EST (Registration TBA)
 
 If you have any questions, please feel free to contact:
 
-* Elina Boeva ([elinaboevata@gmail.com](mailto:elinaboevata@gmail.com))
-* Chiara Cenati ([chiara.cenati@univie.ac.at](mailto:chiara.cenati@univie.ac.at))
+* Gabriel Bodard (gabriel.bodard@sas.ac.uk)
+* Chiara Cenati (chiara.cenati@univie.ac.at)
 
 For EpiDoc related questions which you would like to discuss with a larger group, we encourage you to address the [EpiDoc-Markup list](https://www.jiscmail.ac.uk/EPIDOC-MARKUP).
