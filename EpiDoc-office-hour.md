@@ -4,8 +4,8 @@ The EpiDoc community hosts a monthly online drop-in session or â€œoffice hour.â€
 
 The next sessions will take place on:
 
-1. Friday, 20th March 2026: 16:00 GMT = 17:00 CET = 18:00 EET = 11:00 EST (Registration TBA)
-1. Monday, 20th April 2026: 17:00 GMT = 18:00 CET = 19:00 EET = 12:00 EST (Registration TBA)
+1. Friday, 20th March 2026: 17:00 GMT = 18:00 CET = 19:00 EET = 12:00 EST (Registration TBA)
+1. Monday, 20th April 2026: 18:00 GMT = 19:00 CET = 20:00 EET = 13:00 EST (Registration TBA)
 
 If you have any questions, please feel free to contact:
 
