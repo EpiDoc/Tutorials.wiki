@@ -24,7 +24,7 @@ You may still find some of these older introductions to text encoding and EpiDoc
 * [EpiDoc training materials](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Training_Materials) from Digital Classicist
 * A list of [past workshops](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Past_Events) up to 2021 with links to programs and syllabi is also available on Digital Classicist.
 
-### EpiDoc pedagogical resources and marking criteria/rubric
+### EpiDoc pedagogical resources and marking rubrics
 
 * [ENCODE grading criteria](Encode-grading-criteria) (tba)
 * [Köln Digital Byzantine Studies grading criterial](Koln-grading-criteria) (tba)
