@@ -24,6 +24,12 @@ You may still find some of these older introductions to text encoding and EpiDoc
 * [EpiDoc training materials](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Training_Materials) from Digital Classicist
 * A list of [past workshops](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Past_Events) up to 2021 with links to programs and syllabi is also available on Digital Classicist.
 
+### EpiDoc pedagogical resources and marking criteria/rubric
+
+* [ENCODE grading criteria](Encode-grading-criteria) (tba)
+* [Köln Digital Byzantine Studies grading criterial](Koln-grading-criteria) (tba)
+* [SunoikisisDC grading criteria](Sunoikisis-grading-criteria)
+
 ### Other XML Training
 
 Those new to EpiDoc might also find general training in XML and/or TEI useful. A good general introduction to XML at [W3 Schools](http://www.w3schools.com/xml/xml_whatis.asp) might be a useful start, and the [Wikipedia entry for XML](http://en.wikipedia.org/wiki/XML) includes an introduction to [processing interfaces](http://en.wikipedia.org/wiki/XML#Programming_interfaces) and practices.
