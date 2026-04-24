@@ -16,9 +16,11 @@ An unsorted list, this page will contain links to all EpiDoc training tutorials 
 
 ### EpiDoc tutorials at other sites
 
+* [EpiDoc at Sunoikisis Digital Classics](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-at-SunoikisisDC)
+* [ENCODE Project: Digital tools for the research and study of ancient writing cultures](https://teach.dariah.eu/course/view.php?id=80) on the #DariahTeach platform
+
 You may still find some of these older introductions to text encoding and EpiDoc useful.
 
-* [EpiDoc at Sunoikisis Digital Classics](https://github.com/EpiDoc/Tutorials/wiki/EpiDoc-at-SunoikisisDC)
 * [EpiDoc training materials](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Training_Materials) from Digital Classicist
 * A list of [past workshops](https://wiki.digitalclassicist.org/EpiDoc_Workshops#Past_Events) up to 2021 with links to programs and syllabi is also available on Digital Classicist.
 
