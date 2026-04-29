@@ -1,5 +1,3 @@
-# ENCODE grading criteria
-
 The [**ENCODE Guidelines**](https://encode-guidelines.github.io/guidelines/competences/) offer an introduction on competences to be assessed in our field (digital study of ancient written artefacts). 
 The relevant list of these competences is inspired by two European frameworks:  
 
