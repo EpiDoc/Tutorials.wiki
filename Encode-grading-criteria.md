@@ -7,7 +7,7 @@ The relevant list of these competences is inspired by two European frameworks:
 
 [**DigComp**](https://publications.jrc.ec.europa.eu/repository/handle/JRC128415) The Digital Competence Framework for Citizens 2.2 version (URI: https://publications.jrc.ec.europa.eu/repository/handle/JRC128415, DOI: 10.2760/115376 (online: https://dx.doi.org/10.2760/115376), DOI: 10.2760/490274 (print: https://dx.doi.org/10.2760/490274). Now [**DigComp 3.0**](https://publications.jrc.ec.europa.eu/repository/handle/JRC144121) DOI: 10.2760/0001149 (online: https://dx.doi.org/10.2760/0001149), DOI: 10.2760/7379058 (print: https://dx.doi.org/10.2760/7379058).
 
-The [**Digital Laboratory for Classical Sources**](https://www.unibo.it/en/study/course-units-transferable-skills-moocs/course-unit-catalogue/course-unit/2025/502688)– included in the Master's programmes in History and Oriental Studies, and Philology, Literature and Classical Tradition at the Alma Mater Studiorum University of Bologna – takes into account the following lists of learning outcomes and competences to be acquired at the end of the course.
+The [**Digital Laboratory for Classical Sources**](https://www.unibo.it/en/study/course-units-transferable-skills-moocs/course-unit-catalogue/course-unit/2025/502688) – included in the Master's programmes in History and Oriental Studies, and Philology, Literature and Classical Tradition at the Alma Mater Studiorum University of Bologna – takes into account the following lists of learning outcomes and competences to be acquired at the end of the course.
 
 ## **LEARNING OUTCOMES**
 
