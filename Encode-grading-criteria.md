@@ -82,7 +82,7 @@ Approach problems from different points of view.
 * Can utilise the information obtained using different method(s) from related sciences and present a coherent and relevant analysis to specialist and non-specialist audiences.
 * Participate effectively in an interdisciplinary group helping to coordinate and deploy knowledge and insights from different fields. 
 
-### *DIM. 5 COMMUNICATION
+### DIM. 5 COMMUNICATION
 * Understand the dialogic nature of the humanities within scientific and public debate: approach issues with critical awareness; think in scientific terms; pose problems.
 * Linguistic abilities: demonstrate a reading knowledge of Greek and Latin or other ancient languages and specificities of use of the language in documents of different nature.
 * Are able to read editions and commentaries in a second or more modern language(s).
