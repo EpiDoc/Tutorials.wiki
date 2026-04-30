@@ -21,4 +21,4 @@ A single mark will be given for this assessment based on a combination of these 
 ### Past assessments for comparison
 
 * [Review of the Papyrological Editor of Papyri.info by Despina Borcea](https://blog.stoa.org/archives/4163) (2022)
-* tba
+* [Feasibility study for an EFES publication of inscriptions by Sarah Williams](https://blog.stoa.org/archives/4377) (2025)
