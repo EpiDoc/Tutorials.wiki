@@ -28,7 +28,7 @@ You may still find some of these older introductions to text encoding and EpiDoc
 
 * [ENCODE grading criteria](Encode-grading-criteria)
 * [SunoikisisDC grading criteria](Sunoikisis-grading-criteria)
-* [Köln Digital Byzantine Studies grading criterial](Koln-grading-criteria) (tba)
+* [Köln Digital Byzantine Studies grading criteria](Koln-grading-criteria) (tba)
 
 ### Other XML Training
 
