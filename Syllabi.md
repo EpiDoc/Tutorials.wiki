@@ -6,7 +6,7 @@ This page collects the programmes of EpiDoc Workshops and curated syllabi of ind
 ### 2026
 
 * [EpiDoc "Train the Trainers" workshop](https://ics.sas.ac.uk/news-events/events/epidoc-train-trainers), Friday 24th April, 2026, 14:00–16:00 BST (online only)
-* Watch this space for an online EpiDoc training event some time in 2025–26 academic year
+* Watch this space for an online EpiDoc training event some time in summer/autumn 2026
 
 ### 2025
 
