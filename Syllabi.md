@@ -14,14 +14,11 @@ This page collects the programmes of EpiDoc Workshops and curated syllabi of ind
 * [EpiDoc Workshop and MAPPOLA Training, University of Bucharest and online](Bucharest-Oct-2025) October 30–November 1 and November 6, 2025
 * [EpiDoc and Digital Epigraphy Workshop, TCD and Maynooth](Maynooth-May-2025), 26th–28th May, 2025
 
-### 2024
+### 2024 and earlier
 
 * [EXTERNAL] [EpiDoc Training, Università di Foggia](https://www.studiumanistici.unifg.it/it/tutte-le-iniziative/epidoc-training), 30 settembre al 4 ottobre 2024
 * [Online EpiDoc Workshop](EpiDoc-online-September-2024), Institute of Classical Studies, September 9–12, 2024
 * [EXTERNAL] [Digital Epigraphy and Papyrology, Workshop EpiDoc, University of Vienna, 7-11 May 2024](https://altegeschichte.univie.ac.at/news-events/news-artikel/detailansicht/news/epidoc-workshop/)
-
-### 2023 and earlier
-
 * [MA Latin Epigraphy and Roman Epigraphy, UCL October 2023 – March 2024](UCL-2023-24)
 * [Institute of Classical Studies, London, EpiDoc workshop, April 25–26, 2023](London-April-2023)
 * [Workshop on Mycenaean and EpiDoc, Leuven, April 24, 2023](Mycenaean-EpiDoc-April-2023)
