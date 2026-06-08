@@ -4,9 +4,8 @@ The EpiDoc community hosts a monthly online drop-in session or â€œoffice hour.â€
 
 The next sessions will take place on:
 
-1. Monday, 18th May 2026: 15:00 BST = 16:00 CEST = 17:00 EEST = 10:00 EDT ([registration](https://ics.sas.ac.uk/news-events/events/epidoc-office-hour-4))
 1. Wednesday, 17th June 2026: 17:00 BST = 18:00 CEST = 19:00 EEST = 12:00 EDT ([registration](https://ics.sas.ac.uk/news-events/events/epidoc-office-hour-5))
-1. July 2026 (date tbc)
+1. Monday, 20th July 2026: 16:00 BST = 17:00 CEST = 18:00 EEST = 11:00 EDT (etc.) (registration TBA)
 
 If you have any questions, please feel free to contact:
 
