@@ -9,8 +9,7 @@ The next sessions will take place on:
 
 If you have any questions, please feel free to contact:
 
-* Nicholas Souchon (souchon.nicolas.ns@gmail.com)
-* Nora White (nora.white@mu.ie)
+* Nicolas Souchon (souchon.nicolas.ns@gmail.com)
 * Gabriel Bodard (gabriel.bodard@sas.ac.uk)
 
 For EpiDoc related questions which you would like to discuss with a larger group, we encourage you to address the [EpiDoc-Markup list](https://www.jiscmail.ac.uk/EPIDOC-MARKUP).
