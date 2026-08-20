@@ -5,8 +5,8 @@ This page collects the programmes of EpiDoc Workshops and curated syllabi of ind
 
 ### 2026
 
+* [Encoding the Bronze Age: Digital Approaches to Cypro-Aegean Epigraphy](Encoding-Bronze-Age-2026), Tuesday 8th September 2026 (tba)
 * [EpiDoc "Train the Trainers" workshop](https://ics.sas.ac.uk/news-events/events/epidoc-train-trainers), Friday 24th April, 2026, 14:00–16:00 BST (online only)
-* Watch this space for an online EpiDoc training event some time in summer/autumn 2026
 
 ### 2025
 
