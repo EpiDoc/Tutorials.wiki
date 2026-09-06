@@ -11,7 +11,7 @@ Register to attend in person or via Zoom ([link](https://ics.sas.ac.uk/news-even
 
 ## Event description
 
-This one-day workshop is dedicated to digital resources for the epigraphic and textual study of Bronze Age Cypro-Aegean scripts (2nd to 1st millennia BCE), with particular emphasis on the application of [text](https://epidoc.stoa.org/) (Epigraphic Documents in TEI XML) text encoding as a foundation for the development of interoperable digital editions.
+This one-day workshop is dedicated to digital resources for the epigraphic and textual study of Bronze Age Cypro-Aegean scripts (2nd to 1st millennia BCE), with particular emphasis on the application of [EpiDoc](https://epidoc.stoa.org/) (Epigraphic Documents in TEI XML) text encoding as a foundation for the development of interoperable digital editions.
  
 The workshop, taking place in hybrid format, welcomes academics (specialists and non-specialists alike), students, researchers, heritage professionals and anyone interested in ancient writing systems, epigraphy and digital approaches and technologies for the study of ancient inscriptions. Combining broader methodological discussions with practical demonstrations, it offers participants an opportunity to engage with current and forward-looking digital approaches, tools and projects within (and beyond) Cypro-Aegean epigraphy.
  
