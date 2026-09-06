@@ -21,7 +21,7 @@ The afternoon session will feature a series of short presentations showcasing cu
 
 ## Programme
 
-* 10:30 **Welcome
+* 10:30 **Welcome**
 * 10:45 **Workshop Introduction: EpiDoc and Cypro-Aegean scripts** (Gabriel Bodard, Ester Salgarella, Federico Aurora)
 * 12:10 Discussion and questions
 * 12:30 _LUNCH BREAK_
@@ -45,7 +45,7 @@ The afternoon session will feature a series of short presentations showcasing cu
    * 2. Beyond the Aegean
       * Resources for Hittite (Katharine Shields)
 * 15:00 _BIO BREAK_
-* 15:30 Plenary Discussion:
+* 15:30 **Plenary Discussion**
    * Findability, accessibility, interoperability and reusability of digital collections of Aegean texts.
    * Next steps.
-* 16:30 Conclusions 
+* 16:30 **Conclusions**
