@@ -23,6 +23,8 @@ The afternoon session will feature a series of short presentations showcasing cu
 
 * 10:30 **Welcome**
 * 10:45 **Workshop Introduction: EpiDoc and Cypro-Aegean scripts** (Gabriel Bodard, Ester Salgarella, Federico Aurora)
+   * Hands on: How to encode an inscription in EpiDoc
+   * Overview of Linear A/B transcription guidelines and the Cypro-Aegean Epigraphy working group
 * 12:10 Discussion and questions
 * 12:30 _LUNCH BREAK_
 * 14:00 **Projects, Tools, Methods & Future Directions** (‘flash intros’)
