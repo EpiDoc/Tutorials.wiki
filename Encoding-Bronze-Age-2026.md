@@ -35,17 +35,17 @@ The afternoon session will feature a series of short presentations showcasing cu
       * Linear B Digital Resources:
          * [DĀMOS](https://damos.hf.uio.no/) (Federico Aurora)
          * [CaLiBRA](https://calibra.classics.cam.ac.uk/) & [LiBER](https://liber.cnr.it/index) (Ester Salgarella on behalf of developers)
-         * Ashmolean Museum Linear B tablets (Andrew Shapland)
-         * Pa-i-to Epigraphic Project (Alessandro Greco & Georgia Flouda)
+         * Ashmolean Museum Linear B tablets: [RTI pictures](https://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/); [catalogue pictures](https://www.ashmolean.org/collections-online#/search/simple-search/linear%2520b/%257B%257D/1/24/_score/desc/catalogue) (Andrew Shapland)
+         * [Pa-i-to Epigraphic Project](https://www.paitoproject.it/en/home-2/) (Alessandro Greco & Georgia Flouda)
          * Digital Imaging & Palace of Nestor IV (Dimitri Nakassis)
       * Linear A Digital Resources:
          * [SigLA](https://sigla.phis.me/) (Ester Salgarella)
          * [INSCRIBE Project](https://www.inscribercproject.com/) 3D Models (Barbara Montecchi)
       * Cypriot Scripts Digital Resources:
-         * Cypro-Minoan & Cypro-Syllabic (IG XV) (Artemis Karnava)
+         * Cypro-Minoan & Cypro-Syllabic ([IG XV](https://telota.bbaw.de/ig/#node-1626)) (Artemis Karnava)
          * Ongoing projects on Cypro-Minoan (Cassandra Donnelly)
-      * Cretan Hieroglyphic Digital Resources:
-         * Arachne Database (Maria Anastasiadou)
+      * Cretan Hieroglyphic (& Aegean Seals) Digital Resources:
+         * [Arachne Database](https://arachne.dainst.org/project/corpusminmyk) (Maria Anastasiadou)
    * 2. Beyond the Aegean
       * Resources for Hittite: [TLHDig](https://hethport.net/TLHdig/) and [eDiAna](https://www.ediana.gwi.uni-muenchen.de/index.php) (Katharine Shields)
 * 15:00 _BIO BREAK_
