@@ -25,6 +25,7 @@ The afternoon session will feature a series of short presentations showcasing cu
 * 10:45 **Workshop Introduction: EpiDoc and Cypro-Aegean scripts** (Gabriel Bodard, Ester Salgarella, Federico Aurora)
    * Hands on: How to encode an inscription in EpiDoc
       * [EpiDoc Quickreference](https://github.com/EpiDoc/Source/raw/main/guidelines/msword/quickref.pdf) (right-click and save as…)
+      * [Exercise EpiDoc file (IRT 33)](https://github.com/EpiDoc/Tutorials/raw/master/exercises/irt33-CAE-Sep2026.xml)
    * Overview of Linear A/B transcription guidelines and the Cypro-Aegean Epigraphy working group
 * 12:10 Discussion and questions
 * 12:30 _LUNCH BREAK_
@@ -32,21 +33,21 @@ The afternoon session will feature a series of short presentations showcasing cu
    * 1. Cypro-Aegean Resources
       * The makings of a Linear B corpus: The forthcoming edition of Linear B documents from Agios Vasileios (John Bennet & Vassilis Petrakis)
       * Linear B Digital Resources:
-         * DAMOS (Federico Aurora)
-         * CaLiBRA & LiBER (Ester Salgarella on behalf of developers)
+         * [DĀMOS](https://damos.hf.uio.no/) (Federico Aurora)
+         * [CaLiBRA](https://calibra.classics.cam.ac.uk/) & [LiBER](https://liber.cnr.it/index) (Ester Salgarella on behalf of developers)
          * Ashmolean Museum Linear B tablets (Andrew Shapland)
          * Pa-i-to Epigraphic Project (Alessandro Greco & Georgia Flouda)
          * Digital Imaging & Palace of Nestor IV (Dimitri Nakassis)
       * Linear A Digital Resources:
-         * SigLA (Ester Salgarella )
-         * INSCRIBE Project 3D Models (Barbara Montecchi)
+         * [SigLA](https://sigla.phis.me/) (Ester Salgarella)
+         * [INSCRIBE Project](https://www.inscribercproject.com/) 3D Models (Barbara Montecchi)
       * Cypriot Scripts Digital Resources:
          * Cypro-Minoan & Cypro-Syllabic (IG XV) (Artemis Karnava)
          * Ongoing projects on Cypro-Minoan (Cassandra Donnelly)
       * Cretan Hieroglyphic Digital Resources:
          * Arachne Database (Maria Anastasiadou)
    * 2. Beyond the Aegean
-      * Resources for Hittite (Katharine Shields)
+      * Resources for Hittite: [TLHDig](https://hethport.net/TLHdig/) and [eDiAna](https://www.ediana.gwi.uni-muenchen.de/index.php) (Katharine Shields)
 * 15:00 _BIO BREAK_
 * 15:30 **Plenary Discussion**
    * Findability, accessibility, interoperability and reusability of digital collections of Aegean texts.
