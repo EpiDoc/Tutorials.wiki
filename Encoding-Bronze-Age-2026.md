@@ -44,8 +44,8 @@ The afternoon session will feature a series of short presentations showcasing cu
       * Cypriot Scripts Digital Resources:
          * Cypro-Minoan & Cypro-Syllabic ([IG XV](https://telota.bbaw.de/ig/#node-1626)) (Artemis Karnava)
          * Ongoing projects on Cypro-Minoan (Cassandra Donnelly)
-      * Cretan Hieroglyphic (& Aegean Seals) Digital Resources:
-         * [Arachne Database](https://arachne.dainst.org/project/corpusminmyk) (Maria Anastasiadou)
+      * Cretan Hieroglyphic (& Aegean Seals/Sealings) Digital Resources:
+         * [Arachne Database](https://arachne.dainst.org/project/corpusminmyk) (instructions [here](https://www.uni-heidelberg.de/fakultaeten/philosophie/zaw/cms/databases/databases.html)) (Maria Anastasiadou)
    * 2. Beyond the Aegean
       * Resources for Hittite: [TLHDig](https://hethport.net/TLHdig/) and [eDiAna](https://www.ediana.gwi.uni-muenchen.de/index.php) (Katharine Shields)
 * 15:00 _BIO BREAK_
