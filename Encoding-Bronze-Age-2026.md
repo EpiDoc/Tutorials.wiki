@@ -37,7 +37,7 @@ The afternoon session will feature a series of short presentations showcasing cu
          * [CaLiBRA](https://calibra.classics.cam.ac.uk/) & [LiBER](https://liber.cnr.it/index) (Ester Salgarella on behalf of developers)
          * Ashmolean Museum Linear B tablets: [RTI pictures](https://sirarthurevans.ashmus.ox.ac.uk/collection/linearb/); [catalogue pictures](https://www.ashmolean.org/collections-online#/search/simple-search/linear%2520b/%257B%257D/1/24/_score/desc/catalogue) (Andrew Shapland)
          * [Pa-i-to Epigraphic Project](https://www.paitoproject.it/en/home-2/) (Alessandro Greco & Georgia Flouda)
-         * Digital Imaging & Palace of Nestor IV (Dimitri Nakassis)
+         * [Digital Imaging](https://www.colorado.edu/faculty/nakassis/research/pylos-digital-tablets-project) & [Palace of Nestor IV](https://lockwoodpressonline.com/index.php/ebooks/catalog/book/94) (Dimitri Nakassis)
       * Linear A Digital Resources:
          * [SigLA](https://sigla.phis.me/) (Ester Salgarella)
          * [INSCRIBE Project](https://www.inscribercproject.com/) 3D Models (Barbara Montecchi)
