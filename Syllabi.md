@@ -3,9 +3,13 @@ This page collects the programmes of EpiDoc Workshops and curated syllabi of ind
 ### Recurring
 * [EpiDoc office hour](EpiDoc-office-hour), everyone welcome to drop-in with questions or problems
 
+### 2027
+
+* [Workshop Rodopis EpiDoc-EFES Training](https://www.rodopis.it/2026/08/28/first-call-for-participation-workshop-rodopis-epidoc-efes-training/), 22nd–24th March 2027, Bologna
+
 ### 2026
 
-* [Encoding the Bronze Age: Digital Approaches to Cypro-Aegean Epigraphy](Encoding-Bronze-Age-2026), Tuesday 8th September 2026 (tba)
+* [Encoding the Bronze Age: Digital Approaches to Cypro-Aegean Epigraphy](Encoding-Bronze-Age-2026), Tuesday 8th September 2026, Institute of Classical Studies
 * [EpiDoc "Train the Trainers" workshop](https://ics.sas.ac.uk/news-events/events/epidoc-train-trainers), Friday 24th April, 2026, 14:00–16:00 BST (online only)
 
 ### 2025
