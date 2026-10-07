@@ -10,7 +10,8 @@ The next sessions will take place on:
 
 If you have any questions, please feel free to contact:
 
-* Nicolas Souchon (souchon.nicolas.ns@gmail.com)
+* Ester Salgarella (…)
 * Gabriel Bodard (gabriel.bodard@sas.ac.uk)
+* Anna Loro (…)
 
 For EpiDoc related questions which you would like to discuss with a larger group, we encourage you to address the [EpiDoc-Markup list](https://www.jiscmail.ac.uk/EPIDOC-MARKUP).
