@@ -4,8 +4,9 @@ The EpiDoc community hosts a monthly online drop-in session or â€œoffice hour.â€
 
 The next sessions will take place on:
 
-1. September 2026 (date to be confirmed)
-1. October 2026 (date to be confirmed)
+1. 21st October 2026 at 16:30 BST = 17:30 CEST = 18:30 EEST = 11:30 EDT (etc.)
+1. November 2026 (date to be confirmed)
+1. December 2026 (date to be confirmed)
 
 If you have any questions, please feel free to contact:
 
