@@ -5,7 +5,7 @@ This page collects the programmes of EpiDoc Workshops and curated syllabi of ind
 
 ### 2027
 
-* [EXTERNAL] [Workshop Rodopis EpiDoc-EFES Training](https://www.rodopis.it/2026/08/28/first-call-for-participation-workshop-rodopis-epidoc-efes-training/), 22nd–24th March 2027, Bologna
+* [EXTERNAL] [Workshop Rodopis EpiDoc-EFES Training](https://www.rodopis.it/2026/10/14/cfp-workshop-rodopis-epidoc-efes-training/), 22nd–24th March 2027, Bologna
 
 ### 2026
 
