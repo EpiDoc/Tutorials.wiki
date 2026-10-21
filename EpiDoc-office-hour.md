@@ -11,7 +11,6 @@ The next sessions will take place on:
 If you have any questions, please feel free to contact:
 
 * Ester Salgarella (digapp.communication@gmail.com)
-* Gabriel Bodard (gabriel.bodard@sas.ac.uk)
 * Anna Loro (anna.loro@unive.it)
 
 For EpiDoc related questions which you would like to discuss with a larger group, we encourage you to address the [EpiDoc-Markup list](https://www.jiscmail.ac.uk/EPIDOC-MARKUP).
