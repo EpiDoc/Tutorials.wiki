@@ -5,6 +5,7 @@ This page collects the programmes of EpiDoc Workshops and curated syllabi of ind
 
 ### 2027
 
+* [EpiDoc and digital epigraphy workshop, London](London-May-2027), 24th–26th May 2027
 * [EXTERNAL] [Workshop Rodopis EpiDoc-EFES Training](https://www.rodopis.it/2026/10/14/cfp-workshop-rodopis-epidoc-efes-training/), 22nd–24th March 2027, Bologna
 
 ### 2026
