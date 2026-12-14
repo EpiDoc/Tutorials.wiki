@@ -4,8 +4,8 @@ The EpiDoc community hosts a monthly online drop-in session or “office hour.�
 
 The next sessions will take place on:
 
-1. Friday 22nd Jan 2027 at 16:00–17:00 CET (Rome time) = 15:00–16:00 GMT (London time) ([register](https://ics.sas.ac.uk/news-events/events/epidoc-online-office-hour))
-1. Friday 19th Feb 2027, 16:00–17:00 CET (Rome time) = 15:00–16:00 GMT (London time) ([register](https://ics.sas.ac.uk/news-events/events/epidoc-drop-hour))
+1. Friday 22nd Jan 2027 at 16:00–17:00 CET (Rome time) = 15:00–16:00 GMT (London time)
+1. Friday 19th Feb 2027, 16:00–17:00 CET (Rome time) = 15:00–16:00 GMT (London time)
 
 If you have any questions, please feel free to contact:
 
